@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.rpg_pack.berserkers_nova"
+  },
+  "supported_items": "#rpg_pack:v18_melee",
+  "weight": 1,
+  "max_level": 2,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 15
+  },
+  "max_cost": {
+    "base": 65,
+    "per_level_above_first": 15
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {}
+}

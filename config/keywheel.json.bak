@@ -1,0 +1,151 @@
+{
+  "schema": 3,
+  "compatKeyEvents": true,
+  "armOnRelease": false,
+  "showHud": true,
+  "presetsAdded": [],
+  "activeProfile": 0,
+  "profiles": [
+    {
+      "name": "Profile 1",
+      "active": 0,
+      "pages": [
+        {
+          "name": "Essentials",
+          "icon": "minecraft:oak_sapling",
+          "count": 6,
+          "slots": {
+            "0": {
+              "keybind": "key.sophisticatedbackpacks.open_backpack"
+            },
+            "3": {
+              "keybind": "key.puffish_skills.open"
+            },
+            "1": {
+              "keybind": "key.ftbquests.quests"
+            },
+            "2": {
+              "keybind": "key.ftbquests.cycle_pinned_tracker"
+            },
+            "5": {
+              "keybind": "iris.keybind.toggleShaders",
+              "label": "Shader On/Off"
+            },
+            "4": {
+              "keybind": "iris.keybind.reload",
+              "label": "Reload Shader"
+            }
+          }
+        },
+        {
+          "name": "Create Chromeware",
+          "icon": "chromeware:cyber_head",
+          "count": 6,
+          "slots": {
+            "0": {
+              "keybind": "key.chromeware.cyberware_menu"
+            },
+            "1": {
+              "keybind": "key.chromeware.sandevistan"
+            }
+          }
+        },
+        {
+          "name": "Punchy",
+          "count": 6,
+          "slots": {
+            "0": {
+              "keybind": "key.punchy.open_main_menu"
+            },
+            "1": {
+              "keybind": "key.punchy.inspect"
+            },
+            "5": {
+              "keybind": "key.punchy_studio.open"
+            },
+            "4": {
+              "keybind": "key.punchy_moves.emote.shuuba_dance",
+              "label": "Emote: Shuuba Dance"
+            },
+            "3": {
+              "keybind": "key.punchy_moves.emote.cool_emote",
+              "label": "Emote Cool"
+            },
+            "2": {
+              "keybind": "key.punchy_moves.emote.hello"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "active": 0,
+  "pages": [
+    {
+      "name": "Essentials",
+      "icon": "minecraft:oak_sapling",
+      "count": 6,
+      "slots": {
+        "0": {
+          "keybind": "key.sophisticatedbackpacks.open_backpack"
+        },
+        "3": {
+          "keybind": "key.puffish_skills.open"
+        },
+        "1": {
+          "keybind": "key.ftbquests.quests"
+        },
+        "2": {
+          "keybind": "key.ftbquests.cycle_pinned_tracker"
+        },
+        "5": {
+          "keybind": "iris.keybind.toggleShaders",
+          "label": "Shader On/Off"
+        },
+        "4": {
+          "keybind": "iris.keybind.reload",
+          "label": "Reload Shader"
+        }
+      }
+    },
+    {
+      "name": "Create Chromeware",
+      "icon": "chromeware:cyber_head",
+      "count": 6,
+      "slots": {
+        "0": {
+          "keybind": "key.chromeware.cyberware_menu"
+        },
+        "1": {
+          "keybind": "key.chromeware.sandevistan"
+        }
+      }
+    },
+    {
+      "name": "Punchy",
+      "count": 6,
+      "slots": {
+        "0": {
+          "keybind": "key.punchy.open_main_menu"
+        },
+        "1": {
+          "keybind": "key.punchy.inspect"
+        },
+        "5": {
+          "keybind": "key.punchy_studio.open"
+        },
+        "4": {
+          "keybind": "key.punchy_moves.emote.shuuba_dance",
+          "label": "Emote: Shuuba Dance"
+        },
+        "3": {
+          "keybind": "key.punchy_moves.emote.cool_emote",
+          "label": "Emote Cool"
+        },
+        "2": {
+          "keybind": "key.punchy_moves.emote.hello"
+        }
+      }
+    }
+  ]
+}

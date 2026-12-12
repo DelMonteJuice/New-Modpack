@@ -1,0 +1,2843 @@
+{
+	chapter.0ACBDDB1E90ED79A.chapter_subtitle: ["Forge all 8 S+ Apex Celestisynth Weapons"]
+	chapter.0ACBDDB1E90ED79A.title: "Celestisynth Armory (S+)"
+	chapter.17842015DE433252.chapter_subtitle: ["12 Tier 3 High-Tier Raid Bosses"]
+	chapter.17842015DE433252.title: "Bosses: Tier 3 (High Raids)"
+	chapter.1985F7D61D605F05.chapter_subtitle: ["Best Curios Combos across Artifacts, Relics, Reliquary  Nameless Trinkets"]
+	chapter.1985F7D61D605F05.title: "Tier List: Trinkets  Curios"
+	chapter.3230090B4BCA79D5.chapter_subtitle: ["7 Exclusive Class Oaths and 24 Weapon/Elemental Paths"]
+	chapter.3230090B4BCA79D5.title: "Classes + Weapon Paths"
+	chapter.3BE6AF809230B5F8.chapter_subtitle: ["Ranked by Raw Damage, Utility/Defense, Mobility  Best Spellbooks (ISS + Addons)"]
+	chapter.3BE6AF809230B5F8.title: "Tier List: Wizard Spells"
+	chapter.4560D66A0546A2DB.chapter_subtitle: ["Top row: 7 Tier 1 Bosses | Bottom row: 8 Tier 2 Bosses"]
+	chapter.4560D66A0546A2DB.title: "Bosses: Tier 1 + Tier 2"
+	chapter.494C9321296CA849.chapter_subtitle: ["All Armor Sets Ranked APEX -> F!"]
+	chapter.494C9321296CA849.title: "Armor Sets Tier List (APEX -> F)"
+	chapter.57096881917CB622.chapter_subtitle: ["Top row: 4 Tier 4 Cataclysm Raids | Bottom row: 2 Tier 5 Final Bosses"]
+	chapter.57096881917CB622.title: "Bosses: Tier 4 + Tier 5"
+	chapter.65A058739407209E.chapter_subtitle: ["ALL 101 Weapons Across Every Mod  Class Ranked APEX -> F!"]
+	chapter.65A058739407209E.title: "Mega Weapon Tier List (APEX -> F)"
+	chapter.692BA11FD9FF6EA5.chapter_subtitle: ["Essential controls, skill trees, teams, exploration, feasts, roadmap"]
+	chapter.692BA11FD9FF6EA5.title: "Basics + Survival Guide"
+	chapter.6C3080D9D09A8D62.chapter_subtitle: ["Dungeons, Lootr, Reliquary, Expanded Combat, Aeronautics/Walkers, Hands-On Delight  Tom's Storage"]
+	chapter.6C3080D9D09A8D62.title: "World, Dungeons  Mod Guide"
+	chapter.724C1EF76DF48CEB.chapter_subtitle: ["Refund 100% of spent skill points anytime (no cheats needed)"]
+	chapter.724C1EF76DF48CEB.title: "Skill Point Refund"
+	chapter.7A00000000000001.title: "2. Game Mechanics and Class Teaser"
+	chapter.7B00000000000001.title: "1. Start Here: Server Rules"
+	chapter.7C00000000000001.title: "3. Modpack Mods Tutorial Guide"
+	chapter_group.0EC8CF32DE0E6CA6.title: "Tier Lists  Apex Armory"
+	chapter_group.6FDB5D51A3759082.title: "Getting Started + Classes"
+	chapter_group.779E5F6D0DA7EA9F.title: "Boss Checklist (Tier 1 -> Tier 5)"
+	quest.013717D2E9B616F3.quest_desc: [
+		"&9A Tier Reliable Bread-and-Butter.&r"
+		"&e• Why A:&r Low mana cost, fast cast time, and easy to level your Elemental Path early."
+	]
+	quest.013717D2E9B616F3.quest_subtitle: "Early-Mid Spammable DPS"
+	quest.013717D2E9B616F3.title: "&9A Magic Missile  Blood Slash"
+	quest.0137F61D88F3FCFD.quest_desc: [
+		"&aBest Movement  Repositioning Spells.&r"
+		"Never get cornered by a Tier 5 boss—slot at least one mobility spell in every build."
+	]
+	quest.0137F61D88F3FCFD.quest_subtitle: "Blink, Dash  Flight"
+	quest.0137F61D88F3FCFD.title: "&aMOBILITY SPELLS"
+	quest.0167E1C9AE3FB70E.quest_desc: [
+		"&6Tuning:&r 1.28x | Swords"
+		""
+		"Continuous flame blade (Nether ore). Scales with Swords and Katanas path."
+	]
+	quest.0167E1C9AE3FB70E.quest_subtitle: "1.28x | Swords"
+	quest.0167E1C9AE3FB70E.title: "Solaris"
+	quest.0209F1CD389506DA.quest_desc: [
+		"&eC Tier Heavy Vanilla Shield-Breaker.&r"
+		"&e• Scaling:&r +88% Axe Path + Armor Sunder + high single-hit crits."
+	]
+	quest.0209F1CD389506DA.quest_subtitle: "Axe | Warrior"
+	quest.0209F1CD389506DA.title: "&eNetherite Axe"
+	quest.021D6D95E95EFC71.quest_desc: [
+		"&6S+ Best General Endgame Spellbooks.&r"
+		"&e• Why S+:&r Max spell slots (12), huge Max Mana, and Spell Power bonuses."
+	]
+	quest.021D6D95E95EFC71.quest_subtitle: "12-Slot Endgame Books"
+	quest.021D6D95E95EFC71.title: "&6S+ Dragonskin  Netherite Spellbooks"
+	quest.023950D246E8AB63.quest_desc: [
+		"&5S Tier Arena Control  Boss Melt.&r"
+		"&e• Why S:&r Pulls entire dungeon waves into one kill-zone while ticking continuous void damage."
+	]
+	quest.023950D246E8AB63.quest_subtitle: "Ender | Sustained AoE"
+	quest.023950D246E8AB63.title: "&5S Starfall  Black Hole"
+	quest.030CD7FA5932F0EE.quest_desc: [
+		"&6APEX #1 Melee DPS — Dual Sword  Greatsword.&r"
+		"&e• Scaling:&r 1.28x Apex + stacks &cBlade Streak (+35%)&r AND &6Greatsword Execute (+42%)&r!"
+		"&e• Passive:&r Soul Burn (Ignites + Weakness on hit). Craft at Starlit Factory."
+	]
+	quest.030CD7FA5932F0EE.quest_subtitle: "Sword+GS | Warrior"
+	quest.030CD7FA5932F0EE.title: "&6Keres"
+	quest.0333508446E4FD67.quest_desc: [
+		"&aB Tier Mounted Contraption / Walker Weapons.&r"
+		"&e• Scaling:&r 3.8x/3.4x base + &6+94% Mech Arm Path&r + -45% Cockpit DR while piloting!"
+	]
+	quest.0333508446E4FD67.quest_subtitle: "Mech Arm | Artificer"
+	quest.0333508446E4FD67.title: "&aCreate Mech Saw  Drill"
+	quest.03344FD38345321B.quest_desc: [
+		"&5S Tier Monster Single-Blast Heavy Shotgun.&r"
+		"&e• Scaling:&r +82% Shotgun Path + &c+55% Point-Blank (<10m)&r + Shellshock Slow II."
+	]
+	quest.03344FD38345321B.quest_subtitle: "Heavy Shotgun | Gunslinger"
+	quest.03344FD38345321B.title: "&5Big Bore"
+	quest.0352F129BFCC3F28.quest_desc: [
+		"&5S Tier Fastest Hit-Rate Dual Katanas.&r"
+		"&e• Scaling:&r 1.20x Apex + &c+88% Sword Path&r + &c+35% Blade Streak&r + Iaijutsu 3rd-hit +25%."
+	]
+	quest.0352F129BFCC3F28.quest_subtitle: "Dual Katana | Warrior"
+	quest.0352F129BFCC3F28.title: "&5Aquaflora"
+	quest.036DC37352E1B09A.quest_desc: [
+		"&aB Tier High-Velocity Energy Musket.&r"
+		"&e• Scaling:&r +82% Rifle Path + Long-Range Zero + Deadeye Enchants."
+	]
+	quest.036DC37352E1B09A.quest_subtitle: "Energy Rifle | Gunslinger"
+	quest.036DC37352E1B09A.title: "&aLaser Musket"
+	quest.03993A203867FBDD.quest_desc: [
+		"&bTIER 2 Boss&r"
+		"&eScaling:&r 3.3x HP | 1.30x DMG | +6 Armor (+40% HP/extra player)"
+		""
+		"Cold-biome Lich Towers (Soul Stars)."
+		""
+		"&6Kill Bonus:&r 12 Diamonds, 2 Netherite Scrap, 32 XP, 16 Arcane Essence, 1 Epic Ink, 16 Brass + Skill XP."
+	]
+	quest.03993A203867FBDD.quest_subtitle: "Tier 2"
+	quest.03993A203867FBDD.title: "[T2] Night Lich"
+	quest.03A815BBE96CE391.quest_desc: [
+		"&eC Tier Explosive Harpoon Rifle.&r"
+		"&e• Scaling:&r +82% Rifle Path + explosive punch vs clustered mobs."
+	]
+	quest.03A815BBE96CE391.quest_subtitle: "Lance Gun | Gunslinger"
+	quest.03A815BBE96CE391.title: "&eBomb Lance"
+	quest.0440729434396151.quest_desc: [
+		"&aB Tier Reliable Precision Battle Rifle.&r"
+		"&e• Scaling:&r +82% Rifle Path + Long-Range Zero + Deadeye Mark."
+	]
+	quest.0440729434396151.quest_subtitle: "Rifle | Gunslinger"
+	quest.0440729434396151.title: "&aMK43 Rifle"
+	quest.0459E568A23EBEFC.quest_desc: [
+		"&6S+ Essential Twilight Cloak Partner.&r"
+		"&e• Effect:&r Lets you snipe cleanly in pitch-black cover without placing torches that break your cloak."
+	]
+	quest.0459E568A23EBEFC.quest_subtitle: "Permanent Clear Night Sight"
+	quest.0459E568A23EBEFC.title: "&6S+ Night Vision Goggles (Artifacts)"
+	quest.0467D04BF20AA77F.quest_desc: [
+		"&5When Dungeons Arise&r adds massive castles, citadels, pirate ships, and sky-fortresses."
+		"High-tier treasure rooms (Aviary, Shiraz Palace, Heavenly Conqueror, Plague Asylum) roll &6Endgame Loot + Boss-Relic Books&r!"
+	]
+	quest.0467D04BF20AA77F.quest_subtitle: "Mega Structures  Airships"
+	quest.0467D04BF20AA77F.title: "&5When Dungeons Arise"
+	quest.0506447F6385548A.quest_desc: [
+		"&6APEX TIER — PINNACLE GOD-TIER WEAPONS&r"
+		"&eBuilt to melt Tier 4-5 Enraged Raid Bosses (Harbinger, Maledictus, Scylla, Leviathan, Ignis).&r"
+		"Every weapon here pairs top mod-native skills with our highest pack multipliers  Focus Path crowns."
+	]
+	quest.0506447F6385548A.quest_subtitle: "Pinnacle God-Tier Endgame"
+	quest.0506447F6385548A.title: "&6APEX TIER"
+	quest.0571785A0A4B7BC0.quest_desc: [
+		"&5S Tier Endgame Armored Spellbook (12 Slots).&r"
+		"&e• Scaling:&r Huge mana  spell slots; ideal all-rounder for Fire, Ice, Lightning  Blood mages."
+	]
+	quest.0571785A0A4B7BC0.quest_subtitle: "Spellbook | Wizard"
+	quest.0571785A0A4B7BC0.title: "&5Netherite Spell Book"
+	quest.07B11A61EED74595.quest_desc: [
+		"&6APEX Endgame Wizard Battle-Armor.&r"
+		"&e• Why APEX:&r Full Netherite protection + Max Mana + Spell Power + Arcane Reservoir/Spellforce enchants."
+	]
+	quest.07B11A61EED74595.quest_subtitle: "ISS | Wizard"
+	quest.07B11A61EED74595.title: "&6Netherite Battlemage"
+	quest.08227B47C6E16AC2.quest_desc: [
+		"&eC Tier Midgame Paladins Greatsword.&r"
+		"&e• Scaling:&r 1.05x + Greatsword Path + Heavy Cleave 2.6m sweep."
+	]
+	quest.08227B47C6E16AC2.quest_subtitle: "Greatsword | Warrior"
+	quest.08227B47C6E16AC2.title: "&eDiamond Claymore"
+	quest.087342C6DACB2251.quest_desc: [
+		"&eC Tier Anti-Undead Sacred Blade.&r"
+		"&e• Scaling:&r Dual Vanguard Hammer  Warrior Sword scaling + massive bonus damage to Undead bosses."
+	]
+	quest.087342C6DACB2251.quest_subtitle: "Paladin Sword | Tank/War"
+	quest.087342C6DACB2251.title: "&eReliquary Mercy Cross"
+	quest.089F3AA3D1E63260.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 4.8x HP | 1.44x DMG | +9 Armor (+40% HP/extra player)"
+		""
+		"Legendary Monsters abyssal guardian."
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.089F3AA3D1E63260.quest_subtitle: "Tier 3 Raid"
+	quest.089F3AA3D1E63260.title: "[T3] Ancient Guardian"
+	quest.0989320EBC31DAE0.quest_desc: [
+		"&6S+ Squad Raid Sustain.&r"
+		"&e• Effect:&r Keeps your Vanguard  melee teammates alive through Ignis  Leviathan Blood Moon Enrage."
+	]
+	quest.0989320EBC31DAE0.quest_subtitle: "Party Raid Sustain"
+	quest.0989320EBC31DAE0.title: "&6S+ Greater Heal  Healing Circle"
+	quest.0A15B7E505E02658.quest_desc: [
+		"&fD TIER — EARLY-MID UPGRADE WEAPONS&r"
+		"&7Diamond vanilla gear, Expanded Combat weapons, Fabled Weaponry, Gold Spellbooks  Iron-tier guns.&r"
+		"Your bread-and-butter progression tier while unlocking Class Mastery  Focus Paths."
+	]
+	quest.0A15B7E505E02658.quest_subtitle: "Early-Mid Upgrades"
+	quest.0A15B7E505E02658.title: "&fD TIER"
+	quest.0B2F640C35C52AC0.quest_desc: [
+		"&fD Tier Early-Mid Wizard Spellbook (8 Slots).&r"
+		"&e• Tip:&r Easy to craft once you hit the Nether or loot early dungeons."
+	]
+	quest.0B2F640C35C52AC0.quest_subtitle: "Spellbook | Wizard"
+	quest.0B2F640C35C52AC0.title: "&fGold Spell Book"
+	quest.0B7F760144A86EEF.quest_desc: ["Unbinds your exclusive Class Oath and refunds 100% of spent points so you can pick a new class! Chat shortcut: &e/respec class&r"]
+	quest.0B7F760144A86EEF.quest_subtitle: "1 Diamond"
+	quest.0B7F760144A86EEF.title: "Refund: Class Mastery (Switch Class)"
+	quest.0B8F24DAFD260C7A.quest_desc: [
+		"&aTIER 1 Boss&r"
+		"&eScaling:&r 2.2x HP | 1.22x DMG | +4 Armor (+40% HP/extra player)"
+		""
+		"Born in Chaos Overworld mini-boss."
+		""
+		"&6Kill Bonus:&r 6 Diamonds, 16 XP, 8 Arcane Essence, 8 Brass + Skill XP to all within 48m."
+	]
+	quest.0B8F24DAFD260C7A.quest_subtitle: "Tier 1"
+	quest.0B8F24DAFD260C7A.title: "[T1] Sir Pumpkinhead"
+	quest.0C1B6D5FE58A12C1.quest_desc: [
+		"&6S+ #1 Mobility Spell Overall.&r"
+		"&e• Effect:&r Instant blink through walls/cliffs to high ground—must-have for Wizards, Rangers  Snipers."
+	]
+	quest.0C1B6D5FE58A12C1.quest_subtitle: "Instant Long-Range Blink"
+	quest.0C1B6D5FE58A12C1.title: "&6S+ Teleport"
+	quest.0C20A4B7D3CF4221.quest_desc: [
+		"&7E Tier Early Heavy Hit + Tree Chopper.&r"
+		"&e• Tip:&r High base damage early on, slow swing speed."
+	]
+	quest.0C20A4B7D3CF4221.quest_subtitle: "Axe | Warrior"
+	quest.0C20A4B7D3CF4221.title: "&7Iron Axe"
+	quest.0C75753492C24DFD.quest_desc: [
+		"&bEnchDesc&r is installed and wired up for ALL &644 custom rpg_pack enchantments&r!"
+		"Hover over any Enchanted Book or enchanted gear in JEI, chests, or your inventory to read exact stats  conflicts."
+	]
+	quest.0C75753492C24DFD.quest_subtitle: "Hover Books for Full Info"
+	quest.0C75753492C24DFD.title: "&bEnchantment Descriptions"
+	quest.0D07D15ED0D8A29A.quest_desc: [
+		"&fD Tier Fabled Weaponry Progression Weapons.&r"
+		"&e• Scaling:&r 1.08x pack bonus + automatically matches Warrior  Vanguard weapon paths!"
+	]
+	quest.0D07D15ED0D8A29A.quest_subtitle: "Modded Melee | Warrior"
+	quest.0D07D15ED0D8A29A.title: "&fFabled Weaponry Arms"
+	quest.0E2DD3EBFCEFD1CE.quest_desc: [
+		"&7E Tier Black-Powder Single-Shot Musket.&r"
+		"&e• Tip:&r Slow reload, solid early punch."
+	]
+	quest.0E2DD3EBFCEFD1CE.quest_subtitle: "Rifle | Gunslinger"
+	quest.0E2DD3EBFCEFD1CE.title: "&7Musket"
+	quest.0EF2360055E77ECA.quest_desc: [
+		"&aB TIER — MIDGAME PROGRESSION SETS&r"
+		"Diamond armor, Apprentice Robes  midgame dungeon sets."
+	]
+	quest.0EF2360055E77ECA.quest_subtitle: "Midgame Sets"
+	quest.0EF2360055E77ECA.title: "&aB TIER ARMOR"
+	quest.0F2BEC30E031A410.quest_desc: [
+		"&aB Tier Born in Chaos Reaching Scythe.&r"
+		"&e• Scaling:&r 1.06x + &b+88% Polearm/Scythe Path&r + &b+40% Sweet-Spot Reach&r."
+	]
+	quest.0F2BEC30E031A410.quest_subtitle: "Scythe | Warrior"
+	quest.0F2BEC30E031A410.title: "&aNightmare Scythe"
+	quest.0F7FD3A97A8C18F8.quest_desc: [
+		"&cExpanded Combat&r adds Quivers, Gauntlets, Katanas, Glaives, Scythes, Broadswords, Battleaxes, Maces, and Shields."
+		"&e• Synergy:&r Katanas trigger Iaijutsu, Scythes/Glaives trigger Polearm Sweet-Spot, Gauntlets trigger Momentum Uppercut, and Shields trigger Vanguard  Aegis Parry!"
+	]
+	quest.0F7FD3A97A8C18F8.quest_subtitle: "Quivers, Gauntlets  Weapons"
+	quest.0F7FD3A97A8C18F8.title: "&cExpanded Combat"
+	quest.0FFD1944FE63A6AE.quest_desc: [
+		"&8F Tier Minute-2 Caveman Blade.&r"
+		"&e• Verdict:&r Gets you through your first night."
+	]
+	quest.0FFD1944FE63A6AE.quest_subtitle: "Sword | Starter"
+	quest.0FFD1944FE63A6AE.title: "&8Stone Sword"
+	quest.10AEF4B0B8579E82.quest_desc: [
+		"&6S+ Universal Melee  Ignite Boost.&r"
+		"&e• Effect:&r Flat melee damage + sets targets on fire (free trigger for Fire Mage  Heavy Gun Overheat!)."
+	]
+	quest.10AEF4B0B8579E82.quest_subtitle: "Flat Attack + Ignite"
+	quest.10AEF4B0B8579E82.title: "&6S+ Power Glove  Fire Gauntlet (Artifacts)"
+	quest.10B93BBDC006739D.quest_desc: [
+		"&fD Tier Lightweight Mob-Drop Armor.&r"
+		"&e• Verdict:&r Slightly weaker than Iron, fine if found pre-enchanted in Lootr chests."
+	]
+	quest.10B93BBDC006739D.quest_subtitle: "D Tier | Dungeon Drop"
+	quest.10B93BBDC006739D.title: "&fChainmail Armor"
+	quest.110F8FB852802DBA.quest_desc: [
+		"&aBow Paths (Pick 1 of 4 — 27 nodes each, +108% maxed):&r"
+		"- &fLongbows + Mythic Bows:&r Longshot (+40%/+65% distance scaling). Works w/ &6Rainfall Serenity!&r"
+		"- &fCrossbows + Rapid-Fire:&r Hunter's Mark (+7%/+11% per consecutive hit on same target, up to 5 stacks)."
+		"- &fElemental + Ability Bows:&r Too Many Bows scaling + Weakness/Slow/Glowing (+Wither II at Apex) + Boss bonus."
+	]
+	quest.110F8FB852802DBA.quest_subtitle: "27-node paths"
+	quest.110F8FB852802DBA.title: "Ranger (Archer): Weapon Paths"
+	quest.112F0C6931E04C6C.quest_desc: [
+		"&fD Tier Classic Mid-Early Sword.&r"
+		"&e• Tip:&r Enchant with Bloodthirst or Executioner until you upgrade to Netherite/Modded blades."
+	]
+	quest.112F0C6931E04C6C.quest_subtitle: "Sword | Warrior"
+	quest.112F0C6931E04C6C.title: "&fDiamond Sword"
+	quest.11417874D0D88279.quest_desc: [
+		"&bA Tier Ignis Shield-Breaking Flame Cleaver.&r"
+		"&e• Scaling:&r 1.10x Cataclysm + &4+88% Axe Path&r + Armor Sunder (+38%)  Weakness."
+	]
+	quest.11417874D0D88279.quest_subtitle: "Cleaver | Warrior"
+	quest.11417874D0D88279.title: "&bThe Immolator"
+	quest.118DDBB2EB6EDA65.quest_desc: [
+		"&4Create Big Cannons&r + &eCBC:AT&r + &eCBC More Shells&r give Artificers heavy artillery shells."
+		"Even stationary artillery counts for your Artificer Big Cannons Path  awards Boss Kill Skill XP up to 160m!"
+	]
+	quest.118DDBB2EB6EDA65.quest_subtitle: "Artillery Up to 160 Blocks"
+	quest.118DDBB2EB6EDA65.title: "&4Big Cannons + More Shells"
+	quest.11CAC530726D4523.quest_desc: [
+		"&6APEX Whirlwind Gale Greatsword.&r"
+		"&e• Scaling:&r 1.22x Apex + &6+88% Greatsword Path&r + &6+42% Execute (<45% HP)&r."
+		"&e• Passive:&r Heavy Cleave sweeps enemies within 2.6m (safe around pets/villagers)."
+	]
+	quest.11CAC530726D4523.quest_subtitle: "Greatsword | Warrior"
+	quest.11CAC530726D4523.title: "&6Breezebreaker"
+	quest.12E91BB2922B7369.quest_desc: [
+		"&bA Tier Shield-Charge Tank Gauntlet.&r"
+		"&e• Scaling:&r 1.10x Cataclysm + &5+88% Gauntlet Path&r + &5Armor Slam&r + counts as Shield!"
+	]
+	quest.12E91BB2922B7369.quest_subtitle: "Gauntlet | Vanguard"
+	quest.12E91BB2922B7369.title: "&bGauntlet of Bulwark"
+	quest.12EB4CE4F769A4AA.quest_desc: [
+		"&fD Tier Riptide Mobility  Polearm Weapon.&r"
+		"&e• Scaling:&r Counts as a Polearm (+88% + Sweet-Spot Reach) and shines with Impaling/Riptide."
+	]
+	quest.12EB4CE4F769A4AA.quest_subtitle: "Polearm | Warrior"
+	quest.12EB4CE4F769A4AA.title: "&fTrident"
+	quest.13B11D2AC81BAFB7.quest_desc: [
+		"&bA Tier Lightning-Throwing Storm Spear.&r"
+		"&e• Scaling:&r 1.10x Cataclysm + &b+88% Polearm Path&r + lightning shockwaves."
+	]
+	quest.13B11D2AC81BAFB7.quest_subtitle: "Spear | Warrior"
+	quest.13B11D2AC81BAFB7.title: "&bAstrape"
+	quest.13D5FEF74F76BBAB.quest_desc: [
+		"&6APEX Glacial Crowd-Control Scythe.&r"
+		"&e• Scaling:&r 1.20x Apex + &b+88% Polearm Path&r + &b+40% Sweet-Spot (2.6m+)&r."
+		"&e• Passive:&r Applies Slowness II Chill on every strike."
+	]
+	quest.13D5FEF74F76BBAB.quest_subtitle: "Scythe | Warrior"
+	quest.13D5FEF74F76BBAB.title: "&6Frostbound"
+	quest.13D76BBF15D84984.quest_desc: [
+		"&fD Tier Scrap/Iron Burst Pistol.&r"
+		"&e• Scaling:&r Solid early Pistol Path trainer for High Noon procs."
+	]
+	quest.13D76BBF15D84984.quest_subtitle: "Pistol | Gunslinger"
+	quest.13D76BBF15D84984.title: "&fHowler"
+	quest.144E4564C6B3625F.quest_desc: [
+		"&5S Tier Solo Boss Tanking.&r"
+		"&e• Effect:&r Pulls boss aggro off you so you can free-cast or snipe safely."
+	]
+	quest.144E4564C6B3625F.quest_subtitle: "Aggro Decoys"
+	quest.144E4564C6B3625F.title: "&5S Summon Vex / Polar Bear / Undead"
+	quest.14572EB7223851F9.quest_desc: [
+		"&5S Tier Assassin Reposition.&r"
+		"&e• Effect:&r Short-range combat teleport that briefly turns you invisible to reset boss targeting."
+	]
+	quest.14572EB7223851F9.quest_subtitle: "Combat Blink + Invisibility"
+	quest.14572EB7223851F9.title: "&5S Blood Step"
+	quest.1488958A627C04DA.quest_desc: [
+		"&cFriendly Fire is ON globally&r (swords, spells, Scorched Guns, Create cannons)."
+		""
+		"Run &e/ftbteams party create&r and &e/ftbteams party invite <player>&r to disable friendly fire with teammates, share Quest Book progress, and share Culinarian Raid Feasts."
+		""
+		"&7Multiplayer Boss Scaling:&r +45% Boss HP per extra player within 64 blocks (T1-T5 Bosses strengthened for v16.1!); all teammates within 96 blocks (and FTB Team allies up to 160 blocks) earn full bonus Skill XP on kill."
+	]
+	quest.1488958A627C04DA.quest_subtitle: "FTB Teams + Party Scaling"
+	quest.1488958A627C04DA.title: "Teams + Friendly Fire"
+	quest.1488DB741430E458.quest_desc: [
+		"&aEarly:&r Shields + Paladins Maces/Hammers"
+		"&bMid:&r Paladin Armor, Holy Staves"
+		"&6Apex:&r Ignitium Armor, Bulwark of the Flame, Crescentia"
+	]
+	quest.1488DB741430E458.quest_subtitle: "Recommended loadout"
+	quest.1488DB741430E458.title: "Vanguard (Tank): Gear"
+	quest.152D46D4856BC689.quest_desc: [
+		"&5S Tier Holy Tank Armor.&r"
+		"&e• Synergy:&r Huge Armor + Holy Healing Power for Aegis Ward  Paladin builds."
+	]
+	quest.152D46D4856BC689.quest_subtitle: "Paladins | Vanguard"
+	quest.152D46D4856BC689.title: "&5Crusader / Netherite Paladin"
+	quest.15CCD5D195C59E6C.quest_desc: [
+		"&6S+ #1 Stealth Spell in the Pack.&r"
+		"&e• Effect:&r Grants True Invisibility (hides armor too!) and drops mob aggro instantly—ideal for Sniper Assassins."
+	]
+	quest.15CCD5D195C59E6C.quest_subtitle: "Full Aggro Drop + Stealth"
+	quest.15CCD5D195C59E6C.title: "&6S+ True Invisibility"
+	quest.15D092D8D048199B.quest_desc: [
+		"&6S+ #1 Stealth Curio in the Pack.&r"
+		"&e• Effect:&r Standing in darkness/shadows turns you completely invisible—perch on cliffs or dark caves to snipe unseen!"
+	]
+	quest.15D092D8D048199B.quest_subtitle: "Passive Invisibility in Dark"
+	quest.15D092D8D048199B.title: "&6S+ Twilight Cloak (Reliquary)"
+	quest.161ADC7B51147EEB.quest_desc: [
+		"&cWeapon Paths (Pick 1 of 5 — 27 nodes each, +108% maxed (+Daggers  Twinblades!)):&r"
+		"- &fSwords + Katanas:&r Blade Streak (+4%/+7% per consecutive hit up to 5 stacks). Great w/ Solaris, Aquaflora, Keres."
+		"- &fGreatswords + Claymores:&r Finishing Cleave (+25%/+42% Execute vs <45% HP). Great w/ Breezebreaker, Keres, Incinerator."
+		"- &fAxes, Greataxes + Hammers:&r Armor Sunder (+22%/+38% vs Armored/Bosses). Great w/ Poltergeist, Wrought Axe."
+		"- &fPolearms, Spears + Scythes:&r Sweet-Spot (+24%/+40% at 2.6+ blocks). Great w/ Frostbound, Crescentia, Soul Render."
+	]
+	quest.161ADC7B51147EEB.quest_subtitle: "27-node paths"
+	quest.161ADC7B51147EEB.title: "Warrior: Weapon Paths"
+	quest.16C057EC0956D379.quest_desc: [
+		"&5S Tier Dual-Role Glaive  Off-Hand Shield.&r"
+		"&e• Scaling:&r 1.20x Apex + counts as Polearm (+88%) AND Shield for Vanguard (+88% + 40% Thorns!)."
+	]
+	quest.16C057EC0956D379.quest_subtitle: "Glaive+Shield | Tank/War"
+	quest.16C057EC0956D379.title: "&5Crescentia"
+	quest.16D806B5B2BEC7DE.quest_desc: ["Refunds 100% of spent points in this tree so you can switch weapon/school paths. Chat shortcut: &e/respec engineer&r"]
+	quest.16D806B5B2BEC7DE.quest_subtitle: "4 Amethyst Shards"
+	quest.16D806B5B2BEC7DE.title: "Refund: Artificer Paths"
+	quest.175984C781D36C7A.quest_desc: [
+		"&eClass Mastery:&r Pick Mage Oath -> expands across 21 nodes to &6Astral Sovereign&r (massive Spell Power, Mana, CDR)."
+		"&bCore Roots:&r Arcana, Agility, Vitality. Also stacks w/ Iron's Spells Dynamic Tree!"
+	]
+	quest.175984C781D36C7A.quest_subtitle: "Exclusive Class Path"
+	quest.175984C781D36C7A.title: "Wizard (Mage): Oath"
+	quest.17C4FE53BC616D9D.quest_desc: [
+		"&5S Tier Scylla Tidal Anchor Polearm.&r"
+		"&e• Scaling:&r 1.16x Cataclysm Apex + &b+88% Polearm Path&r + devastating pull/slam waves."
+	]
+	quest.17C4FE53BC616D9D.quest_subtitle: "Anchor | Warrior"
+	quest.17C4FE53BC616D9D.title: "&5Ceraunus"
+	quest.18A397741A60A117.quest_desc: [
+		"&6Tuning:&r 1.38x | Swords + GS"
+		""
+		"Strongest melee weapon in the pack. Hunt The Traverser (Tier 3 Nether Blood Monolith) for Crimson Piece!"
+	]
+	quest.18A397741A60A117.quest_subtitle: "1.38x | Swords + GS"
+	quest.18A397741A60A117.title: "Keres (Apex #1)"
+	quest.18DE31156F5C7403.quest_desc: [
+		"&6APEX #1 Bow — Piercing Starlight Railgun.&r"
+		"&e• Scaling:&r 1.24x Apex + scales directly off Ranged Damage + &a+88% Longbow Path&r + &a+65% Longshot&r."
+		"&e• Passive:&r Pinpoint Volley marks Glowing  Weakness through terrain."
+	]
+	quest.18DE31156F5C7403.quest_subtitle: "Mythic Bow | Ranger"
+	quest.18DE31156F5C7403.title: "&6Rainfall Serenity"
+	quest.192345988A07A425.quest_desc: [
+		"&6S+ Heavy Explosive AoE.&r"
+		"&e• Why S+:&r Ignites everything on hit, immediately unlocking &cSovereign of Ash&r (+70% Fire +40% vs Burning targets)."
+	]
+	quest.192345988A07A425.quest_subtitle: "Fire | Burn + Wildfire"
+	quest.192345988A07A425.title: "&6S+ Fireball  Magma Bomb"
+	quest.19A9C9FEABF25F7C.quest_desc: [
+		"&6APEX #1 Firearm — Electromagnetic Rail Sniper.&r"
+		"&e• Scaling:&r +110% Gun Ranks + &b+82% Rifle Path&r + &b+60% Long-Range Zero&r + &6+35% AP Ace&r."
+		"&e• Passive:&r Deadeye Mark (16m+ Glowing; +15% vs Marked)."
+	]
+	quest.19A9C9FEABF25F7C.quest_subtitle: "Sniper | Gunslinger"
+	quest.19A9C9FEABF25F7C.title: "&6Gauss Rifle"
+	quest.1A61761429460B86.quest_desc: [
+		"&6APEX Endgame Wizard Spellbook (12 Slots).&r"
+		"&e• Scaling:&r +200 Max Mana + Ender Power + pairs with &5Astral Sovereign&r (+55% Spell Power)  Elemental Schools (+70%)."
+		"&e• Synergy:&r Best carrier for Eldritch Blast, Chain Lightning  Black Hole."
+	]
+	quest.1A61761429460B86.quest_subtitle: "Spellbook | Wizard"
+	quest.1A61761429460B86.title: "&6Dragonskin Spell Book"
+	quest.1A9E40F782710E42.quest_desc: [
+		"&aTier 1 (2.0x-2.5x HP):&r Early dungeons -> B/A gear -> Elder Guardian, Mowzie's, Void Blossom, Pumpkinheads."
+		"&bTier 2 (3.2x-3.8x HP):&r Pick Class Path + Weapon Path -> BOMD, Dead King, T2 Legendary."
+		"&dTier 3 (4.5x-5.4x HP):&r Netherite, Scorched Guns, Big Cannons, Legendary Spells -> Wither, Dragon, Warden, Traverser, T3 Legendary, Monstrosity, Ender Guardian."
+		"&cTier 4 + 5 (6.5x-9.5x HP + Enrage <35%):&r Forge S+ Celestisynth in the Starlit Factory + Raid Feasts -> Harbinger, Remnant, Maledictus, Scylla, Leviathan, Ignis!"
+	]
+	quest.1A9E40F782710E42.quest_subtitle: "Spawn to Ignis"
+	quest.1A9E40F782710E42.title: "Progression Roadmap (T1 -> T5)"
+	quest.1B72AC9195F389B3.quest_desc: [
+		"Want to switch your exclusive Class Path, try another Weapon Type, or rebuild?"
+		""
+		"- Open the &cSkill Point Refund&r chapter in this Quest Book, OR"
+		"- Type &e/respec&r in chat (works in Survival with no cheats/OP required!)."
+		""
+		"You keep 100% of your earned Skill XP and levels — all spent points are refunded cleanly."
+	]
+	quest.1B72AC9195F389B3.quest_subtitle: "/respec + Refund Chapter"
+	quest.1B72AC9195F389B3.title: "Refunding Skill Points"
+	quest.1D1E5CC535A55CCD.quest_desc: [
+		"&8F Tier Butter Axe (32 Durability!).&r"
+		"&e• Verdict:&r Fast wood-chopper, terrible weapon."
+	]
+	quest.1D1E5CC535A55CCD.quest_subtitle: "Axe | Meme"
+	quest.1D1E5CC535A55CCD.title: "&8Golden Axe"
+	quest.1D1E74EAA5F05BFE.quest_desc: [
+		"&aB Tier Paladins  Priests Heavy Claymore.&r"
+		"&e• Scaling:&r 1.05x + &6+88% Greatsword Path&r + Heavy Cleave 2.6m AoE + Execute."
+	]
+	quest.1D1E74EAA5F05BFE.quest_subtitle: "Greatsword | Warrior"
+	quest.1D1E74EAA5F05BFE.title: "&aNetherite Claymore"
+	quest.1D617A51BCD22455.quest_desc: [
+		"&6S+ #1 Melee  Rapid-Fire DPS Curios.&r"
+		"&e• Effect:&r Vampire Glove grants sustain on hit; Rage Glove ramps your damage up on consecutive hits."
+	]
+	quest.1D617A51BCD22455.quest_subtitle: "Lifesteal + Ramp DPS"
+	quest.1D617A51BCD22455.title: "&6S+ Vampire Glove (Artifacts)  Rage Glove (Relics)"
+	quest.1DDB1F940F920B89.quest_desc: [
+		"&8F Tier Pirate-Era Single-Shot Pistol.&r"
+		"&e• Verdict:&r Iconic style, tiny DPS  slow reload. Upgrade to Howler/Gyrojet ASAP."
+	]
+	quest.1DDB1F940F920B89.quest_subtitle: "Black Powder | Gunslinger"
+	quest.1DDB1F940F920B89.title: "&8Flintlock Pistol"
+	quest.1DDEFB2459FB22FA.quest_desc: [
+		"&6S+ #1 Exploration  Boss-Kiting Curio.&r"
+		"&e• Effect:&r Boosts your Elytra on demand without burning firework rockets."
+	]
+	quest.1DDEFB2459FB22FA.quest_subtitle: "Rocket-Free Powered Flight"
+	quest.1DDEFB2459FB22FA.title: "&6S+ Elytra Booster (Relics)"
+	quest.1E4AA12B05F24FA3.quest_desc: [
+		"&bA Tier Netherite Monstrosity Quake Hammer.&r"
+		"&e• Scaling:&r 1.10x Cataclysm + dual Axe  Paladin Hammer scaling + AoE slam."
+	]
+	quest.1E4AA12B05F24FA3.quest_subtitle: "Hammer | Tank/Warrior"
+	quest.1E4AA12B05F24FA3.title: "&bInfernal Forge"
+	quest.1E7F513312870CAE.quest_desc: [
+		"&aB Tier Elemental  Ability Bows (Too Many Bows Mod).&r"
+		"&e• Scaling:&r 1.05x + &5+88% Elemental Bow Path&r + Weakness II, Slowness, Glowing  Wither II (+35% Boss!)."
+		"&e• Tip:&r Tipped/Spectral arrows on ANY bow also trigger Elemental Bow bonuses!"
+	]
+	quest.1E7F513312870CAE.quest_subtitle: "Elem Bow | Ranger"
+	quest.1E7F513312870CAE.title: "&aToo Many Bows (Elemental)"
+	quest.1FE35D148815C32D.quest_desc: [
+		"&bA TIER — BOSS SLAYERS&r"
+		"&9Strong late-game weapons from Cataclysm, Scorched Guns, Paladins, Archers  Vanilla Mace.&r"
+		"Reliable workhorses that easily clear Tier 2-3 Raids and hold their own in Tier 4."
+	]
+	quest.1FE35D148815C32D.quest_subtitle: "Boss Slayers  High Gear"
+	quest.1FE35D148815C32D.title: "&bA TIER"
+	quest.2019A697D4D24A21.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 5.2x HP | 1.46x DMG | +10 Armor (+40% HP/extra player)"
+		""
+		"Nether Soul Blacksmith (Eye of Monstrous)."
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.2019A697D4D24A21.quest_subtitle: "Tier 3 Raid"
+	quest.2019A697D4D24A21.title: "[T3] Netherite Monstrosity"
+	quest.201EA2E2543D1A20.quest_desc: [
+		"&6APEX TIER ARMOR — IMMORTAL RAID SETS&r"
+		"Highest base armor, toughness, and set passives in the entire modpack."
+	]
+	quest.201EA2E2543D1A20.quest_subtitle: "Pinnacle Endgame Sets"
+	quest.201EA2E2543D1A20.title: "&6APEX ARMOR"
+	quest.219E9B344D927E99.quest_desc: [
+		"&5S Tier Pressurized Endgame Artificer Rig.&r"
+		"&e• Synergy:&r Powers Extendo Grip, Potato Cannon  diving/lava survival with Netherite armor."
+	]
+	quest.219E9B344D927E99.quest_subtitle: "Create | Artificer"
+	quest.219E9B344D927E99.title: "&5Create Netherite Backtank"
+	quest.2297FDB9FB070E86.quest_desc: [
+		"&5S Tier Legendary Monsters Nuclear Warhammer.&r"
+		"&e• Scaling:&r 1.10x Boss Relic + scales with Axe/Hammer (+88%)  Vanguard Hammer (+88%) + Concussive Slam."
+	]
+	quest.2297FDB9FB070E86.quest_subtitle: "Hammer | Warrior/Tank"
+	quest.2297FDB9FB070E86.title: "&5Atom Splitter"
+	quest.22F21F2AE70A99A2.quest_desc: ["&aMods:&r Farmer's Delight + Hands On Delight. Great primary or raid support class!"]
+	quest.22F21F2AE70A99A2.quest_subtitle: "Recommended loadout"
+	quest.22F21F2AE70A99A2.title: "Culinarian (Cook): Gear"
+	quest.239E722706E035CF.quest_desc: [
+		"&eLootr&r turns every dungeon chest into a personal instanced chest."
+		"Every player on the server gets their OWN separate loot roll—including our custom Enchanted Books and Relic Books!"
+	]
+	quest.239E722706E035CF.quest_subtitle: "Everyone Gets Own Loot!"
+	quest.239E722706E035CF.title: "&eLootr Instanced Chests"
+	quest.2507F86F14BDB015.quest_desc: [
+		"&cTIER 4 Apex Raid (Blood Moon Enrage <35%)&r"
+		"&eScaling:&r 7.5x HP | 1.62x DMG | +14 Armor (+40% HP/extra player)"
+		""
+		"Ocean Acropolis (Eye of Storm). Lightning waves and anchor slams. Enrages <35% HP!"
+		""
+		"&6Kill Bonus:&r 2 Netherite Ingots, 1 Nether Star, 64 XP, 2 Legendary Ink, 2 Ench. Gapples, 6 Precision Mech + Skill XP."
+	]
+	quest.2507F86F14BDB015.quest_subtitle: "Tier 4 Apex"
+	quest.2507F86F14BDB015.title: "[T4] Scylla"
+	quest.2544CB858150F63E.quest_desc: [
+		"&aB Tier High-Slot Mid-Late Spellbook (10 Slots).&r"
+		"&e• Scaling:&r Great bridge to Netherite  Dragonskin Spellbooks."
+	]
+	quest.2544CB858150F63E.quest_subtitle: "Spellbook | Wizard"
+	quest.2544CB858150F63E.title: "&aDiamond Spell Book"
+	quest.255C1FF38CC2B8C9.quest_desc: ["Custom Endgame Recipe: Nether Star, Netherite Block, Crying Obsidian, Eyes of Ender, Obsidian, Smithing Table."]
+	quest.255C1FF38CC2B8C9.quest_subtitle: "S+ Forging Station"
+	quest.255C1FF38CC2B8C9.title: "Starlit Factory"
+	quest.257F01AF4107BEC7.quest_desc: [
+		"&6Tuning:&r 1.25x | Swords (Dual)"
+		""
+		"Ultra-fast blade — dual-wielding two Aquafloras works in both hands!"
+	]
+	quest.257F01AF4107BEC7.quest_subtitle: "1.25x | Swords (Dual)"
+	quest.257F01AF4107BEC7.title: "Aquaflora"
+	quest.25A8D4A93E4122D1.quest_desc: [
+		"&5S Tier #1 Duelist Pistols — Rapid High Noon Procs.&r"
+		"&e• Scaling:&r +82% Pistol Path + every 3rd shot deals &6+65% High Noon Crit&r + Speed I!"
+	]
+	quest.25A8D4A93E4122D1.quest_subtitle: "Dual Pistol | Gunslinger"
+	quest.25A8D4A93E4122D1.title: "&5Rat King  Queen"
+	quest.25B04A04CC2C59B0.quest_desc: [
+		"&4TIER 5 FINAL BOSS (Blood Moon Enrage <35%)&r"
+		"&eScaling:&r 8.5x HP | 1.68x DMG | +16 Armor (+40% HP/extra player)"
+		""
+		"Sunken City (Eye of Abyss). Summon with Abyssal Sacrifice. Enrages <35% HP!"
+		""
+		"&6Kill Bonus:&r 3 Netherite Ingots, 2 Nether Stars, 64 XP, 3 Legendary Ink, 3 Ench. Gapples, 8 Precision Mech + Skill XP."
+	]
+	quest.25B04A04CC2C59B0.quest_subtitle: "Tier 5 Final"
+	quest.25B04A04CC2C59B0.title: "[T5 FINAL] The Leviathan"
+	quest.26403507D37C6AE7.quest_desc: [
+		"&7E Tier Standard Day-1 Iron Blade.&r"
+		"&e• Tip:&r Upgrade to Expanded Combat Katana/Claymore or Diamond as soon as possible."
+	]
+	quest.26403507D37C6AE7.quest_subtitle: "Sword | Warrior"
+	quest.26403507D37C6AE7.title: "&7Iron Sword"
+	quest.274AB9A348981200.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 5.4x HP | 1.48x DMG | +11 Armor (+40% HP/extra player)"
+		""
+		"Space Station 3-phase portal boss; immune past 15 blocks!"
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.274AB9A348981200.quest_subtitle: "Tier 3 Raid"
+	quest.274AB9A348981200.title: "[T3] The Obliterator"
+	quest.2828D796ADD35394.quest_desc: [
+		"&eDashpanels&r adds compact modular redstone control panels (levers, buttons, knobs, cables) that work &6directly on moving airships  mechs&r!"
+		"Perfect for firing Big Cannons, toggling thrusters, or controlling walker modes from one cockpit."
+	]
+	quest.2828D796ADD35394.quest_subtitle: "Cockpit Control Panels"
+	quest.2828D796ADD35394.title: "&eDashpanels"
+	quest.2893048FDFB689C1.quest_desc: [
+		"- &eLootr:&r Every dungeon chest is instanced per player — zero loot stealing!"
+		"- &bExplorer's Compass:&r Locates Cataclysm arenas, Catacombs, Dungeons Arise, and Legendary Monsters structures."
+		"- &aNature's Compass:&r Finds biomes for Mowzie's Mobs and Celestisynth ores."
+	]
+	quest.2893048FDFB689C1.quest_subtitle: "Instanced loot + structure finding"
+	quest.2893048FDFB689C1.title: "Lootr + Compasses"
+	quest.293B6D61A1D5C29A.quest_desc: [
+		"&bCreate Aeronautics&r + &eAero Additions&r + &eCreate Sky&r let you assemble real physics-simulated airships, planes  flying gunships!"
+		"Seated pilots are immune to their own contraption/cannon blasts and gain &6-30% to -45% Cockpit Armor&r from the Artificer Mech Path."
+	]
+	quest.293B6D61A1D5C29A.quest_subtitle: "Airships, Aero Additions  Sky"
+	quest.293B6D61A1D5C29A.title: "&bCreate Aeronautics + Addons"
+	quest.29757DD6FA401014.quest_desc: [
+		"&5S Tier #1 Tank Brawler Weapon.&r"
+		"&e• Scaling:&r 1.16x Apex + &5+88% Gauntlet Path&r + &5Armor Slam (70% Armor -> Melee)&r + 3rd-hit +22% Launch!"
+	]
+	quest.29757DD6FA401014.quest_subtitle: "Gauntlet | Vanguard"
+	quest.29757DD6FA401014.title: "&5Gauntlet of Maelstrom"
+	quest.29EFC8FCCD53F451.quest_desc: ["Refunds 100% of spent points in this tree so you can switch weapon/school paths. Chat shortcut: &e/respec warrior&r"]
+	quest.29EFC8FCCD53F451.quest_subtitle: "4 Amethyst Shards"
+	quest.29EFC8FCCD53F451.title: "Refund: Warrior Paths"
+	quest.2B120483E74444C0.quest_desc: [
+		"&eC TIER — SOLID MIDGAME WEAPONS&r"
+		"&6Reliable midgame firearms, Netherite vanilla gear, Mowzie's Wrought Axe, Reliquary blades  Potato Cannon.&r"
+		"Great for Dungeon Crawl, When Dungeons Arise, and Tier 1-2 Bosses."
+	]
+	quest.2B120483E74444C0.quest_subtitle: "Solid Midgame  Dungeons"
+	quest.2B120483E74444C0.title: "&eC TIER"
+	quest.2B2B9B39B0D32A73.quest_desc: [
+		"&6Reliquary&r adds legendary monster-hunter gear:"
+		"&e• Hunter's Handgun:&r Scales with &6Gunslinger Pistol Path&r (High Noon + Custom Gun Enchants!)."
+		"&e• Magicbane:&r Scales with &cWarrior Swords&r + &5Wizard Spell Power&r!"
+		"&e• Mercy Cross:&r Scales with &eVanguard Paladin&r  Warrior Swords."
+		"&e• Utility:&r Mob Charms (make mobs ignore you), Sojourner's Staff (remote torches), Alkahestry Tome  Lantern of Paranoia."
+	]
+	quest.2B2B9B39B0D32A73.quest_subtitle: "Handgun, Magicbane  Charms"
+	quest.2B2B9B39B0D32A73.title: "&6Reliquary Reincarnations"
+	quest.2B8631AA9FD1D3B8.quest_desc: [
+		"&aEarly:&r Archers Shortbows/Longbows"
+		"&bMid:&r Too Many Bows, Archers Expansion Crossbows"
+		"&6Apex:&r Celestisynth Rainfall Serenity"
+	]
+	quest.2B8631AA9FD1D3B8.quest_subtitle: "Recommended loadout"
+	quest.2B8631AA9FD1D3B8.title: "Ranger (Archer): Gear"
+	quest.2C6A96C14FC7EA9D.quest_desc: [
+		"&bA Tier Plasma Scatter-Blunderbuss.&r"
+		"&e• Scaling:&r +82% Shotgun Path + Point-Blank devastation at close range."
+	]
+	quest.2C6A96C14FC7EA9D.quest_subtitle: "Energy SG | Gunslinger"
+	quest.2C6A96C14FC7EA9D.title: "&bPlasmabuss"
+	quest.2C710BDB311A05AA.quest_desc: [
+		"&eC Tier Unbreakable Ferrous Wroughtnaut Axe.&r"
+		"&e• Scaling:&r 1.05x + &4+88% Axe Path&r + right-click shockwave slam!"
+	]
+	quest.2C710BDB311A05AA.quest_subtitle: "Greataxe | Warrior"
+	quest.2C710BDB311A05AA.title: "&eWrought Axe"
+	quest.2CCE56ADA8BDAC02.quest_desc: [
+		"&bTIER 2 Boss&r"
+		"&eScaling:&r 3.5x HP | 1.32x DMG | +7 Armor (+40% HP/extra player)"
+		""
+		"Legendary Monsters End ambush boss."
+		""
+		"&6Kill Bonus:&r 12 Diamonds, 2 Netherite Scrap, 32 XP, 16 Arcane Essence, 1 Epic Ink, 16 Brass + Skill XP."
+	]
+	quest.2CCE56ADA8BDAC02.quest_subtitle: "Tier 2"
+	quest.2CCE56ADA8BDAC02.title: "[T2] Shulker Mimic"
+	quest.2E36A76214DE55B4.quest_desc: [
+		"&bA Tier Fastest Hunter's Mark Stacker.&r"
+		"&e• Scaling:&r 1.05x + &b+88% Crossbow Path&r + &b+55% Hunter's Mark&r + +15% Armor-Crack Bolt."
+	]
+	quest.2E36A76214DE55B4.quest_subtitle: "Crossbow | Ranger"
+	quest.2E36A76214DE55B4.title: "&bNetherite Rapid Crossbow"
+	quest.2E40E2EA3E515732.quest_desc: [
+		"&5S Tier Aggressive Dashes.&r"
+		"&e• Effect:&r Dash through or away from enemies while leaving ice decoys or a trail of fire."
+	]
+	quest.2E40E2EA3E515732.quest_subtitle: "Elemental Dash + Damage"
+	quest.2E40E2EA3E515732.title: "&5S Frost Step  Burning Dash"
+	quest.301EE56257C2F346.quest_desc: [
+		"&aEarly:&r Scorched Guns Copper/Iron guns"
+		"&bMid:&r Treated Brass Rifles, Shotguns, SMGs"
+		"&6Apex:&r Scorched Guns Energy/Netherite + Cataclysm Laser Gatling"
+	]
+	quest.301EE56257C2F346.quest_subtitle: "Recommended loadout"
+	quest.301EE56257C2F346.title: "Gunslinger: Gear"
+	quest.30575519F330E41C.quest_desc: [
+		"&cApothic Spawners Balance Rules:&r"
+		"- Silk Touching a spawner costs 500 durability and drops an &cEMPTY spawner&r."
+		"- Capturing spawn-egg rate is 0.2% per level."
+		"- All 30+ Bosses are blacklisted from spawners."
+		"- Skill XP mob kills are capped per chunk every 5 minutes — dungeon crawling and bosses level you much faster!"
+	]
+	quest.30575519F330E41C.quest_subtitle: "Long-term RPG balance"
+	quest.30575519F330E41C.title: "Spawners + Anti-Cheese"
+	quest.307A3F228CAACA93.quest_desc: [
+		"&aTIER 1 Boss&r"
+		"&eScaling:&r 2.2x HP | 1.22x DMG | +4 Armor (+40% HP/extra player)"
+		""
+		"Underground Wrought Chambers. Hit his back when his axe gets stuck!"
+		""
+		"&6Kill Bonus:&r 6 Diamonds, 16 XP, 8 Arcane Essence, 8 Brass + Skill XP to all within 48m."
+	]
+	quest.307A3F228CAACA93.quest_subtitle: "Tier 1"
+	quest.307A3F228CAACA93.title: "[T1] Ferrous Wroughtnaut"
+	quest.3091D26BB89E7A0D.quest_desc: [
+		"&5S Tier High-Value Trinkets.&r"
+		"&e• Tip:&r Check JEI `@nameless_trinkets` — many grant huge passive crit, lifesteal, or max-HP bonuses."
+	]
+	quest.3091D26BB89E7A0D.quest_subtitle: "Unique Passive Buffs"
+	quest.3091D26BB89E7A0D.title: "&5S Nameless Trinkets — Vampire Blood  Ghast Eye"
+	quest.3137C9399D27C90C.quest_desc: [
+		"&6S+ Specialized Boss Spellbooks.&r"
+		"&e• Mods:&r Cataclysm: Spellbooks + ISS Eldritch/Blood books unlock massive elemental scaling."
+	]
+	quest.3137C9399D27C90C.quest_subtitle: "Boss-Tier Spellbooks"
+	quest.3137C9399D27C90C.title: "&6S+ Cataclysm  Necronomicon Books"
+	quest.31C4B7FE75519E57.quest_desc: [
+		"&aB Tier Mid-Early Mana Armor.&r"
+		"&e• Tip:&r Gives early Max Mana  Mana Regen before Netherite Battlemage."
+	]
+	quest.31C4B7FE75519E57.quest_subtitle: "ISS | Early Wizard"
+	quest.31C4B7FE75519E57.title: "&aApprentice  Wandering Robes"
+	quest.31E97DFC0D1AD501.quest_desc: [
+		"&6S+ Instant Boss-Slam Dodge.&r"
+		"&e• Effect:&r Mid-air double-jump lets you clear ground shockwaves from Ignis, Leviathan  Void Forge."
+	]
+	quest.31E97DFC0D1AD501.quest_subtitle: "Double Jump  Dash"
+	quest.31E97DFC0D1AD501.title: "&6S+ Cloud in a Bottle / Springy Boot (Relics/Artifacts)"
+	quest.320A7AD6F39137B1.quest_desc: [
+		"&6S+ High-Utility Relics.&r"
+		"&e• Tip:&r Level up Relics by using them to unlock stronger passive tiers!"
+	]
+	quest.320A7AD6F39137B1.quest_subtitle: "Nether / Boss Survival"
+	quest.320A7AD6F39137B1.title: "&6S+ Bastion Ring  Shadow Glaive (Relics)"
+	quest.32347CB1442BB495.quest_desc: [
+		"&8F Tier Punching Trees Upgrade.&r"
+		"&e• Verdict:&r Chop 3 logs, mine 3 cobble, toss it."
+	]
+	quest.32347CB1442BB495.quest_subtitle: "Axe | Day 1"
+	quest.32347CB1442BB495.title: "&8Wooden Axe"
+	quest.33404C694CB3774E.quest_desc: [
+		"&bTIER 2 Boss&r"
+		"&eScaling:&r 3.4x HP | 1.32x DMG | +7 Armor (+40% HP/extra player)"
+		""
+		"Legendary Monsters sky guardian."
+		""
+		"&6Kill Bonus:&r 12 Diamonds, 2 Netherite Scrap, 32 XP, 16 Arcane Essence, 1 Epic Ink, 16 Brass + Skill XP."
+	]
+	quest.33404C694CB3774E.quest_subtitle: "Tier 2"
+	quest.33404C694CB3774E.title: "[T2] Cloud Golem"
+	quest.33A90169A9B65504.quest_desc: [
+		"&aTIER 1 Boss&r"
+		"&eScaling:&r 2.0x HP | 1.20x DMG | +4 Armor (+40% HP/extra player)"
+		""
+		"Ocean Monuments. Bring Milk and Water Breathing."
+		""
+		"&6Kill Bonus:&r 6 Diamonds, 16 XP, 8 Arcane Essence, 8 Brass + Skill XP to all within 48m."
+	]
+	quest.33A90169A9B65504.quest_subtitle: "Tier 1"
+	quest.33A90169A9B65504.title: "[T1] Elder Guardian"
+	quest.341542CEE85AB236.quest_desc: ["&aMods:&r Create 6.0, Aeronautics, Sable, Let It Walk, Walker Pistons, Big Cannons, CBC:AT, More Shells"]
+	quest.341542CEE85AB236.quest_subtitle: "Recommended loadout"
+	quest.341542CEE85AB236.title: "Artificer (Engineer): Gear"
+	quest.342ED77544BC870D.quest_desc: [
+		"&eC / D TIER — EARLY SURVIVAL ARMOR&r"
+		"Iron and Chainmail armor for early caves and first dungeon clears."
+	]
+	quest.342ED77544BC870D.quest_subtitle: "Early Survival Armor"
+	quest.342ED77544BC870D.title: "&eC / D TIER"
+	quest.34A610AD59A084F1.quest_desc: [
+		"&6Gun Paths (Pick 1 of 5 — 27 nodes each, +100% maxed):&r"
+		"- &fPistols + Revolvers:&r High Noon — every 4th (3rd at Apex) shot deals +42%/+65% bonus damage!"
+		"- &fShotguns + Scatterguns:&r Point-Blank Blast — up to +35%/+55% extra damage within 10 blocks!"
+		"- &fRifles + Snipers:&r Long-Range Zero — up to +35%/+60% extra damage scaling past 8 blocks!"
+		"- &fSMGs, Heavy + Energy:&r Overheat Rounds — ignites foes + +25%/+40% vs burning targets (incl. Laser Gatling)!"
+	]
+	quest.34A610AD59A084F1.quest_subtitle: "27-node paths"
+	quest.34A610AD59A084F1.title: "Gunslinger: Weapon Paths"
+	quest.3500A83CA3DA721A.quest_desc: [
+		"&6APEX High-Impact Rocket Sniper.&r"
+		"&e• Scaling:&r +110% Gun Ranks + &b+82% Rifle Path&r + &b+60% Long-Range Zero&r."
+		"&e• Passive:&r Deadeye Mark + explosive armor-cracking punch."
+	]
+	quest.3500A83CA3DA721A.quest_subtitle: "Sniper | Gunslinger"
+	quest.3500A83CA3DA721A.title: "&6Rocket Rifle"
+	quest.35543BF876564BB9.quest_desc: [
+		"&dCulinary Paths (Pick 1 of 4 — 27 nodes each):&r"
+		"- &fPlated Feasts + Roasts:&r Party Banquet shares FULL raid buffs to all FTB Team allies within 28 blocks!"
+		"- &fKnives + Skillets:&r Up to +138% Knife/Skillet melee dmg + Weakness II (+3 HP heal on hit at Apex)!"
+		"- &fHearty Meals + Stews:&r Gourmet Surge grants Saturation + Speed II + 1.5x/2x Skill XP on every meal!"
+	]
+	quest.35543BF876564BB9.quest_subtitle: "27-node paths"
+	quest.35543BF876564BB9.title: "Culinarian (Cook): Weapon Paths"
+	quest.35A537F259B13418.quest_desc: [
+		"&6Tuning:&r 1.25x | Polearms/Shield"
+		""
+		"Defensive lunar sickle. Counts for both Polearms and Shield-Bearer paths!"
+	]
+	quest.35A537F259B13418.quest_subtitle: "1.25x | Polearms/Shield"
+	quest.35A537F259B13418.title: "Crescentia"
+	quest.3639E179FFCAACB7.quest_desc: [
+		"&cTop Offensive Spells across Iron's Spells, Cataclysm Spellbooks, Magic From The East, Somake  Geomancy Plus.&r"
+		"Pair with &6[K] Wizard Elemental Path&r (+70% school dmg + procs)  &5Astral Sovereign&r (+55% Spell Power)."
+	]
+	quest.3639E179FFCAACB7.quest_subtitle: "Boss Melters  AoE Burst"
+	quest.3639E179FFCAACB7.title: "&cDAMAGE SPELLS"
+	quest.36481F9A239B06CF.quest_desc: [
+		"&6S+ Aerial Dominance.&r"
+		"&e• Effect:&r Launches you sky-high with lightning or grants creative-like elytra flight for boss kiting."
+	]
+	quest.36481F9A239B06CF.quest_subtitle: "Vertical Launch  Flight"
+	quest.36481F9A239B06CF.title: "&6S+ Ascension  Angel Wings"
+	quest.36769FB8CED02692.quest_desc: [
+		"&bBest Utility, Stealth, Summoning  Survival Spells.&r"
+		"Essential for soloing Tier 4-5 Enraged Bosses and ghost-sniper setups."
+	]
+	quest.36769FB8CED02692.quest_subtitle: "Stealth, Shields  Heals"
+	quest.36769FB8CED02692.title: "&bUTILITY  DEFENSE"
+	quest.37D50B52787AB3EA.quest_desc: [
+		"&aB Tier Classic Dungeon Workhorse.&r"
+		"&e• Tip:&r Enchant early with Vitality  Steadfast until Netherite/Class sets."
+	]
+	quest.37D50B52787AB3EA.quest_subtitle: "Vanilla | All Classes"
+	quest.37D50B52787AB3EA.title: "&aDiamond Armor"
+	quest.38090DD41F4B77FD.quest_desc: [
+		"&aB TIER — STRONG LATE-MIDGAME WEAPONS&r"
+		"&2Great weapons from Born in Chaos, Scorched Guns, Paladins, Archers, Too Many Bows, Reliquary, Create  FD.&r"
+		"Easy to craft or loot in mid-late dungeons and strong enough to crush Tier 1-3 Bosses."
+	]
+	quest.38090DD41F4B77FD.quest_subtitle: "Strong Mid-to-Late Game"
+	quest.38090DD41F4B77FD.title: "&aB TIER"
+	quest.3A3A5F86175A5A01.quest_desc: [
+		"&6ALL Dungeon  Structure Chests are upgraded via NeoForge Global Loot Modifiers!&r"
+		"Every chest tier now rolls Custom Enchanted Books, Arcane Essence, Brass/Precision Mechanisms, Amethyst Shards (for /respec), and FD Feasts!"
+	]
+	quest.3A3A5F86175A5A01.quest_subtitle: "Chest Loot Fixed + Lootr!"
+	quest.3A3A5F86175A5A01.title: "&6DUNGEONS  LOOT"
+	quest.3A569B9F0B3E237A.quest_desc: [
+		"&bTIER 2 Boss&r"
+		"&eScaling:&r 3.2x HP | 1.30x DMG | +6 Armor (+40% HP/extra player)"
+		""
+		"Legendary Monsters jungle/forest titan."
+		""
+		"&6Kill Bonus:&r 12 Diamonds, 2 Netherite Scrap, 32 XP, 16 Arcane Essence, 1 Epic Ink, 16 Brass + Skill XP."
+	]
+	quest.3A569B9F0B3E237A.quest_subtitle: "Tier 2"
+	quest.3A569B9F0B3E237A.title: "[T2] Overgrown Colossus"
+	quest.3A80ECEE9B48C8C6.quest_desc: [
+		"&6APEX Explosive Rocket Launcher.&r"
+		"&e• Scaling:&r +110% Gun Ranks + &6+82% Heavy/Energy Path&r + &6+40% Overheat vs Burning&r."
+		"&e• Passive:&r Thermal Meltdown ignites bosses and melts mobs in AoE."
+	]
+	quest.3A80ECEE9B48C8C6.quest_subtitle: "Heavy | Gunslinger"
+	quest.3A80ECEE9B48C8C6.title: "&6Dozier RL"
+	quest.3A84E0E9D962A213.quest_desc: ["Refunds 100% of spent points in this tree so you can switch weapon/school paths. Chat shortcut: &e/respec archer&r"]
+	quest.3A84E0E9D962A213.quest_subtitle: "4 Amethyst Shards"
+	quest.3A84E0E9D962A213.title: "Refund: Ranger Bows"
+	quest.3BF2ED494F7D5AB7.quest_desc: [
+		"&eC Tier Paladin/Priest Support  Healing Staff.&r"
+		"&e• Scaling:&r Boosts Holy Healing spells and party survivability in co-op raids."
+	]
+	quest.3BF2ED494F7D5AB7.quest_subtitle: "Holy Staff | Tank/Wiz"
+	quest.3BF2ED494F7D5AB7.title: "&eNetherite Holy Staff"
+	quest.3C3E738376407237.quest_desc: [
+		"&fD Tier Single-Shot Breech Rifle.&r"
+		"&e• Scaling:&r Good early Sniper trigger for Deadeye Mark  Long-Range Zero."
+	]
+	quest.3C3E738376407237.quest_subtitle: "Rifle | Gunslinger"
+	quest.3C3E738376407237.title: "&fSaketini Rifle"
+	quest.3C8A741B3B202A7F.quest_desc: [
+		"&6S+ #1 Anti-One-Shot Combo.&r"
+		"&e• Effect:&r Cross Necklace extends invulnerability frames after taking damage; Crystal Heart adds flat Max Health."
+	]
+	quest.3C8A741B3B202A7F.quest_subtitle: "I-Frames + Extra Hearts"
+	quest.3C8A741B3B202A7F.title: "&6S+ Cross Necklace  Crystal Heart (Artifacts)"
+	quest.3CBAF77EC7B2D5C1.quest_desc: [
+		"&5S Tier Endgame Ranged Armor.&r"
+		"&e• Synergy:&r Boosts Ranged Damage, Draw Speed  Mobility for Bows and Scorched Guns."
+	]
+	quest.3CBAF77EC7B2D5C1.quest_subtitle: "Archers | Ranger/Gun"
+	quest.3CBAF77EC7B2D5C1.title: "&5Netherite Ranger / Deadeye"
+	quest.3D1EB8AF59C3646A.quest_desc: ["Refunds 100% of spent points in this tree so you can switch weapon/school paths. Chat shortcut: &e/respec tank&r"]
+	quest.3D1EB8AF59C3646A.quest_subtitle: "4 Amethyst Shards"
+	quest.3D1EB8AF59C3646A.title: "Refund: Vanguard Paths"
+	quest.3D2EE3138BEDFC63.quest_desc: [
+		"&cTIER 4 Apex Raid (Blood Moon Enrage <35%)&r"
+		"&eScaling:&r 6.5x HP | 1.55x DMG | +12 Armor (+40% HP/extra player)"
+		""
+		"Ancient Factory (Eye of Mech). Awaken with Nether Star. Enrages <35% HP!"
+		""
+		"&6Kill Bonus:&r 2 Netherite Ingots, 1 Nether Star, 64 XP, 2 Legendary Ink, 2 Ench. Gapples, 6 Precision Mech + Skill XP."
+	]
+	quest.3D2EE3138BEDFC63.quest_subtitle: "Tier 4 Apex"
+	quest.3D2EE3138BEDFC63.title: "[T4] The Harbinger"
+	quest.3DBE9E2BEEBD2DA2.quest_desc: [
+		"&5S TIER — RAID META WEAPONS&r"
+		"&dTop-tier endgame weapons from Cataclysm, Celestisynth, Scorched Guns  Legendary Monsters.&r"
+		"Fully capable of clearing Tier 4-5 bosses when paired with matching Focus Paths  Enchants."
+	]
+	quest.3DBE9E2BEEBD2DA2.quest_subtitle: "Raid Meta  Endgame Relics"
+	quest.3DBE9E2BEEBD2DA2.title: "&5S TIER"
+	quest.3E12300DFE2F8985.quest_desc: [
+		"&eC Tier Reliable Day-1 Iron Set.&r"
+		"&e• Verdict:&r Mandatory before stepping into Dungeon Crawl or nighttime Born in Chaos mobs."
+	]
+	quest.3E12300DFE2F8985.quest_subtitle: "C Tier | Starter"
+	quest.3E12300DFE2F8985.title: "&eIron Armor"
+	quest.3E409E2491E6A518.quest_desc: ["&aTop Mobility Curios for Kiting Tier 4-5 Bosses.&r"]
+	quest.3E409E2491E6A518.quest_subtitle: "Dash, Double Jump  Elytra"
+	quest.3E409E2491E6A518.title: "&aMOBILITY  FLIGHT"
+	quest.3E4D90B2E5BA9776.quest_desc: [
+		"&dElemental Schools (Pick 1 of 5 — 27 nodes each, +70% maxed):&r"
+		"- &bLightning Mage:&r Huge Lightning Power + Static Shock slow + +15%/+28% Boss Shock."
+		"- &cFire Mage:&r Huge Fire Power + Wildfire ignite + +22%/+40% vs burning foes."
+		"- &3Ice Mage:&r Huge Ice Power + Shatter Frost +22%/+40% vs slowed/chilled foes."
+		"- &5Blood + Void Mage:&r Blood/Ender Power + Spell Siphon heal + +20%/+35% Execute <45% HP."
+	]
+	quest.3E4D90B2E5BA9776.quest_subtitle: "27-node paths"
+	quest.3E4D90B2E5BA9776.title: "Wizard (Mage): Weapon Paths"
+	quest.3EE62AB098C15BAD.quest_desc: [
+		"&7E Tier Essential Early Block Tool.&r"
+		"&e• Tip:&r Enchant with &eAegis Parry&r at the Enchanting Table for heal + Resistance on block!"
+	]
+	quest.3EE62AB098C15BAD.quest_subtitle: "Shield | Vanguard"
+	quest.3EE62AB098C15BAD.title: "&7Vanilla Shield"
+	quest.3F0D3657A34F79D2.quest_desc: [
+		"&cNew Weapon  Relic Mods — Fully Integrated into Your 7 Classes!&r"
+		"Every weapon archetype from Expanded Combat and Reliquary scales with your Skill Trees, Weapon Paths, and Custom Enchants."
+	]
+	quest.3F0D3657A34F79D2.quest_subtitle: "Expanded Weapons + Relics"
+	quest.3F0D3657A34F79D2.title: "&cCOMBAT  RELIQUARY"
+	quest.3F37A8C5D69DB205.quest_desc: [
+		"&aB Tier Born in Chaos Dark Metal Greatsword.&r"
+		"&e• Scaling:&r 1.06x + &6+88% Greatsword Path&r + Heavy Cleave 2.6m AoE + Execute."
+	]
+	quest.3F37A8C5D69DB205.quest_subtitle: "Greatsword | Warrior"
+	quest.3F37A8C5D69DB205.title: "&aDarkwarblade"
+	quest.40B73EEA8E483F84.quest_desc: [
+		"&6Let It Walk&r  &eWalker Pistons&r let you build bipedal  multi-legged walking mechs on Create/Sable!"
+		"Mount Create Big Cannons, Mechanical Saws, or Drills onto your walker—they scale with your Artificer Siege  Mech trees!"
+	]
+	quest.40B73EEA8E483F84.quest_subtitle: "Walking Battle Mechs!"
+	quest.40B73EEA8E483F84.title: "&6Let It Walk + Walker Pistons"
+	quest.40E629A41B31FD45.quest_desc: [
+		"- &6Better Combat:&r Hold Left-Click to chain weapon combos across katanas, claymores, halberds, scythes, and dual blades."
+		"- &dCurios (button on inventory screen):&r Equip Artifacts, Nameless Trinkets, Iron's Spellbooks rings/books, and &6Relics&r (Relics level up as you use them — shift-hover to view upgrades!)."
+	]
+	quest.40E629A41B31FD45.quest_subtitle: "Combos, Artifacts, Relics"
+	quest.40E629A41B31FD45.title: "Better Combat + Relics"
+	quest.4106CF40C91BD1AE.quest_desc: [
+		"&eClass Mastery:&r Pick Gunslinger Oath -> expands across 21 nodes to &6Armor-Piercing Ace&r (+35% vs Armored/Bosses)."
+		"&bCore Roots:&r Precision, Agility, Fortune."
+	]
+	quest.4106CF40C91BD1AE.quest_subtitle: "Exclusive Class Path"
+	quest.4106CF40C91BD1AE.title: "Gunslinger: Oath"
+	quest.410F5F125C909451.quest_desc: [
+		"&7E Tier Starter Chef Knife.&r"
+		"&e• Tip:&r Harvests straw  triggers Culinarian Butcher path early."
+	]
+	quest.410F5F125C909451.quest_subtitle: "Knife | Culinarian"
+	quest.410F5F125C909451.title: "&7Iron Knife"
+	quest.412D80E53F93851E.quest_desc: ["Refunds 100% of spent points in this tree so you can switch weapon/school paths. Chat shortcut: &e/respec gunslinger&r"]
+	quest.412D80E53F93851E.quest_subtitle: "4 Amethyst Shards"
+	quest.412D80E53F93851E.title: "Refund: Gunslinger Guns"
+	quest.412F28695DFD49A9.quest_desc: [
+		"&6APEX #1 Siege — Long-Range Boss Artillery.&r"
+		"&e• Scaling:&r Massive Artificer scaling + &6+94% Big Cannon Path&r + &6+50% Siege Sovereign&r + &6+45% Titan Crown&r."
+		"&e• Tip:&r Credits Skill XP  Boss Loot up to 160 blocks away!"
+	]
+	quest.412F28695DFD49A9.quest_subtitle: "Artillery | Artificer"
+	quest.412F28695DFD49A9.title: "&6Nethersteel Big Cannon"
+	quest.415DCAC93343D349.quest_desc: [
+		"&cTIER 4 Apex Raid (Blood Moon Enrage <35%)&r"
+		"&eScaling:&r 6.8x HP | 1.56x DMG | +12 Armor (+40% HP/extra player)"
+		""
+		"Cursed Pyramid (Eye of Desert). Awaken with Necklace of the Desert. Enrages <35% HP!"
+		""
+		"&6Kill Bonus:&r 2 Netherite Ingots, 1 Nether Star, 64 XP, 2 Legendary Ink, 2 Ench. Gapples, 6 Precision Mech + Skill XP."
+	]
+	quest.415DCAC93343D349.quest_subtitle: "Tier 4 Apex"
+	quest.415DCAC93343D349.title: "[T4] Ancient Remnant"
+	quest.418CD961CD61D719.quest_desc: [
+		"&6S+ Single-Target Boss Deleters.&r"
+		"&e• Why S+:&r Piercing hitscan/beam damage with huge scaling; pairs with &5Blood  Void Path&r (+70% dmg + Siphon +35% Execute <45% HP)."
+	]
+	quest.418CD961CD61D719.quest_subtitle: "Boss-Melter | Blood/Void"
+	quest.418CD961CD61D719.title: "&6S+ Eldritch Blast  Sonic Boom"
+	quest.41AA096EDE90189C.quest_desc: [
+		"&eC Tier Hybrid Spellblade Dagger/Sword.&r"
+		"&e• Scaling:&r Scales with Warrior Swords (+88%) AND Wizard Spell Power (up to +24% Spell-Edge) + Vital Pierce!"
+	]
+	quest.41AA096EDE90189C.quest_subtitle: "Arcane Blade | War/Wiz"
+	quest.41AA096EDE90189C.title: "&eReliquary Magicbane"
+	quest.42C4E58CC00CBE53.quest_desc: [
+		"&bTIER 2 Boss&r"
+		"&eScaling:&r 3.5x HP | 1.32x DMG | +7 Armor (+40% HP/extra player)"
+		""
+		"Nether Gauntlet Arenas. Strike the open eye."
+		""
+		"&6Kill Bonus:&r 12 Diamonds, 2 Netherite Scrap, 32 XP, 16 Arcane Essence, 1 Epic Ink, 16 Brass + Skill XP."
+	]
+	quest.42C4E58CC00CBE53.quest_subtitle: "Tier 2"
+	quest.42C4E58CC00CBE53.title: "[T2] Nether Gauntlet"
+	quest.439435817C74F30E.quest_desc: ["Custom Endgame Recipe: Nether Star + 2x Netherite Ingots + Blaze Rods + Amethyst Blocks. Note: Terrain griefing on skills is ON."]
+	quest.439435817C74F30E.quest_subtitle: "Endgame Catalyst"
+	quest.439435817C74F30E.title: "Celestial Core"
+	quest.43D291DD2909776D.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 4.8x HP | 1.44x DMG | +9 Armor (+40% HP/extra player)"
+		""
+		"Legendary Monsters molten leviathan."
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.43D291DD2909776D.quest_subtitle: "Tier 3 Raid"
+	quest.43D291DD2909776D.title: "[T3] Lava Eater"
+	quest.44245D07C0BE790E.quest_desc: [
+		"&aTIER 1 Boss&r"
+		"&eScaling:&r 2.2x HP | 1.22x DMG | +4 Armor (+40% HP/extra player)"
+		""
+		"Savanna Umvuthana Groves. Dodge solar beams."
+		""
+		"&6Kill Bonus:&r 6 Diamonds, 16 XP, 8 Arcane Essence, 8 Brass + Skill XP to all within 48m."
+	]
+	quest.44245D07C0BE790E.quest_subtitle: "Tier 1"
+	quest.44245D07C0BE790E.title: "[T1] Umvuthi, the Sunbird"
+	quest.457431D60A289FE4.quest_desc: [
+		"&7E Tier Nether Piglin Peace Treaty.&r"
+		"&e• Verdict:&r Wear 1 piece (boots/helmet) in the Nether so Piglins ignore you; terrible durability."
+	]
+	quest.457431D60A289FE4.quest_subtitle: "E Tier | Piglin Pass"
+	quest.457431D60A289FE4.title: "&7Golden Armor"
+	quest.4679404D3C308A04.quest_desc: [
+		"&eC Tier Long-Reach Archers Mod Spear.&r"
+		"&e• Scaling:&r 1.05x + &b+88% Polearm Path&r + Sweet-Spot Reach (+40% at 2.6m+)."
+	]
+	quest.4679404D3C308A04.quest_subtitle: "Polearm | Warrior"
+	quest.4679404D3C308A04.title: "&eNetherite Spear"
+	quest.469D9DBBBB05ED3B.quest_desc: [
+		"&8F Tier Literal Plank on a Stick.&r"
+		"&e• Verdict:&r Fuel for your first furnace."
+	]
+	quest.469D9DBBBB05ED3B.quest_subtitle: "Sword | Day 1"
+	quest.469D9DBBBB05ED3B.title: "&8Wooden Sword"
+	quest.46D6869F705236F4.quest_desc: [
+		"&eTom's Simple Storage&r links all adjacent chests/barrels via an &bInventory Connector&r + &bCrafting Terminal&r."
+		"Search, craft  pull from your whole base inventory in one screen—zero complex power wiring needed!"
+	]
+	quest.46D6869F705236F4.quest_subtitle: "Unified Base Storage Grid"
+	quest.46D6869F705236F4.title: "&eTom's Simple Storage"
+	quest.470024E45733703B.quest_desc: [
+		"&8F Tier Primitive Grass Cutter.&r"
+		"&e• Verdict:&r Use for straw  early kitchen prep, not bosses."
+	]
+	quest.470024E45733703B.quest_subtitle: "Knife | Starter"
+	quest.470024E45733703B.title: "&8Flint Knife"
+	quest.473019F1F3F74971.quest_desc: [
+		"&aTIER 1 Boss&r"
+		"&eScaling:&r 2.2x HP | 1.22x DMG | +4 Armor (+40% HP/extra player)"
+		""
+		"Deep caves (follow Void Lilies). Break healing spikes!"
+		""
+		"&6Kill Bonus:&r 6 Diamonds, 16 XP, 8 Arcane Essence, 8 Brass + Skill XP to all within 48m."
+	]
+	quest.473019F1F3F74971.quest_subtitle: "Tier 1"
+	quest.473019F1F3F74971.title: "[T1] Void Blossom"
+	quest.47411B04B9DFB760.quest_desc: [
+		"&5S Tier Dungeon QoL.&r"
+		"&e• Effect:&r Pulls boss drops  XP orbs straight to you while keeping your inventory clean."
+	]
+	quest.47411B04B9DFB760.quest_subtitle: "Auto-Pickup  Storage"
+	quest.47411B04B9DFB760.title: "&5S Universal Attractor  Sophisticated Backpack"
+	quest.47718179FC4B8A3F.quest_desc: [
+		"Farmer's Delight meals give real combat buffs and Skill XP to EVERY player:"
+		"- &eHearty Meals&r (Stews, Pastas, Burgers, Curries): Absorption + Speed + Skill XP."
+		"- &6Plated Feasts + Roasts&r (Roast Chicken, Shepherd's Pie, Honey Glazed Ham, Stuffed Pumpkin): 4-9+ min of Absorption, Strength, Resistance, and Regen + big Skill XP!"
+	]
+	quest.47718179FC4B8A3F.quest_subtitle: "Pre-boss raid buffs"
+	quest.47718179FC4B8A3F.title: "Cooking + Raid Feasts"
+	quest.47F8BFF24885078A.quest_desc: [
+		"&cTIER 4 Apex Raid (Blood Moon Enrage <35%)&r"
+		"&eScaling:&r 7.2x HP | 1.60x DMG | +13 Armor (+40% HP/extra player)"
+		""
+		"Frosted Prison (Eye of Curse). Fast halberd dashes. Enrages <35% HP!"
+		""
+		"&6Kill Bonus:&r 2 Netherite Ingots, 1 Nether Star, 64 XP, 2 Legendary Ink, 2 Ench. Gapples, 6 Precision Mech + Skill XP."
+	]
+	quest.47F8BFF24885078A.quest_subtitle: "Tier 4 Apex"
+	quest.47F8BFF24885078A.title: "[T4] Maledictus"
+	quest.482EB51DB90BD06E.quest_desc: [
+		"&6APEX Maledictus Spectral Armor.&r"
+		"&e• Why APEX:&r Undying death-save passive + huge combat stats from Maledictus."
+	]
+	quest.482EB51DB90BD06E.quest_subtitle: "Cataclysm | Melee/Tank"
+	quest.482EB51DB90BD06E.title: "&6Cursium Armor"
+	quest.4863B8BFB51A115E.quest_desc: [
+		"&8F Tier Cold Protection Only.&r"
+		"&e• Verdict:&r Boots stop powder snow sinking; otherwise skip straight to Iron!"
+	]
+	quest.4863B8BFB51A115E.quest_subtitle: "F Tier | Day 1"
+	quest.4863B8BFB51A115E.title: "&8Leather Armor"
+	quest.486CEBA7AFDBA8F9.quest_desc: [
+		"Craft a &cTarget Dummy&r to test weapon combos, elemental paths, and custom enchants with live floating damage numbers!"
+		"&eNote:&r Target Dummies are excluded from Boss Raid Stats  Skill XP farming so testing never clutters chat."
+	]
+	quest.486CEBA7AFDBA8F9.quest_subtitle: "Safe DPS  Build Testing"
+	quest.486CEBA7AFDBA8F9.title: "&cTarget Dummy (MmmMmmMmmMmm)"
+	quest.492B4C188911E79A.quest_desc: [
+		"&cTop Offensive Curios for All Classes.&r"
+		"Stack these in your Curios slots (press the Curios button in your inventory) for massive free DPS."
+	]
+	quest.492B4C188911E79A.quest_subtitle: "Lifesteal, Crits  Damage"
+	quest.492B4C188911E79A.title: "&cCOMBAT  DPS"
+	quest.497F8CA1752C9FCE.quest_desc: [
+		"&fD Tier High-Base-Damage Early Cleaver.&r"
+		"&e• Scaling:&r Triggers Warrior Axe Path  Armor Sunder against armored dungeon mobs."
+	]
+	quest.497F8CA1752C9FCE.quest_subtitle: "Axe | Warrior"
+	quest.497F8CA1752C9FCE.title: "&fDiamond Axe"
+	quest.4A1AA93A7ED220A3.quest_desc: [
+		"&6APEX Ignis Greatsword — Flame Wave Crusher.&r"
+		"&e• Scaling:&r 1.16x Cataclysm Apex + counts as BOTH Sword  Greatsword!"
+		"&e• Passive:&r Soul Burn + Heavy Cleave 2.6m AoE sweep."
+	]
+	quest.4A1AA93A7ED220A3.quest_subtitle: "GS+Sword | Warrior"
+	quest.4A1AA93A7ED220A3.title: "&6The Incinerator"
+	quest.4AE5E3E7AFCE09DB.quest_desc: [
+		"&cDungeon Crawl&r adds 5-floor underground roguelike dungeons."
+		"&e• Floors 1-2:&r Early custom enchants  mats."
+		"&e• Floors 3-4:&r Mid-tier books, Rare/Epic Ink  Precision Mechanisms."
+		"&e• Floor 5:&r Endgame table with a chance at &6Boss-Relic Enchanted Books&r!"
+	]
+	quest.4AE5E3E7AFCE09DB.quest_subtitle: "5-Stage Descending Towers"
+	quest.4AE5E3E7AFCE09DB.title: "&cDungeon Crawl"
+	quest.4BCE8ABD89B8F7F0.quest_desc: [
+		"&bA Tier Drum-Fed Automatic Combat Shotgun.&r"
+		"&e• Scaling:&r +82% Shotgun Path + &c+55% Point-Blank Blast (<10m)&r + Shellshock Slow II."
+	]
+	quest.4BCE8ABD89B8F7F0.quest_subtitle: "Auto-Shotgun | Gunslinger"
+	quest.4BCE8ABD89B8F7F0.title: "&bJackhammer"
+	quest.4BDFB40A43BA5076.quest_desc: [
+		"&6APEX Flame-Dash Solar Katana.&r"
+		"&e• Scaling:&r 1.22x Apex + &c+88% Sword Path&r + &c+35% Blade Streak&r."
+		"&e• Passive:&r Iaijutsu (Every 3rd hit: +25% Slash + Speed I)."
+	]
+	quest.4BDFB40A43BA5076.quest_subtitle: "Katana | Warrior"
+	quest.4BDFB40A43BA5076.title: "&6Solaris"
+	quest.4CCE7E2E022ECD8B.quest_desc: [
+		"&5S Tier High-DPS Plasma Energy Rifle.&r"
+		"&e• Scaling:&r +110% Gun Ranks + &6+82% Heavy/Energy Path&r + Thermal Meltdown burn bonus."
+	]
+	quest.4CCE7E2E022ECD8B.quest_subtitle: "Plasma | Gunslinger"
+	quest.4CCE7E2E022ECD8B.title: "&5Plasgun"
+	quest.4CD5AED7DA41FF65.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 4.6x HP | 1.44x DMG | +9 Armor (+40% HP/extra player)"
+		""
+		"Nether Blood Monolith (Celestisynth). Drops Crimson Piece for Keres!"
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.4CD5AED7DA41FF65.quest_subtitle: "Tier 3 Raid"
+	quest.4CD5AED7DA41FF65.title: "[T3] The Traverser"
+	quest.4F5FE601FF3DA8F4.quest_desc: [
+		"&eClass Mastery:&r Pick Vanguard Oath -> expands across 21 nodes to &6Unbreakable Juggernaut&r (-20% all incoming dmg)."
+		"&bCore Roots:&r Vitality, Fortitude, Arcana."
+	]
+	quest.4F5FE601FF3DA8F4.quest_subtitle: "Exclusive Class Path"
+	quest.4F5FE601FF3DA8F4.title: "Vanguard (Tank): Oath"
+	quest.4FFDE56CDE0E654E.quest_desc: [
+		"&5S Tier Clutch Survival.&r"
+		"&e• Effect:&r Makes you temporarily invulnerable while storing damage to take later—gives time to heal or blink out."
+	]
+	quest.4FFDE56CDE0E654E.quest_subtitle: "Delayed Damage Invulnerability"
+	quest.4FFDE56CDE0E654E.title: "&5S Heartstop"
+	quest.505BF26F0CCE299B.quest_desc: [
+		"You spawn with a Quest Book, Sophisticated Backpack, 2 Warp Scrolls, 4 Beef Stews, and 16 Torches."
+		""
+		"&eKeybinds to check first (Options -> Controls):&r"
+		"- &f[K]&r — Open Skill Trees"
+		"- &f[M]&r — Xaero's World Map"
+		"- &f[B]&r — Sophisticated Backpack"
+		"- &f[R] / [V]&r — Iron's Spells Cast and Spell Wheel"
+	]
+	quest.505BF26F0CCE299B.quest_subtitle: "First 60 seconds"
+	quest.505BF26F0CCE299B.title: "Welcome + Starter Kit"
+	quest.50B8F41AF7D0AA7D.quest_desc: [
+		"&7E Tier Early Wizard Spellbook (6 Slots).&r"
+		"&e• Tip:&r Huge upgrade over Copper Book for starting your Elemental School."
+	]
+	quest.50B8F41AF7D0AA7D.quest_subtitle: "Spellbook | Wizard"
+	quest.50B8F41AF7D0AA7D.title: "&7Iron Spell Book"
+	quest.50D07C7C0890A071.quest_desc: [
+		"&dThree Curios accessory mods&r pack dungeons  loot chests with unique passives:"
+		"&e• Artifacts:&r Found in underground campsites  mimics."
+		"&e• Relics:&r Level up abilities as you use them!"
+		"&e• Nameless Trinkets:&r Rare craftable  lootable curios with wild build effects."
+	]
+	quest.50D07C7C0890A071.quest_subtitle: "Curios Slot Accessories"
+	quest.50D07C7C0890A071.title: "&dArtifacts, Relics  Trinkets"
+	quest.50FC0B042E413FC1.quest_desc: [
+		"&aTIER 1 Boss&r"
+		"&eScaling:&r 2.5x HP | 1.25x DMG | +5 Armor (+40% HP/extra player)"
+		""
+		"Summoned via Infernal Evil Pumpkin (Born in Chaos)."
+		""
+		"&6Kill Bonus:&r 6 Diamonds, 16 XP, 8 Arcane Essence, 8 Brass + Skill XP to all within 48m."
+	]
+	quest.50FC0B042E413FC1.quest_subtitle: "Tier 1"
+	quest.50FC0B042E413FC1.title: "[T1] Lord Pumpkinhead"
+	quest.51191A9616DBC805.quest_desc: [
+		"&aB Tier Rocket-Propelled Sidearm.&r"
+		"&e• Scaling:&r +82% Pistol Path + &6+65% High Noon&r every 3rd/4th shot + Speed I."
+	]
+	quest.51191A9616DBC805.quest_subtitle: "Pistol | Gunslinger"
+	quest.51191A9616DBC805.title: "&aGyrojet Pistol"
+	quest.51CF54156E5B4E35.quest_desc: [
+		"&bGear Paths (Pick 1 of 4 — 27 nodes each, +108% maxed):&r"
+		"- &fShield + Bulwark:&r 25%/40% Thorns reflect + -15%/-25% Boss dmg + Shield-bearer melee scaling."
+		"- &fPaladin Hammers + Maces:&r +88% Hammer/Mace/Paladins dmg + Aegis Ward Absorption/Resistance and ally heal proc."
+		"- &fGauntlets + Heavy Plate:&r Armor Slam adds 45%/70% of total Armor as flat bonus melee + Gauntlet scaling."
+	]
+	quest.51CF54156E5B4E35.quest_subtitle: "27-node paths"
+	quest.51CF54156E5B4E35.title: "Vanguard (Tank): Weapon Paths"
+	quest.5235ADEC510EEA7A.quest_desc: [
+		"&4Enhanced Celestials&r adds lunar night events:"
+		"&e• Blood Moon:&r Harder mobs, higher spawn caps  extra tension."
+		"&e• Blue Moon:&r Luck boost for dungeon looting  enchanting!"
+		"&e• Harvest Moon:&r Accelerated crop growth for Culinarians."
+	]
+	quest.5235ADEC510EEA7A.quest_subtitle: "Blood, Blue  Harvest Moons"
+	quest.5235ADEC510EEA7A.title: "&4Enhanced Celestials"
+	quest.52FD2A671764024D.quest_desc: [
+		"&bA Tier Born in Chaos Tank/Bruiser Set.&r"
+		"&e• Tip:&r Strong mid-late defense with aggressive combat set bonuses."
+	]
+	quest.52FD2A671764024D.quest_subtitle: "Born in Chaos | Melee"
+	quest.52FD2A671764024D.title: "&bDark Metal Armor"
+	quest.535611D7A6A512BC.quest_desc: [
+		"&9A Tier Exploration  Base Return.&r"
+		"&e• Effect:&r Charge boosts sprint/attack speed; Recall warps you safely back to your spawn/bed."
+	]
+	quest.535611D7A6A512BC.quest_subtitle: "Speed Buff / Home Warp"
+	quest.535611D7A6A512BC.title: "&9A Charge  Recall"
+	quest.535E3BBF3CF47971.quest_desc: [
+		"&eC Tier High-Fire-Rate Brass SMG.&r"
+		"&e• Scaling:&r +82% Heavy/Energy Path + rapid Overheat ignite procs."
+	]
+	quest.535E3BBF3CF47971.quest_subtitle: "SMG | Gunslinger"
+	quest.535E3BBF3CF47971.title: "&eGale SMG"
+	quest.5376FD35CE4C6DD8.quest_desc: [
+		"&bA Tier Endgame Scorched Marksman Rifle.&r"
+		"&e• Scaling:&r +82% Rifle Path + &b+60% Long-Range Zero&r + Deadeye Mark."
+	]
+	quest.5376FD35CE4C6DD8.quest_subtitle: "Sniper | Gunslinger"
+	quest.5376FD35CE4C6DD8.title: "&bAstella"
+	quest.539347B1B260C111.quest_desc: [
+		"&aTIER 1 Boss&r"
+		"&eScaling:&r 2.4x HP | 1.24x DMG | +5 Armor (+40% HP/extra player)"
+		""
+		"Snowy biomes guarding an Ice Crystal."
+		""
+		"&6Kill Bonus:&r 6 Diamonds, 16 XP, 8 Arcane Essence, 8 Brass + Skill XP to all within 48m."
+	]
+	quest.539347B1B260C111.quest_subtitle: "Tier 1"
+	quest.539347B1B260C111.title: "[T1] Frostmaw"
+	quest.5395AE7A6FB5EDE4.quest_desc: [
+		"&7E Tier Artificer's Best Friend.&r"
+		"&e• Tip:&r Essential for building Mechs  Big Cannons (scales lightly with Overclocked Gadgets)."
+	]
+	quest.5395AE7A6FB5EDE4.quest_subtitle: "Tool | Artificer"
+	quest.5395AE7A6FB5EDE4.title: "&7Create Wrench"
+	quest.5396D8B89D5AAB64.quest_desc: [
+		"&7E Tier Black-Powder Scattergun.&r"
+		"&e• Tip:&r Fun early Shotgun Path starter before Combat Shotgun."
+	]
+	quest.5396D8B89D5AAB64.quest_subtitle: "Shotgun | Gunslinger"
+	quest.5396D8B89D5AAB64.title: "&7Blunderbuss"
+	quest.53AB3BC9422FC1D2.quest_desc: [
+		"&8F TIER — DAY-1 / MEME / BARE-MINIMUM GEAR&r"
+		"&cReplace immediately! Wooden/Stone/Gold tools, Copper Book, Flintlock  Bare Stick.&r"
+		"Only here for Day-1 survival, memes, or flexing a boss kill on your friends."
+	]
+	quest.53AB3BC9422FC1D2.quest_subtitle: "Day-1 / Meme / Bare Minimum"
+	quest.53AB3BC9422FC1D2.title: "&8F TIER"
+	quest.53DF31C440C5A1B8.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 5.0x HP | 1.45x DMG | +10 Armor (+40% HP/extra player)"
+		""
+		"Legendary Monsters desert colossus."
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.53DF31C440C5A1B8.quest_subtitle: "Tier 3 Raid"
+	quest.53DF31C440C5A1B8.title: "[T3] Dune Sentinel"
+	quest.53DF95E819CE4292.quest_desc: [
+		"&aB Tier Armor-Cracking Heavy Arbalest.&r"
+		"&e• Scaling:&r 1.05x + &b+88% Crossbow Path&r + +15% vs armored targets + Hunter's Mark."
+	]
+	quest.53DF95E819CE4292.quest_subtitle: "Crossbow | Ranger"
+	quest.53DF95E819CE4292.title: "&aNetherite Heavy Crossbow"
+	quest.553073E7E47029DF.quest_desc: [
+		"&aEssential Quality-of-Life  World Event Mods!&r"
+		"Everything from interactive in-world cooking to unified base storage, DPS testing, and lunar events."
+	]
+	quest.553073E7E47029DF.quest_subtitle: "Hands-On Delight, Storage  Moons"
+	quest.553073E7E47029DF.title: "&aQOL, COOKING  WORLD"
+	quest.557575EADF42B9A8.quest_desc: [
+		"&bA Tier Harbinger Continuous Chainsaw.&r"
+		"&e• Scaling:&r 1.10x Cataclysm + continuous shredding DPS that bypasses normal swing tempo."
+	]
+	quest.557575EADF42B9A8.quest_subtitle: "Chainsaw | Warrior"
+	quest.557575EADF42B9A8.title: "&bMeat Shredder"
+	quest.5614EECFD62AD07C.quest_desc: [
+		"Press &e[K]&r to open your &a9 custom skill trees&r (never lost on death):"
+		""
+		"- &aCore Roots (119 nodes):&r 7 radial stats + 21 hybrid bridges."
+		"- &dClass Mastery (147 nodes — Exclusive):&r Pick ONE of 7 Class Oaths at the center and expand outward across 21 nodes."
+		"- &cWeapon + Elemental Paths (19 nodes per path):&r Dedicated exclusive weapon-type and magic-school trees for EVERY class! Individual nodes are modest, but completing all 19 nodes grants massive total power (+70% specific mastery + signature combat effects)."
+		""
+		"&7Commands: &e/pathcheck&7 (active paths), &e/raidstats&7 (boss board), &e/packcheck&7 (pack health check), &e/respec&7 (refund)."
+	]
+	quest.5614EECFD62AD07C.quest_subtitle: "Core, Class Mastery, Weapon Paths"
+	quest.5614EECFD62AD07C.title: "Skill Trees [K]"
+	quest.568998D81C07D47E.quest_desc: [
+		"&6Tuning:&r 1.32x | Longbows"
+		""
+		"Arrowless piercing laser bow! Scales with Ranged Damage + Longbows Longshot path."
+	]
+	quest.568998D81C07D47E.quest_subtitle: "1.32x | Longbows"
+	quest.568998D81C07D47E.title: "Rainfall Serenity"
+	quest.56E5DBCA310DD40D.quest_desc: [
+		"&6Massive Artificer Expansion!&r"
+		"Build flying warships, walking battle-mechs, and custom cockpit control panels—all protected  boosted by your Artificer Skill Tree!"
+	]
+	quest.56E5DBCA310DD40D.quest_subtitle: "Aeronautics, Walkers  Panels"
+	quest.56E5DBCA310DD40D.title: "&6MECHS  AIRSHIPS"
+	quest.572483410FFA0A06.quest_desc: [
+		"&aEarly:&r Expanded Combat Katanas, Claymores, Halberds"
+		"&bMid:&r Born in Chaos, Fabled Weaponry, Wrought Axe"
+		"&6Apex:&r Celestisynth, The Incinerator, Soul Render"
+	]
+	quest.572483410FFA0A06.quest_subtitle: "Recommended loadout"
+	quest.572483410FFA0A06.title: "Warrior: Gear"
+	quest.579099291D68C04F.quest_desc: [
+		"&aB Tier Heavy-Caliber Hand Cannon.&r"
+		"&e• Scaling:&r +82% Pistol Path + huge High Noon burst crits."
+	]
+	quest.579099291D68C04F.quest_subtitle: "Revolver | Gunslinger"
+	quest.579099291D68C04F.title: "&aOsgood .50"
+	quest.57A23AF17EDC588B.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 5.2x HP | 1.46x DMG | +10 Armor (+40% HP/extra player)"
+		""
+		"End Ruined Citadel (Eye of Void)."
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.57A23AF17EDC588B.quest_subtitle: "Tier 3 Raid"
+	quest.57A23AF17EDC588B.title: "[T3] Ender Guardian"
+	quest.59225CCBAE7E9418.quest_desc: ["Full build reset — refunds 100% of spent points across ALL 9 trees while keeping all XP and levels! Chat shortcut: &e/respec all&r"]
+	quest.59225CCBAE7E9418.quest_subtitle: "2 Diamonds"
+	quest.59225CCBAE7E9418.title: "Refund: ALL 9 Skill Trees"
+	quest.595019BEE49FAD68.quest_desc: [
+		"&fD Tier Expanded Combat Arsenal (Katanas, Claymores, Scythes, Rapiers, Gauntlets).&r"
+		"&e• Scaling:&r 1.04x + triggers every class passive (Iaijutsu, Vital Pierce, Heavy Cleave, Reaper's Reach)!"
+	]
+	quest.595019BEE49FAD68.quest_subtitle: "Katana/GS/Scythe | War"
+	quest.595019BEE49FAD68.title: "&fExpanded Combat Weapons"
+	quest.5A17A7A54B3A98D0.quest_desc: [
+		"&8E / F TIER — BARE MINIMUM ARMOR&r"
+		"Golden Armor (breaks instantly) and Leather Armor (Day-1 only)."
+	]
+	quest.5A17A7A54B3A98D0.quest_subtitle: "Bare Minimum / Meme"
+	quest.5A17A7A54B3A98D0.title: "&8E / F TIER"
+	quest.5B03AFD192701522.quest_desc: [
+		"&eC Tier Brass Lever-Action Carbine.&r"
+		"&e• Scaling:&r +82% Rifle Path + cheap brass ammo for sustained dungeon runs."
+	]
+	quest.5B03AFD192701522.quest_subtitle: "Carbine | Gunslinger"
+	quest.5B03AFD192701522.title: "&eWinnie Repeater"
+	quest.5B6671930824D569.quest_desc: [
+		"&5S TIER — SPECIALIZED CLASS ARMOR&r"
+		"Best-in-slot class armor for Wizards, Rangers, Paladins  Artificers."
+	]
+	quest.5B6671930824D569.quest_subtitle: "Endgame Class Sets"
+	quest.5B6671930824D569.title: "&5S TIER ARMOR"
+	quest.5B9B08BD65AB36FA.quest_desc: [
+		"&5S Tier Shoulder-Mounted Missile  Void Cannon.&r"
+		"&e• Scaling:&r 1.14x Cataclysm Apex + full Heavy/Energy Gun Path  Gun Ranks."
+	]
+	quest.5B9B08BD65AB36FA.quest_subtitle: "Heavy Gun | Gunslinger"
+	quest.5B9B08BD65AB36FA.title: "&5Void Assault Shoulder"
+	quest.5CC43179B0F1783B.quest_desc: [
+		"&4TIER 5 FINAL BOSS (Blood Moon Enrage <35%)&r"
+		"&eScaling:&r 9.5x HP | 1.75x DMG | +16 Armor (+40% HP/extra player)"
+		""
+		"Nether Burning Arena (Eye of Flame). Summon with Burning Ashes. Enrages <35% HP!"
+		""
+		"&6Kill Bonus:&r 3 Netherite Ingots, 2 Nether Stars, 64 XP, 3 Legendary Ink, 3 Ench. Gapples, 8 Precision Mech + Skill XP."
+	]
+	quest.5CC43179B0F1783B.quest_subtitle: "Tier 5 Final"
+	quest.5CC43179B0F1783B.title: "[T5 FINAL] Ignis"
+	quest.5CD99BA6B9B0FD1E.quest_desc: [
+		"&9A Tier PvP  Caster Counter.&r"
+		"&e• Effect:&r Cancels enemy spells/buffs and locks fast mobs in place."
+	]
+	quest.5CD99BA6B9B0FD1E.quest_subtitle: "Interrupt  Lockdown"
+	quest.5CD99BA6B9B0FD1E.title: "&9A Counterspell  Root"
+	quest.5D48816E329ED0B8.quest_desc: [
+		"&9A Tier Midgame Progression.&r"
+		"&e• Tip:&r Easy to craft early; hold 8-10 spells while you farm Legendary Ink from Tier 3+ bosses."
+	]
+	quest.5D48816E329ED0B8.quest_subtitle: "Midgame Workhorses"
+	quest.5D48816E329ED0B8.title: "&9A Diamond  Gold Spellbooks"
+	quest.5E918BD352A7DA34.quest_desc: [
+		"&6Hands-On Delight&r transforms Farmer's Delight into hands-on cooking with NO GUI screens!"
+		"Drop ingredients straight into the open Cooking Pot, stir with a spoon, and chop right on the Cutting Board. Hoppers/automation still work!"
+	]
+	quest.5E918BD352A7DA34.quest_subtitle: "Interactive In-World Cooking"
+	quest.5E918BD352A7DA34.title: "&6Hands-On Delight"
+	quest.5EB3A6ACF8B42443.quest_desc: [
+		"&bA Tier Harbinger Wither-Missile Launcher.&r"
+		"&e• Scaling:&r 1.14x Cataclysm Apex + Heavy/Energy Gun Path + explosive bursts."
+	]
+	quest.5EB3A6ACF8B42443.quest_subtitle: "Heavy Gun | Gunslinger"
+	quest.5EB3A6ACF8B42443.title: "&bWither Assault Shoulder"
+	quest.5EB9A444977D7A0C.quest_desc: ["Refunds 100% of spent points in Core Roots. Chat shortcut: &e/respec core&r"]
+	quest.5EB9A444977D7A0C.quest_subtitle: "4 Amethyst Shards"
+	quest.5EB9A444977D7A0C.title: "Refund: Core Roots"
+	quest.5F5E05204CFE882B.quest_desc: [
+		"&5S Tier Fused Storm-Forge Hammer (Infernal Forge + Astrape).&r"
+		"&e• Scaling:&r 1.10x Cataclysm + &e+88% Paladin Hammer&r / &4+88% Axe&r + Concussive Slam."
+	]
+	quest.5F5E05204CFE882B.quest_subtitle: "Storm Hammer | Tank/War"
+	quest.5F5E05204CFE882B.title: "&5Brontes"
+	quest.5F6A54817777BA3A.quest_desc: [
+		"- &eSophisticated Backpacks:&r Craft Magnet, Feeding, Pickup, and Stack Upgrades early."
+		"- &bWaystones:&r Activate in villages and bases for fast travel."
+		"- &aTom's Simple Storage:&r Connect a Crafting Terminal to a wall of chests for searchable storage."
+	]
+	quest.5F6A54817777BA3A.quest_subtitle: "Base QOL essentials"
+	quest.5F6A54817777BA3A.title: "Backpacks, Waystones + Storage"
+	quest.5F82C727ADB7D904.quest_desc: [
+		"&bA Tier Paladins  Priests Endgame Warhammer.&r"
+		"&e• Scaling:&r 1.05x + &e+88% Paladin Hammer&r + Aegis Ward 8 HP Party Heal + casts Paladin spells!"
+	]
+	quest.5F82C727ADB7D904.quest_subtitle: "Hammer | Vanguard"
+	quest.5F82C727ADB7D904.title: "&bNetherite Great Hammer"
+	quest.607F9724BE0B3CA7.quest_desc: [
+		"&5S Tier Harbinger Rapid Laser Minigun.&r"
+		"&e• Scaling:&r 1.14x Cataclysm Apex + &6+82% Heavy/Energy Path&r + &6+40% Overheat vs Burning&r."
+	]
+	quest.607F9724BE0B3CA7.quest_subtitle: "Heavy Gun | Gunslinger"
+	quest.607F9724BE0B3CA7.title: "&5Laser Gatling"
+	quest.619C89D660C436D9.quest_desc: [
+		"&5S Tier Kiting Speed.&r"
+		"&e• Effect:&r Massive movement speed multiplier for Rangers, Gunslingers  Wizards."
+	]
+	quest.619C89D660C436D9.quest_subtitle: "Extreme Sprint Speed"
+	quest.619C89D660C436D9.title: "&5S Running Shoes  Roller Skates (Relics)"
+	quest.61E30D7F5E7001DB.quest_desc: [
+		"&6Tuning:&r 1.28x | Greatswords"
+		""
+		"High-mobility wind greatsword (mountain ore Y=100-320). Scales with Greatswords path."
+	]
+	quest.61E30D7F5E7001DB.quest_subtitle: "1.28x | Greatswords"
+	quest.61E30D7F5E7001DB.title: "Breezebreaker"
+	quest.61F3D784005D7996.quest_desc: [
+		"&aB Tier Born in Chaos Heavy Cleaver.&r"
+		"&e• Scaling:&r 1.06x + &4+88% Axe Path&r + Armor Sunder vs heavy armor."
+	]
+	quest.61F3D784005D7996.quest_subtitle: "Greataxe | Warrior"
+	quest.61F3D784005D7996.title: "&aGreat Reaper Axe"
+	quest.61FEC4A3146AF6E0.quest_desc: [
+		"&bA TIER — RELIABLE RAID ARMOR&r"
+		"Strong all-class protection capable of handling Tier 1-3 Bosses cleanly."
+	]
+	quest.61FEC4A3146AF6E0.quest_subtitle: "Boss-Ready Sets"
+	quest.61FEC4A3146AF6E0.title: "&bA TIER ARMOR"
+	quest.629160FC58B89635.quest_desc: [
+		"&eC Tier Classic Pump-Action Dungeon Sweeper.&r"
+		"&e• Scaling:&r +82% Shotgun Path + Point-Blank Blast + Shellshock Slow II."
+	]
+	quest.629160FC58B89635.quest_subtitle: "Shotgun | Gunslinger"
+	quest.629160FC58B89635.title: "&eCombat Shotgun"
+	quest.632AF6743020AB72.quest_desc: [
+		"&aYUNG's Better Dungeons&r overhauls Zombie, Skeleton, Spider  Nether dungeons—all upgraded with custom pack loot."
+		"&e• Explorer's Compass:&r Locate any structure (Cataclysm, Dungeons Arise, Strongholds)."
+		"&e• Nature's Compass:&r Locate any biome for bosses  materials."
+	]
+	quest.632AF6743020AB72.quest_subtitle: "Reworked Dungeons + Locators"
+	quest.632AF6743020AB72.title: "&aYUNG's Dungeons  Compasses"
+	quest.6409776A21C71832.quest_desc: [
+		"&fD Tier Midgame Butcher Knife.&r"
+		"&e• Scaling:&r Full Culinarian Butcher scaling (+138% maxed) + fast swings."
+	]
+	quest.6409776A21C71832.quest_subtitle: "Knife | Culinarian"
+	quest.6409776A21C71832.title: "&fDiamond Knife"
+	quest.643E166B3DA80B09.quest_desc: [
+		"&fD Tier Create Contraption Crusher.&r"
+		"&e• Scaling:&r Triggers Artificer Mech Arm scaling when mounted on contraptions."
+	]
+	quest.643E166B3DA80B09.quest_subtitle: "Mech | Artificer"
+	quest.643E166B3DA80B09.title: "&fCrushing Wheel Ram"
+	quest.64C277AD214A6ED5.quest_desc: [
+		"&eClass Mastery:&r Pick Culinarian Oath -> expands across 21 nodes to &6Grand Culinarian&r (+1 Feast Buff Tier, huge Luck/HP)."
+		"&bCore Roots:&r Vitality, Fortune and Industry, Might."
+	]
+	quest.64C277AD214A6ED5.quest_subtitle: "Exclusive Class Path"
+	quest.64C277AD214A6ED5.title: "Culinarian (Cook): Oath"
+	quest.6516CCDC2EFBEC58.quest_desc: ["Refunds 100% of spent points in this tree so you can switch weapon/school paths. Chat shortcut: &e/respec mage&r"]
+	quest.6516CCDC2EFBEC58.quest_subtitle: "4 Amethyst Shards"
+	quest.6516CCDC2EFBEC58.title: "Refund: Wizard Schools"
+	quest.65271927AC8CB80F.quest_desc: [
+		"&eClass Mastery:&r Pick Warrior Oath at the center of Class Mastery -> expands across 21 nodes to &6Blade Sovereign&r (+22% Boss Melee)."
+		"&bCore Roots:&r Might, Agility, Vitality."
+	]
+	quest.65271927AC8CB80F.quest_subtitle: "Exclusive Class Path"
+	quest.65271927AC8CB80F.title: "Warrior: Oath"
+	quest.65C988F9D4FABEC1.quest_desc: [
+		"&6APEX Boss-Buster Soul Greataxe.&r"
+		"&e• Scaling:&r 1.24x Apex + &4+88% Axe/Hammer Path&r + &4+38% Cataclysmic Sunder&r."
+		"&e• Passive:&r Sundering Rend shreds high-armor bosses  applies Weakness."
+	]
+	quest.65C988F9D4FABEC1.quest_subtitle: "Greataxe | Warrior"
+	quest.65C988F9D4FABEC1.title: "&6Poltergeist"
+	quest.661FC3E6A23CC5EC.quest_desc: [
+		"&fD Tier BONK Pan + Portable Stove!&r"
+		"&e• Scaling:&r Triggers full Butcher Path (Tenderize 2.8m AoE Cleave + Weakness II) AND cooks food!"
+	]
+	quest.661FC3E6A23CC5EC.quest_subtitle: "Skillet | Culinarian"
+	quest.661FC3E6A23CC5EC.title: "&fSkillet"
+	quest.6730F3C604307C2D.quest_desc: [
+		"&bA Tier Ender-Rune Slam Hammer.&r"
+		"&e• Scaling:&r 1.10x Cataclysm + &e+88% Paladin Hammer&r  &4+88% Axe/Hammer&r + 3rd-hit Shockwave."
+	]
+	quest.6730F3C604307C2D.quest_subtitle: "Hammer | Tank/Warrior"
+	quest.6730F3C604307C2D.title: "&bVoid Forge"
+	quest.67882343D50AD209.quest_desc: [
+		"&6APEX #1 Heavy Raid Armor.&r"
+		"&e• Why APEX:&r Massive Armor + Toughness + Fire Immunity + Ignitium Elytra Chestplate upgrade!"
+	]
+	quest.67882343D50AD209.quest_subtitle: "Cataclysm | Tank/War"
+	quest.67882343D50AD209.title: "&6Ignitium Armor"
+	quest.6867E996CB4A3FF3.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 3.4x HP | 1.28x DMG | +9 Armor (+40% HP/extra player)"
+		""
+		"Deep Dark apex hunter."
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.6867E996CB4A3FF3.quest_subtitle: "Tier 3 Raid"
+	quest.6867E996CB4A3FF3.title: "[T3] The Warden"
+	quest.688F75346A30EEB7.quest_desc: [
+		"&bTIER 2 Boss&r"
+		"&eScaling:&r 3.5x HP | 1.32x DMG | +7 Armor (+40% HP/extra player)"
+		""
+		"Underground Catacombs (Iron's Spells)."
+		""
+		"&6Kill Bonus:&r 12 Diamonds, 2 Netherite Scrap, 32 XP, 16 Arcane Essence, 1 Epic Ink, 16 Brass + Skill XP."
+	]
+	quest.688F75346A30EEB7.quest_subtitle: "Tier 2"
+	quest.688F75346A30EEB7.title: "[T2] Dead King"
+	quest.691B5E8F429AD123.quest_desc: [
+		"&8F Tier Heavy Day-1 Chopper.&r"
+		"&e• Verdict:&r Decent crit damage for 5 minutes before iron."
+	]
+	quest.691B5E8F429AD123.quest_subtitle: "Axe | Starter"
+	quest.691B5E8F429AD123.title: "&8Stone Axe"
+	quest.69CC65829C1C55FE.quest_desc: [
+		"&5Top Spellbooks  Mod Addon Schools.&r"
+		"Upgrade scrolls at the Arcane Anvil using Rare, Epic, and Legendary Ink dropped by Tier 2-5 Bosses."
+	]
+	quest.69CC65829C1C55FE.quest_subtitle: "Best Spellbooks  Addons"
+	quest.69CC65829C1C55FE.title: "&5BOOKS  SCHOOLS"
+	quest.69F3F09019A89DAB.quest_desc: [
+		"&6Tuning:&r 1.26x | Polearms"
+		""
+		"Cryogenic scythe (cold biome ore <Y=60). Scales with Polearms and Scythes path."
+	]
+	quest.69F3F09019A89DAB.quest_subtitle: "1.26x | Polearms"
+	quest.69F3F09019A89DAB.title: "Frostbound"
+	quest.6B7C6FAB59E7E9B3.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 5.0x HP | 1.45x DMG | +10 Armor (+40% HP/extra player)"
+		""
+		"Legendary Monsters necrotic terror."
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.6B7C6FAB59E7E9B3.quest_subtitle: "Tier 3 Raid"
+	quest.6B7C6FAB59E7E9B3.title: "[T3] Withered Abomination"
+	quest.6B8E785DB2E4426F.quest_desc: [
+		"&5S Tier School-Specific Archmage Robes.&r"
+		"&e• Synergy:&r Stacks directly with your Wizard Elemental Focus Tree (+70% school dmg)."
+	]
+	quest.6B8E785DB2E4426F.quest_subtitle: "ISS | Fire/Ice/Lt/Blood"
+	quest.6B8E785DB2E4426F.title: "&5Elemental Wizard Robes"
+	quest.6BD241DEA783F18F.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 4.8x HP | 1.42x DMG | +8 Armor (+40% HP/extra player)"
+		""
+		"Ruler of The End."
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.6BD241DEA783F18F.quest_subtitle: "Tier 3 Raid"
+	quest.6BD241DEA783F18F.title: "[T3] Ender Dragon"
+	quest.6D24AFE227F75AEE.quest_desc: [
+		"&7E TIER — EARLY GAME STARTER WEAPONS&r"
+		"&8First-hour Iron gear, Vanilla Bow, Shield, Iron Spellbook  Black-Powder Guns.&r"
+		"Gets you through caves, villages, and your very first Dungeon Crawl floors."
+	]
+	quest.6D24AFE227F75AEE.quest_subtitle: "Early Game Starters"
+	quest.6D24AFE227F75AEE.title: "&7E TIER"
+	quest.6D88D50DEB7B4C32.quest_desc: ["&bBest Defensive  Quality-of-Life Curios.&r"]
+	quest.6D88D50DEB7B4C32.quest_subtitle: "Anti-Death, Magnet  Loot"
+	quest.6D88D50DEB7B4C32.title: "&bSURVIVAL  UTILITY"
+	quest.6D8C73CEBCAFE242.quest_desc: [
+		"&eC Tier Reliable Vanilla Endgame Sword.&r"
+		"&e• Scaling:&r +88% Sword Path + Blade Streak + Custom Melee Enchants (Bloodthirst/Executioner)."
+	]
+	quest.6D8C73CEBCAFE242.quest_subtitle: "Sword | Warrior"
+	quest.6D8C73CEBCAFE242.title: "&eNetherite Sword"
+	quest.6E00FBC97C3335FF.quest_desc: [
+		"&5S Tier On-Demand Invisibility.&r"
+		"&e• Effect:&r Great backup stealth slot when sniping during daytime."
+	]
+	quest.6E00FBC97C3335FF.quest_subtitle: "Toggleable Stealth"
+	quest.6E00FBC97C3335FF.title: "&5S Scarf of Invisibility (Artifacts)"
+	quest.6E16CDD6DF93098C.quest_desc: [
+		"&7E Tier Scrap-Tier Early Rifle.&r"
+		"&e• Tip:&r Cheap to craft; great for leveling Gunslinger Focus XP early."
+	]
+	quest.6E16CDD6DF93098C.quest_subtitle: "Rifle | Gunslinger"
+	quest.6E16CDD6DF93098C.title: "&7Makeshift Rifle"
+	quest.6E3957A8E5F33E1C.quest_desc: [
+		"&bTIER 2 Boss&r"
+		"&eScaling:&r 3.2x HP | 1.30x DMG | +6 Armor (+40% HP/extra player)"
+		""
+		"Legendary Monsters icy colossus."
+		""
+		"&6Kill Bonus:&r 12 Diamonds, 2 Netherite Scrap, 32 XP, 16 Arcane Essence, 1 Epic Ink, 16 Brass + Skill XP."
+	]
+	quest.6E3957A8E5F33E1C.quest_subtitle: "Tier 2"
+	quest.6E3957A8E5F33E1C.title: "[T2] Frostbitten Golem"
+	quest.6FEC5CD45CB36B81.quest_desc: [
+		"&6S+ Boss Survival Lifesavers.&r"
+		"&e• Effect:&r Abyssal Shroud negates/teleports away from incoming hits; Oakskin gives massive damage reduction."
+	]
+	quest.6FEC5CD45CB36B81.quest_subtitle: "Damage Immunity / Tank"
+	quest.6FEC5CD45CB36B81.title: "&6S+ Abyssal Shroud  Oakskin"
+	quest.7108DA4BE799186D.quest_desc: [
+		"&6Best Curios for Ghost Sniper  Stealth Assassin Builds.&r"
+		"Kill bosses and players from render distance before they even know you're there."
+	]
+	quest.7108DA4BE799186D.quest_subtitle: "Unseen Assassin Curios"
+	quest.7108DA4BE799186D.title: "&6STEALTH  SNIPER"
+	quest.7200719481B9416B.quest_desc: [
+		"&aB Tier Custom-Ammo Magazine Pistol.&r"
+		"&e• Scaling:&r Full &6+82% Gunslinger Pistol Path&r + High Noon + custom elemental magazines!"
+	]
+	quest.7200719481B9416B.quest_subtitle: "Pistol | Gunslinger"
+	quest.7200719481B9416B.title: "&aReliquary Handgun"
+	quest.723D01430C0C5C27.quest_desc: [
+		"&8F Tier Starter Spellbook (5 Slots).&r"
+		"&e• Verdict:&r Entry ticket into Iron's Spells — swap to Iron/Gold Book quickly."
+	]
+	quest.723D01430C0C5C27.quest_subtitle: "Spellbook | Wizard"
+	quest.723D01430C0C5C27.title: "&8Copper Spell Book"
+	quest.72508736E2624EFD.quest_desc: [
+		"&5S Tier Addon Spells.&r"
+		"&e• Mods:&r GTBC's Geomancy Plus (earth/tectonic bursts), ISS: Magic From The East (spirit/blade arts), Somake  Aeromancy."
+	]
+	quest.72508736E2624EFD.quest_subtitle: "Addon Spell Schools"
+	quest.72508736E2624EFD.title: "&5S Geomancy Plus  Magic From The East"
+	quest.72B7227CFC3C943B.quest_desc: [
+		"&bA Tier Reliable All-Rounder.&r"
+		"&e• Tip:&r Stack &6Adamant Plating III&r + &cVitality III&r + &eLast Stand&r to become unkillable!"
+	]
+	quest.72B7227CFC3C943B.quest_subtitle: "Vanilla | All Classes"
+	quest.72B7227CFC3C943B.title: "&bVanilla Netherite Armor"
+	quest.72B820716AA98502.quest_desc: [
+		"&bA Tier Vanilla Density V / Wind Burst Smasher.&r"
+		"&e• Scaling:&r Dual &e+88% Paladin Hammer&r + &4+88% Axe/Hammer&r + 3rd-hit Concussive Slam!"
+	]
+	quest.72B820716AA98502.quest_subtitle: "Mace | Vanguard/War"
+	quest.72B820716AA98502.title: "&bHeavy Mace"
+	quest.73A1AC756F10F973.quest_desc: [
+		"&bA Tier Archers Mod Premier Sniper Longbow.&r"
+		"&e• Scaling:&r 1.05x + &a+88% Longbow Path&r + &a+65% Longshot&r + Pinpoint Volley."
+	]
+	quest.73A1AC756F10F973.quest_subtitle: "Longbow | Ranger"
+	quest.73A1AC756F10F973.title: "&bNetherite Longbow"
+	quest.745CB4458D5BC49E.quest_desc: [
+		"&7E Tier Heavy Black-Powder Pistol.&r"
+		"&e• Tip:&r Hits hard at close range, slow single-shot reload."
+	]
+	quest.745CB4458D5BC49E.quest_subtitle: "Pistol | Gunslinger"
+	quest.745CB4458D5BC49E.title: "&7Handcannon"
+	quest.752FF20C5C26C3B2.quest_desc: [
+		"&6Tuning:&r 1.30x | Axes"
+		""
+		"Massive burst Void greataxe. Scales with Axes, Greataxes and Hammers path."
+	]
+	quest.752FF20C5C26C3B2.quest_subtitle: "1.30x | Axes"
+	quest.752FF20C5C26C3B2.title: "Poltergeist"
+	quest.766BE4C81DA657D9.quest_desc: [
+		"&eC Tier Fast Born in Chaos Cutlass.&r"
+		"&e• Scaling:&r 1.06x + &c+88% Sword Path&r + triggers Iaijutsu 3rd-hit +25% Slash + Speed I!"
+	]
+	quest.766BE4C81DA657D9.quest_subtitle: "Katana/Sword | Warrior"
+	quest.766BE4C81DA657D9.title: "&eSoul Cutlass"
+	quest.76AF95227B0BB55B.quest_desc: [
+		"&eClass Mastery:&r Pick Artificer Oath -> expands across 21 nodes to &6Titan Commander&r (+45% Boss Siege dmg)."
+		"&bCore Roots:&r Fortune and Industry, Fortitude, Vitality. Seated pilots are 100% immune to self-damage!"
+	]
+	quest.76AF95227B0BB55B.quest_subtitle: "Exclusive Class Path"
+	quest.76AF95227B0BB55B.title: "Artificer (Engineer): Oath"
+	quest.76F31A1AB4D5A8D7.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 5.0x HP | 1.46x DMG | +10 Armor (+40% HP/extra player)"
+		""
+		"Parries frontal hits; immune past 15 blocks — fight close!"
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.76F31A1AB4D5A8D7.quest_subtitle: "Tier 3 Raid"
+	quest.76F31A1AB4D5A8D7.title: "[T3] Possessed Paladin"
+	quest.779BA7E96CBAE063.quest_desc: [
+		"&6S+ #1 Mob-Clearing  Boss-Shock Spells.&r"
+		"&e• Why S+:&r Chains across entire dungeon rooms and triggers &bTempest Archmage&r (+70% Lightning +28% Boss Shock + Slow)."
+	]
+	quest.779BA7E96CBAE063.quest_subtitle: "Lightning | AoE + Boss Shock"
+	quest.779BA7E96CBAE063.title: "&6S+ Chain Lightning  Ball Lightning"
+	quest.77BC68E84F2F63C5.quest_desc: [
+		"&fD Tier Vanilla Piercing / Multishot Crossbow.&r"
+		"&e• Scaling:&r Triggers Ranger Crossbow Path (+15% Armor-Crack Bolt + Hunter's Mark)!"
+	]
+	quest.77BC68E84F2F63C5.quest_subtitle: "Crossbow | Ranger"
+	quest.77BC68E84F2F63C5.title: "&fCrossbow"
+	quest.7A00000000000100.quest_desc: [
+		"&6&lWELCOME TO THE GAME MECHANICS GUIDE!&r"
+		"This chapter explains &ehow the pack's custom combat, Boss progression, and craftable Relic systems work&r, plus a vague look at what each class feels like at endgame -- without spoiling hidden counters or exact secret builds."
+		""
+		"&a&lKEY SYSTEMS COVERED BELOW:&r"
+		"&7- 5-Tier Non-Skippable Boss Currencies and Personal Inventory Loot Delivery"
+		"&7- Blood Moon Slayer Ledger (/slayer) and First-Clear Bonus Bounties"
+		"&7- Craftable Class-Bound Boss Relics (85 Relics in JEI, scaled from B-Tier to S+ APEX)"
+		"&7- Manual Ballistics, All-Block Wallbang, Stealth, Vehicles, and Squad Play"
+		"&7- A Vague Endgame Class Teaser so everyone can pick a class they will love!"
+	]
+	quest.7A00000000000100.quest_subtitle: "How Every Custom System Works -- Zero Counter Spoilers"
+	quest.7A00000000000100.title: "Game Mechanics and Endgame Teaser"
+	quest.7A00000000000102.quest_desc: [
+		"&6&lHOW TO GET BOSS RELIC BOOKS (5 BOSS TIERS):&r"
+		"Bosses drop Relic Enchanted Books directly on death alongside Boss Currencies:"
+		""
+		"&7- &fTier 1 Bosses (Starter -- Currency Only, No Relics):&r"
+		"&7  Elder Guardian, Ferrous Wroughtnaut, Umvuthi, Frostmaw, Void Blossom, Sir/Lord Pumpkinhead -> drops &c1x Crimson Shard&r."
+		"&7- &eTier 2 Bosses (55% Chance for 1x Starter/Utility Relic Book):&r"
+		"&7  Night Lich, Nether Gauntlet, Obsidilith, Dead King, Frostbitten Golem, Overgrown Colossus, Cloud Golem, Shulker Mimic -> drops &c2x Crimson Shards&r + Relic roll."
+		"&7- &bTier 3 Bosses (100% Guaranteed 1x Tier 3 Relic Book -- Lv.1):&r"
+		"&7  Wither, Ender Dragon, Warden, Traverser, Ancient Guardian, Lava Eater, Withered Abomination, Possessed Paladin, Dune Sentinel, Obliterator, Netherite Monstrosity, Ender Guardian -> drops &51-2x Abyssal Cores&r + 1x Relic Book."
+		"&7- &dTier 4 Raid Bosses (100% Guaranteed 1x Tier 4 Relic Book -- Lv.1-2):&r"
+		"&7  The Harbinger, Ancient Remnant, Maledictus, Scylla -> drops &61x Eclipse Heart&r + &51x Abyssal Core&r + 1x Relic Book."
+		"&7- &cTier 5 Apex Bosses (100% Guaranteed 2x MAX-LEVEL Relic Books!):&r"
+		"&7  The Leviathan and Ignis -> drops &62x Eclipse Hearts&r + &52x Abyssal Cores&r + &l2x Max-Level Relic Books!&r"
+	]
+	quest.7A00000000000102.quest_subtitle: "Where to Hunt From Early Game to Raid Endgame"
+	quest.7A00000000000102.title: "Step 1: Which Bosses Drop Relics (5-Tier Ladder)"
+	quest.7A00000000000104.quest_desc: [
+		"&c&l3 RULES YOU MUST KNOW BEFORE FIGHTING A BOSS:&r"
+		""
+		"&61. The 50% Real Combat Rule:&r"
+		"&7Players must deal at least &e50% of the Boss's Max HP&r in real combat. Killing a boss with suffocation, lava traps, cramming, or the void forfeits ALL Relic Books, Boss Currencies, and Boss XP!"
+		""
+		"&62. 30-Minute Same-Boss Fatigue:&r"
+		"&7Killing the exact same boss type again within &e30 minutes&r locks Relic Books, Boss Currencies, and Boss XP. Rotate to a DIFFERENT boss on the ladder instead of spamming one!"
+		""
+		"&63. Hazardous Arena Drop Protection + Squad Sharing:&r"
+		"&7- If Ignis, Lava Eater, or Ender Dragon dies over lava or void, the Relic Book and Boss Currencies are automatically delivered safely to the killer's feet!"
+		"&7- Form a squad with &e/ftbteams party create&r so everyone gets Boss XP and AoE relics never hit teammates."
+	]
+	quest.7A00000000000104.quest_subtitle: "50% Combat Rule, 30-Minute Fatigue and Safe Drops"
+	quest.7A00000000000104.title: "Step 2: Boss Drop Rules (Do Not Lose Your Books!)"
+	quest.7A00000000000106.quest_desc: [
+		"&6&lHOW TO PUT RELICS ON YOUR GEAR:&r"
+		"&71. Hover over any Relic Enchanted Book in your inventory -- the very first tag tells you &b[Slot: ...]&r (for example, &b[Slot: Helmet]&r or &b[Slot: Bow or Crossbow]&r)."
+		"&72. Open an &eAnvil&r, put the matching weapon, tool, shield, or armor piece on the left and the Relic Book on the right."
+		"&73. To upgrade a Lv.1 Relic to Lv.2 (or Lv.2 -> Lv.3 for Phase Rounds, Phantom Arrow, Titan Slayer), either combine two equal-level books in an Anvil OR hunt Tier 4-5 Bosses for max-level books!"
+		""
+		"&e&lIMPORTANT FOR ARTIFICER, CULINARIAN AND WIZARD:&r"
+		"&7- Almost all Wizard, Artificer, Vanguard, and Culinarian relics go on your &fARMOR&r (Helmet, Chestplate, Leggings, Boots) so they work while casting spells, piloting Mechs/Cannons, or eating Feasts!"
+		"&7- Artificer armor relics also fit directly onto &6Create Diving Helmets, Create Backtanks, Create Diving Boots, and Goggles!&r"
+		"&7- After equipping your gear, type &e/enchdebug&r in chat to confirm every single relic is detected."
+	]
+	quest.7A00000000000106.quest_subtitle: "Anvil Guide, Upgrading Lv.1 -> Lv.2 and Armor Slots"
+	quest.7A00000000000106.title: "Step 3: How to Apply, Upgrade and Slot Relics"
+	quest.7A00000000000108.quest_desc: [
+		"&6&lMANUAL ACTIVE RELIC CONTROLS (ZERO KEYBIND CONFLICTS):&r"
+		"&7- &cWarrior (Titan's Cleave):&r Aim at a foe (4-22m) and &fRight-Click&r melee weapon -> Shadow-Lunge Blink!"
+		"&7- &9Vanguard (Gravity Bastion):&r Hold a Shield + &fCrouch + Right-Click&r -> Yank all enemies within 12m!"
+		"&7- &dWizard (Prismatic Rift):&r Hold Spellbook/Staff + &fCrouch + Right-Click&r -> 12m Blink + Darkness Cloud!"
+		"&7- &aArcher (Windpiercer):&r Hold Bow/Crossbow + &fCrouch + Right-Click&r -> 10m Gale Dash!"
+		"&7- &bGunslinger (Ghost Ghillie):&r Hold Sniper + &fCrouch Still 1.5s&r -> Invisibility Stealth Cloak!"
+		"&7- &6Artificer (Orbital Laser):&r Hold Create/Artificer gear (or Artificer Oath) + &fCrouch + Right-Click&r -> Paint 48m Orbital Laser!"
+		"&7- &eCulinarian (Aromatic Broth):&r Hold Knife or Skillet + &fRight-Click&r -> Deploy 7m Healing Steam Aura!"
+		""
+		"&a&lLIVE VERIFICATION COMMANDS:&r"
+		"&7- &e/packcheck&r (verifies 91/91 enchants) | &e/enchdebug&r (shows active relics on your gear)"
+		"&7- &e/testaim&r (tests Seeker/Phase aim ray) | &e/testfx&r (previews cinematic VFX)"
+	]
+	quest.7A00000000000108.quest_subtitle: "How to Trigger Every Manual Relic Ability"
+	quest.7A00000000000108.title: "Step 4: Active Keybinds and Test Commands"
+	quest.7A00000000000110.quest_desc: [
+		"&6&lHOW COMBAT SCALING WORKS:&r"
+		"&7- Press &e[K]&r for your Skill Trees: &cCore Stats&r (cap Lv.120), &eClass Mastery&r (1 Exclusive Class Oath), and your unlocked &bFocus Tree&r."
+		"&7- Focus XP is earned through real combat using matching gear or spells -- no dummies, passive mobs, or spawner farms."
+		"&7- Type &e/pathcheck&r anytime to see your active Focus Path rank, scaling %, and weapon classification."
+		"&7- Global PvP damage is tuned with a dynamic &eArmor-Scaled Burst Cap&r and anti-pellet armor/shield durability protection."
+	]
+	quest.7A00000000000110.quest_subtitle: "How Real Combat Levels Your Build"
+	quest.7A00000000000110.title: "Combat Scaling and Focus Paths"
+	quest.7A00000000000120.quest_desc: [
+		"&c&lNO BOSS SKIPPING -- EVERY TIER MATTERS:&r"
+		"&7- Bosses drop &e5 distinct non-upconvertible currencies&r: &cCrimson Shard (T1)&r, &dDread Sigil (T2)&r, &5Abyssal Core (T3)&r, &6Eclipse Heart (T4)&r, and &4Sovereign Ember (T5 Titans)&r."
+		"&7- &aAnti-Hoarding Personal Loot:&r Boss currencies and materials teleport &fstraight into every participating raider's inventory&r on kill! Nobody can vacuum or hoard the boss drop."
+		"&7- &bSlayer Ledger (/slayer):&r Your FIRST kill on every unique boss grants &e+1 Bonus Currency&r and climbs your permanent PvE Slayer Rank (up to +25% Boss XP and +20% PvE Boss Damage at 28+ unique bosses!)."
+		"&7- &eCraftable Boss Summon Tokens (JEI):&r Once you defeat a boss tier naturally, craft expensive Tier 1-5 Summoning Tokens to summon rematches in a clear 7x6x7 arena (dry land for land bosses, open ocean for aquatic bosses; Crouch + Right-Click to pick!)."
+		"&7- &cIntegrity Rules:&r Players must deal >=50% Boss HP in real combat, and repeat kills of the same boss within 30m lock Boss loot and XP."
+	]
+	quest.7A00000000000120.quest_subtitle: "Personal Inventory Loot + First-Clear Double Bounties (/slayer)"
+	quest.7A00000000000120.title: "5-Tier Boss Ladder and Slayer Ledger"
+	quest.7A00000000000122.quest_desc: [
+		"&c&lPUT ALL 3 ON: MELEE WEAPON (MAINHAND)&r"
+		""
+		"&61. Titan's Cleave (Lv.1-2 | Drops: T3/T4/T5):&r"
+		"&7- &fActive:&r Aim at a foe (4-22m) and &fRight-Click&r to &6Shadow-Lunge Blink&r right onto them (blinks through <=4 walls on Glowing targets!) for +35%/+50% next hit + Speed II and Resistance I (5.5s/4s CD)."
+		"&7- &fPassive:&r Openers on targets >=70% HP deal +22%/+34% (+26%/+40% vs Bosses) + Weakness II."
+		""
+		"&62. Phantom Guillotine (Lv.1-2 | Drops: T4/T5):&r"
+		"&7- Strikes vs low-HP targets (<=30% mob / <=15% boss or player) deal +45%/+70% PvE (+25%/+35% PvP) execution damage."
+		"&7- Securing a kill &cINSTANTLY RESETS Titan's Cleave Shadow-Lunge cooldown!&r"
+		""
+		"&63. Soul Reaver (Lv.1-2 | Drops: T3/T5):&r"
+		"&7- Inflicts Weakness, siphons 3/5 HP on hit (1.5s CD), and deals +18%/+30% execute dmg below 50% HP."
+	]
+	quest.7A00000000000122.quest_subtitle: "Titan's Cleave, Phantom Guillotine, Soul Reaver (Melee)"
+	quest.7A00000000000122.title: "Warrior Weapons I: Lunge and Execute"
+	quest.7A00000000000124.quest_desc: [
+		"&c&lMELEE WEAPON RELICS:&r"
+		"&64. Sundering Wave (Lv.1-2 | Drops: T3/T4/T5):&r Every 3rd melee hit unleashes a 4.0m shockwave AND fires a &616m Piercing Slash Wave&r straight ahead (48%/68% dmg + Slowness II)."
+		"&65. Crimson Tempest (Lv.1-2 | Drops: T4/T5):&r Every 5th hit erupts a 4.2m crimson vortex (48%/68% AoE) healing 3.5/5.5 HP per enemy struck (cap 14 HP)."
+		"&66. Blood Frenzy (Lv.1-2 | Drops: T3/T4/T5):&r Kills grant 8s Strength, Speed, Haste and heal 3/5 HP; Boss hits grant Haste."
+		""
+		"&c&lCHESTPLATE RELIC:&r"
+		"&67. Blood Pact (Lv.1-2 | Slot: Chestplate | Drops: T4/T5):&r"
+		"&7- Heavy or lethal hits dropping you <=40% HP trigger &42.5s of Undying Rage&r (cannot drop below 1 HP, +30%/+45% melee dmg and 20% melee lifesteal; 35s CD)!"
+		"&7- &fWeakness:&r 35s cooldown; CC or kiting out the 2.5s window leaves you at 1 HP."
+	]
+	quest.7A00000000000124.quest_subtitle: "Sundering Wave, Crimson Tempest, Blood Frenzy, Blood Pact"
+	quest.7A00000000000124.title: "Warrior Weapons II and Chest: Wave and Rage"
+	quest.7A00000000000130.quest_desc: [
+		"&a&l41 STANDARD CUSTOM ENCHANTMENTS:&r"
+		"&7- Obtained from the &eEnchanting Table&r and dungeon/structure loot chests (early, mid, endgame)."
+		"&7- Cover core combat stats, spellcasting efficiency, armor durability protection, passive out-of-combat gear repair, debuff reduction, and scope/stealth gear."
+		""
+		"&d&l85 OATH-BOUND CRAFTABLE CLASS BOSS RELICS:&r"
+		"&7- Boss Relics are NO LONGER random RNG boss drops -- you &ecraft the exact Relic Books you want&r in a Crafting Table using Boss Currencies (check &eJEI&r!)."
+		"&7- Stronger relics cost higher-tier Boss Currencies: &fB-Tier (T1-T2)&r -> &aA-Tier (T2-T3)&r -> &bS-Tier (T3-T4)&r -> &6S+ APEX (T4-T5 Titans + Nether Star)&r!"
+	]
+	quest.7A00000000000130.quest_subtitle: "126 Custom Enchantments Total (Oath-Bound Relics)"
+	quest.7A00000000000130.title: "Standard Enchants (41) vs Boss Relics (85)"
+	quest.7A00000000000132.quest_desc: [
+		"&9&lPUT ON CHESTPLATE OR SHIELD:&r"
+		"&61. Bulwark Nova (Lv.1-2 | Drops: T3/T4/T5):&r Shield-blocking blasts ranged attackers up to &b80m&r away with a &6Radiant Counter-Beam&r (14/22 PvP, 32/50 PvE + Slow II + 8s Glowing!) and slams melee foes 5.2m (7s CD). Also slams on heavy hits <=65% HP."
+		"&62. Aegis Mirror (Lv.1-2 | Drops: T3/T4/T5):&r Blocking or taking hits reflects 40%/58% damage back (cap 24 PvP / 85 PvE) + grants Resistance I and Absorption (6s CD)."
+		""
+		"&9&lPUT ON CHESTPLATE:&r"
+		"&63. Last Stand (Lv.1-2 | Drops: T3/T5):&r Dropping <=35% HP grants Resistance II, Absorption II/III, Regen II and cleanses Wither/Poison/Weakness (30s CD)."
+		"&64. Celestial Ward (Lv.1-2 | Drops: T4/T5):&r Passive -12%/-20% incoming Boss and PvP damage + burst Absorption II on heavy hits (14s CD)."
+	]
+	quest.7A00000000000132.quest_subtitle: "Bulwark Nova, Aegis Mirror, Last Stand, Celestial Ward"
+	quest.7A00000000000132.title: "Vanguard Counters: Chestplate and Shield"
+	quest.7A00000000000134.quest_desc: [
+		"&65. Martyr's Vow (Lv.1-2 | Slot: Helmet | Drops: T4/T5):&r"
+		"&7- Whenever a squadmate within 26m drops <=45% HP, automatically shields them with Absorption III, Regen II and Resistance I, and heals you 5/8 HP (14s CD)."
+		""
+		"&66. Gravity Bastion (Lv.1-2 | Slot: Leggings | Drops: T4/T5):&r"
+		"&7- &fActive:&r Hold a Shield + &fCrouch + Right-Click&r (10s CD) to slam the ground and &byank all enemies within 12m&r straight into your thorns with Slowness III and Weakness II!"
+		""
+		"&67. Citadel Dome (Lv.1-2 | Slot: Boots | Drops: T4/T5):&r"
+		"&7- Blocking 3 hits (18s CD) deploys a &e6m Golden Sanctuary Ring for 5s&r granting all teammates inside Resistance II, Absorption, and &a-40% incoming projectile damage!&r"
+	]
+	quest.7A00000000000134.quest_subtitle: "Martyr's Vow, Gravity Bastion, Citadel Dome"
+	quest.7A00000000000134.title: "Vanguard Control and Squad: Helm, Legs, Boots"
+	quest.7A00000000000140.quest_desc: [
+		"&6&lHOW TO FORGE AND EQUIP RELICS:&r"
+		"&71. Search any Relic Book in &eJEI&r to view its Crafting Table recipe (each class has its own emblem + Boss Currencies)."
+		"&72. Hover the crafted book to read its &b[Slot: ...]&r tag, then apply it to matching gear in an &eAnvil&r."
+		"&73. Craft a 2nd Lv.1 book and merge them in an Anvil to reach &eLv.2&r (and Lv.2 + Lv.2 -> Lv.3 where supported)!"
+		""
+		"&e&lSLOT RULES TO REMEMBER:&r"
+		"&7- &cClass Oath Lock:&r Class Boss Relics only activate for players holding that class's Oath (check &e/enchdebug&r!). Universal Boss Damage and all 41 Standard Enchants work for everyone."
+		"&7- Many class relics go on &fArmor&r (all 4 slots!), &fShields&r, &6Create Diving Gear / Backtanks&r, and &eFarmer's Delight Knives / Skillets&r -- with lowered Anvil costs so you can stack your build cleanly!"
+		"&7- Firearm relics may accept &fAny Gun&r OR a specific gun type (Snipers, Pistols, Shotguns, Heavy/SMG, Ordnance)."
+	]
+	quest.7A00000000000140.quest_subtitle: "JEI Recipes, Anvil Merging and Armor/Tool Slots"
+	quest.7A00000000000140.title: "Crafting, Slotting and Upgrading Relics"
+	quest.7A00000000000142.quest_desc: [
+		"&d&lHELMET RELICS:&r"
+		"&61. Chronomancy (Lv.1-2 | Drops: T3/T5):&r Passive Spell CDR + &bTime Rubberband&r -- every 3rd spell marks target's spot and yanks them back 2.5s later (max 18m pull, Slow II + Fatigue II; applies burst+slow on Bosses/pilots)."
+		"&62. Arcane Cataclysm (Lv.1-2 | Drops: T3/T5):&r Every 3rd spell erupts a 4.5m nova (45%/65%) AND chains purple Hex Lightning to 3/4 distinct foes within 15m (+ 3s Darkness, Weakness II, Slow II, Glowing)."
+		"&63. Silence Hex (Lv.1-2 | Drops: T4/T5):&r 25%/40% chance on spell hit (10s CD) to inflict Nausea, Mining Fatigue II and &5jam enemy Seeker Lock and Boss Relic procs for 3s!&r"
+		""
+		"&d&lCHESTPLATE RELICS:&r"
+		"&64. Null Barrier (Lv.1-2 | Drops: T4/T5):&r &5Phase-Parry&r -- any heavy hit (>=6) <=70% HP (14s CD) NEGATES the hit, sidesteps 4m, grants 4s -35% ward, jams Seeker Lock and blinds attacker (2.5s Darkness)!"
+		"&65. Astral Overdrive (Lv.1-2 | Drops: T4/T5):&r Passive Spell Power/Mana + every 3rd spell spawns a 6m &5Gravity Yoink&r (Levitation II 1.2s)."
+	]
+	quest.7A00000000000142.quest_subtitle: "Chronomancy, Cataclysm, Silence Hex, Null Barrier, Astral"
+	quest.7A00000000000142.title: "Wizard Disruption: Helmet and Chestplate"
+	quest.7A00000000000144.quest_desc: [
+		"&d&lLEGGINGS RELICS:&r"
+		"&66. Leyline Surge (Lv.1-2 | Drops: T3/T4/T5):&r Every 4th spell grants 5s of +22%/+35% spell dmg, Speed II, Jump Boost II, Regen I, and a 1.5s Invisibility mirage flicker (12s CD)."
+		"&67. Mirror Swap (Lv.1-2 | Drops: T4/T5):&r Every 4th spell within 24m (12s CD; non-boss, unseated) &dswaps positions&r between you and the target and blinds them with 2.5s Darkness!"
+		""
+		"&d&lBOOTS RELIC:&r"
+		"&68. Prismatic Rift (Lv.1-2 | Drops: T4/T5):&r"
+		"&7- &fManual Active:&r Hold Spellbook/Staff + &fCrouch + Right-Click&r (9s CD) to blink 12m forward, leaving behind a 5m Darkness (3s) and Slowness III cloud!"
+		"&7- &fAuto-Escape:&r Dropping <=45% HP auto-blinks you 9m away with 1.5s Resistance III, 4s Invis, Speed II, Abs II and a 5.5m Frost Nova (12s CD)."
+	]
+	quest.7A00000000000144.quest_subtitle: "Leyline Surge, Mirror Swap, Prismatic Rift"
+	quest.7A00000000000144.title: "Wizard Mobility and Trolling: Legs and Boots"
+	quest.7A00000000000150.quest_desc: [
+		"&6&l4 WAYS RELICS ACTIVATE IN COMBAT:&r"
+		"&7- &aCadence / On-Hit:&r Fire automatically every Nth melee, spell, arrow, or gun hit (watch your action bar!)."
+		"&7- &bDefensive / Shield / Low-HP:&r Trigger when blocking, taking heavy hits, landing from a drop, or dropping low."
+		"&7- &eConsumable / Nourished:&r Trigger on eating meals/food or while holding Regeneration/Absorption."
+		"&7- &cManual Actives:&r Some relics trigger on &fRight-Click&r, &fCrouch + Right-Click&r (ground or mid-air), or &fCrouching Still&r with matching gear -- read each book's tooltip!"
+	]
+	quest.7A00000000000150.quest_subtitle: "Passive, Cadence, Defensive and Active Controls"
+	quest.7A00000000000150.title: "How Relic Triggers and Controls Work"
+	quest.7A00000000000152.quest_desc: [
+		"&a&lPUT ON: BOW OR CROSSBOW (MAINHAND)&r"
+		""
+		"&61. Windpiercer (Lv.1-2 | Drops: T3/T4/T5):&r"
+		"&7- &fSweet Spot (8m-45m):&r +25%/+38% PvE (+18%/+28% PvP) + Speed II, Jump Boost II and light knockback within 18m."
+		"&7- &fActive Dash:&r Hold Bow + &fCrouch + Right-Click&r (6s CD) for a clean 10m Gale Dash!"
+		""
+		"&62. Duelist's Rhythm (Lv.1-2 | Drops: T3/T4/T5):&r"
+		"&7- Consecutive hits on the SAME target (within 6s) stack +8%/+12% damage up to 4x (+32%/+48%) + Speed I and Haste I! Resets if you switch targets."
+		""
+		"&63. Phantom Salvo (Lv.1-2 | Drops: T3/T5 | Bows and Guns):&r"
+		"&7- Every 4th/3rd shot deals +35%/+45% burst + Glowing and Weakness II, and heals you 3/5 HP on bow hits!"
+	]
+	quest.7A00000000000152.quest_subtitle: "Windpiercer, Duelist's Rhythm, Phantom Salvo (Bow/Crossbow)"
+	quest.7A00000000000152.title: "Archer Core: Sweet Spot, Rhythm and Sustain"
+	quest.7A00000000000154.quest_desc: [
+		"&a&lBOW / CROSSBOW RELICS:&r"
+		"&64. Starfall Volley (Lv.1-2 | Drops: T3/T4/T5):&r Locks onto targets up to 65m; every 3rd or crouched shot (2s CD) drops a staggered &e3-Pillar Starlight Barrage&r (+38%/+55% direct + 2 delayed pillars + 4.5m Glowing/Slow zone)."
+		"&65. Phantom Arrow (Lv.1-3 | Drops: T4/T5):&r Pierces 4/6/8 cover blocks up to 55m (-4%/block) AND triggers &d1/2/2 delayed Mirage Echo follow-up hits&r (25%/30% dmg each) on every hit!"
+		""
+		"&a&lBOOTS RELIC:&r"
+		"&66. Ricochet Feather (Lv.1-2 | Slot: Boots | Drops: T4/T5):&r"
+		"&7- Bow shots fired mid-air deal &f+30%/+45% Aerial Crit&r damage, grant 1.5s Slow Falling, and kick you slightly backward for aerial dueling!"
+	]
+	quest.7A00000000000154.quest_subtitle: "Starfall Volley, Phantom Arrow, Ricochet Feather"
+	quest.7A00000000000154.title: "Archer Barrage, Echoes and Aerial Boots"
+	quest.7A00000000000160.quest_desc: [
+		"&b&lRANGED AND BALLISTIC RULES:&r"
+		"&7- &fZero Auto-Aim on Guns:&r High-tier sniper optics resolve dead-on crosshair shots as instant hitscan (14m+) with zero bullet drop -- you MUST actually aim!"
+		"&7- &fAll-Block Wallbang:&r Wall-piercing enchants punch through &cANY solid block material&r (including Obsidian, Netherite, and Bedrock) up to their block cap with per-block damage decay and visible trails."
+		"&7- &fSee-Through Sightlines:&r Leaves, glass, panes, bars, fences, chains, grates, and ladders never block ranged rays."
+		"&7- &fSniper Exhaustion:&r Casting escape spells or dashing >5.5m within 4s of firing a sniper inflicts brief fatigue (Pistols and Shotguns are exempt!)."
+	]
+	quest.7A00000000000160.quest_subtitle: "Zero Auto-Aim -- Pure Crosshair Skill"
+	quest.7A00000000000160.title: "Ballistics, Manual Hitscan and Wallbang"
+	quest.7A00000000000162.quest_desc: [
+		"&b&lSNIPER / RIFLE EXCLUSIVE:&r"
+		"&61. Seeker Rounds (Lv.1-2 | Drops: T4/T5):&r Auto-locks visible targets at &b14m-160m/256m&r (sees through leaves/glass) -> suppressed instant auto-aim rail strike (-10% PvP; jammed by EMP/Hex; blocked by Ghost Veil >20m and Blood Moon Mask >24m)."
+		""
+		"&b&lANY GUN (SCORCHED GUNS, RELIQUARY, CATACLYSM):&r"
+		"&62. Phase Rounds (Lv.1-3 | Drops: T4/T5):&r Pierces &f6 / 10 / 14&r non-obsidian solid blocks up to 160m (-4%/block, max -45%; Obsidian, Crying Obsidian, Reinforced Deepslate, Netherite stop it)."
+		"&63. Apex Railcharge (Lv.1-2 | Drops: T3/T5):&r Every 5th/4th shot fires hyper-velocity (+40% spd) for +42%/+55% sonic-boom dmg + Glowing and Weakness."
+		"&64. Ricochet Slug (Lv.1-2 | Drops: T3/T4/T5):&r Every 3rd hit bounces to 2/3 foes within 8.5m for 55%/75% dmg."
+		"&65. Deadman's Chamber (Lv.1-2 | Drops: T3/T4/T5):&r Shooting <=60% HP grants +22%/+35% dmg + Speed II and Absorption (8s CD)."
+	]
+	quest.7A00000000000162.quest_subtitle: "Seeker Rounds, Phase Rounds, Railcharge, Ricochet, Deadman"
+	quest.7A00000000000162.title: "Gunslinger Ballistics: Snipers and Guns"
+	quest.7A00000000000164.quest_desc: [
+		"&66. Ghost Ghillie (Lv.1-2 | Slot: Leggings | Drops: T4/T5):&r"
+		"&7- Crouch completely still for &f1.5s&r while holding a sniper/gun to cloak invisible and prime &8+30%/+45% Phantom Opener&r damage with a suppressed shot!"
+		"&7- &fWeakness:&r Breaks immediately when you move, shoot, take damage, or enter an Artificer 18m EMP Dome (3s re-cloak lock)."
+		""
+		"&67. Quickdraw Holster (Lv.1-2 | Slot: Boots | Drops: T3/T5):&r"
+		"&7- Your first gun shot within 3s of swapping weapons (or after 3s out of combat; 8s CD) fires a &e+35%/+50% First-Strike Crit&r + 3s Speed II!"
+		"&7- &fCombo Tip:&r Pair Quickdraw Holster with a melee finisher swap when someone rushes inside your 14m Seeker dead-zone."
+	]
+	quest.7A00000000000164.quest_subtitle: "Ghost Ghillie (Legs) and Quickdraw Holster (Boots)"
+	quest.7A00000000000164.title: "Gunslinger Stealth and Swap: Legs and Boots"
+	quest.7A00000000000170.quest_desc: [
+		"&5&lANONYMITY AND DETECTION RULES:&r"
+		"&7- Equip &5Assassin Masks&r in your &eCurios Head Slot&r (keeping your helmet!) to hide your nametag and conceal your name as &8Unknown Assassin&r on PvP kills and Boss announcements."
+		"&7- Masks lose 10 durability per PvP kill and repair in crafting with &cCrimson Shard + Phantom Membrane&r."
+		"&7- Stealth cloaks, high-tier masks, scope highlights, and tech fields interact dynamically during fights."
+	]
+	quest.7A00000000000170.quest_subtitle: "Curios Masks, Anonymity and Detection"
+	quest.7A00000000000170.title: "Stealth, Masks and Vision Mechanics"
+	quest.7A00000000000172.quest_desc: [
+		"&6&lHELMET / CREATE DIVING HELMET / GOGGLES:&r"
+		"&61. Tesla Coil (Lv.1-2 | Craft in JEI):&r &b18m EMP Anti-Sniper Dome&r -- cuts incoming wall-phased hits on you and teammates by -35%, jams enemy Seeker Locks, &creveals cloaked Ghost Ghillie snipers&r, and auto-zaps 3/5 foes within 12m every 2.5s (18/32 PvE)!"
+		"&62. Orbital Laser (Lv.1-2 | Craft in JEI):&r &fCrouch + Right-Click&r aimed up to 48m (18s CD) paints a pulsing crimson beacon -> &c1.0s impact in PvE / 2.0s telegraphed impact with warning alert in PvP&r!"
+		""
+		"&6&lCHESTPLATE / CREATE BACKTANK:&r"
+		"&63. Kinetic Overclock (Lv.1-2 | Craft in JEI):&r +20%/+32% Mech, Cannon, Gadget and Artificer damage + rapidly repairs held tools in combat or while seated!"
+		"&64. Auto-Turret Drone (Lv.1-2 | Craft in JEI):&r While in combat, fires a homing electric bolt every 2s at the nearest foe within 16m (12/20 PvE, 6/10 PvP + Glowing)!"
+	]
+	quest.7A00000000000172.quest_subtitle: "Tesla Coil, Orbital Laser (2.0s PvP Telegraph), Kinetic Overclock, Drone"
+	quest.7A00000000000172.title: "Artificer Head and Chest (+ Create Gear)"
+	quest.7A00000000000174.quest_desc: [
+		"&65. Overdrive Chassis (Lv.1-2 | Slot: Leggings | Drops: T4/T5):&r"
+		"&7- Heavy hits while seated, holding Create gear, or as Artificer trigger Absorption II/III, Speed II and a 4.8m kinetic knockback blast (15/24 PvE; 9s CD)."
+		""
+		"&66. Siege Capacitor (Lv.1-2 | Slot: Boots / Create Diving Boots | Drops: T3/T4/T5):&r"
+		"&7- Every 3rd Mech, Cannon, or weapon hit calls down an &6Orbital Siege Shell&r (+35%/+52% direct dmg + 4.8m explosive fire shockwave and knockback)!"
+		""
+		"&e&lBONUS SLOTS FOR ARTIFICERS:&r"
+		"&7- Put &fTitan Slayer (Boss Bane)&r on your &6Create Potato Cannon&r or &6Create Wrench&r!"
+		"&7- Put &fBlast Deflector&r on Leggings (-12%/lvl explosion dmg) and &fArchitect's Reach&r on Helmet (+block reach)."
+	]
+	quest.7A00000000000174.quest_subtitle: "Overdrive Chassis, Siege Capacitor + Standard Tech Enchants"
+	quest.7A00000000000174.title: "Artificer Legs, Boots and Bonus Tools"
+	quest.7A00000000000180.quest_desc: [
+		"&6&lVEHICLE AND CONTRAPTION COMBAT RULES:&r"
+		"&7- &eSeated Pilot Attribution:&r Create Mechs, Mechanical Saws/Drills, Big Cannons, and Potato Cannons credit the seated pilot for Skill XP, Boss damage share, and Raid Stats."
+		"&7- &eSelf-Protection:&r Seated pilots cannot hurt themselves with their own contraption saws/drills."
+		"&7- &eTech Enchanting:&r Create Diving Helmets, Backtanks, Diving Boots, Goggles, Potato Cannons, and Wrenches support custom enchantments in an Anvil."
+		"&7- &cServer Safety:&r World-griefing nuclear/antimatter/singularity warheads are recipe-disabled."
+	]
+	quest.7A00000000000180.quest_subtitle: "Pilot Attribution, Self-Protection and Tech Gear"
+	quest.7A00000000000180.title: "Create Mechs, Cannons and Vehicles"
+	quest.7A00000000000182.quest_desc: [
+		"&61. Ambrosia Aura (Lv.1-2 | Slot: Helmet | Drops: T3/T4/T5):&r"
+		"&7- Eating any Farmer's Delight meal unleashes a &628m Golden Sanctuary&r cleansing Poison, Wither, Weakness, Slowness and Darkness + granting Absorption III/IV, Regen II, 4s Resistance II (+Strength I at Lv.2; 12s CD)!"
+		""
+		"&62. Feast's Blessing (Lv.1-2 | Slot: Chestplate | Drops: T2/T5):&r"
+		"&7- Passive +Max HP and Healing Received + triggers Regen, Absorption and Speed on Farmer's Delight meals (12s CD)."
+		""
+		"&63. Hearthfire Baste (Lv.1-2 | Slot: Leggings | Drops: T3/T4/T5):&r"
+		"&7- While you have Absorption or Regen, gain +16%/+26% weapon dmg and -14%/-22% incoming Boss dmg."
+		""
+		"&64. Iron Stomach (Lv.1-2 | Slot: Boots | Drops: T3/T4/T5):&r"
+		"&7- Eating &fANY food&r (10s CD) grants a 16m Squad Comfort Shield (Absorption II/III, 3s Resistance I) and purges Poison, Hunger and Nausea!"
+	]
+	quest.7A00000000000182.quest_subtitle: "Ambrosia Aura, Feast's Blessing, Hearthfire Baste, Iron Stomach"
+	quest.7A00000000000182.title: "Culinarian Armor: Sanctuary and Comfort"
+	quest.7A00000000000184.quest_desc: [
+		"&65. Aromatic Broth (Lv.1-2 | Slot: FD Knife or Skillet | Craft in JEI):&r"
+		"&7- &fActive:&r Hold your Knife or Skillet (mainhand or offhand) and &fRight-Click&r (12s CD) to drop a &a7m Soothing Steam Aura for 5s&r that pulses heals (2/3.5 HP) and cleanses Poison, Wither, Darkness and Weakness from all teammates inside!"
+		""
+		"&66. Royal Banquet (Lv.1-2 | Slot: Chestplate, FD Knife, or Skillet | Craft in JEI):&r"
+		"&7- Eating a Feast or Hearty Meal heals nearby teammates (26m) for 6/10 HP and extends meal durations +25%/+45% (14s CD; works for ALL classes!)."
+		""
+		"&67. Searing Cleaver (Lv.1-2 | Slot: FD Knife, Skillet, or Melee | Craft in JEI):&r"
+		"&7- Ignites foes (+22%/+35% vs burning/weakened), erupts a 4.8m Blazing Flambe Ring every 3rd hit, AND inflicts &cPvP Anti-Heal (-40% healing received for 4s)&r!"
+	]
+	quest.7A00000000000184.quest_subtitle: "Aromatic Broth, Royal Banquet, Searing Cleaver (PvP Anti-Heal)"
+	quest.7A00000000000184.title: "Culinarian Kitchen Tools: Knives and Skillets"
+	quest.7A00000000000190.quest_desc: [
+		"&a&lTEAMWORK MECHANICS:&r"
+		"&7- &cFriendly Fire is ON&r unless you form a party via &e/ftbteams party create&r."
+		"&7- Party members are &f100% protected&r from your AoE splashes, turrets, chain spells, and shockwaves."
+		"&7- Party members share Boss Skill XP (within 128m), receive their own personal Boss currency loot, and benefit from party heals and sanctuaries!"
+	]
+	quest.7A00000000000190.quest_subtitle: "How Parties Share Heals, Loot and XP"
+	quest.7A00000000000190.title: "Squads, Food Buffs and Friendly Fire"
+	quest.7A00000000000192.quest_desc: [
+		"&e&lUSE THESE COMMANDS ANYTIME:&r"
+		"&7- &6/slayer&r -- Opens your Blood Moon Slayer Ledger (unique bosses cleared, PvE rank perks, and +8% First-Clear Boss Material Luck)."
+		"&7- &6/bossrates&r and &6/bosscheck&r -- View RNG Boss Material drop odds, your live Bad-Luck Pity stacks, and hook status."
+		"&7- &6/dungeonrates&r and &6/dungeoncheck&r -- Inspect live Dungeon Structure Skill XP multipliers and anti-abuse spawner budgets."
+		"&7- &6/pvpstatus&r, &6/pvpcheck&r, and &6/pvpdebug&r -- Check PvP Combat Tag, Totem/Gapple/Pearl cooldowns, and live PvP hit math."
+		"&7- &6/enchdebug&r, &6/pathcheck&r, and &6/raidstats&r -- Inspect equipped relics, Focus Path scaling, and live Raid DPS/Tank stats."
+		"&7- &6/packcheck&r -- Verifies all custom scripts, enchants, and systems loaded cleanly."
+	]
+	quest.7A00000000000192.quest_subtitle: "Slayer, Boss RNG Pity, Dungeon XP, PvP and Diagnostics"
+	quest.7A00000000000192.title: "Live Commands and Diagnostics"
+	quest.7A00000000000194.quest_desc: [
+		"&6&lTOP STANDARD ENCHANTS (ENCHANTING TABLE / T2 BOSSES):&r"
+		"&7- &aThermal Optics (Lv.1-2 | Sniper/Rifle/Spyglass):&r Highlights enemies with Glowing up to 160m/256m and makes dead-center >24m snipes instant sightline hits."
+		"&7- &bAdamant Plating (Lv.1-3 | Armor):&r 40%/70%/90% chance to negate armor durability loss (stops shotgun shred!)."
+		"&7- &fLiving Steel (Lv.1-3 | Any Durable Gear):&r Passively repairs damaged gear out of combat."
+		"&7- &dSpellward (Lv.1-3 | Armor):&r -3% incoming magic damage per total armor level (cap -30%)."
+		"&7- &aSecond Wind (Lv.1-3 | Leggings):&r Regen II and Speed surge below 40% HP."
+		"&7- &eUnyielding Soul (Lv.1-3 | Boots):&r Trims Slowness, Weakness and Poison durations by 20%/40%/60% (great vs Wizards!)."
+		"&7- &6Blast Deflector (Lv.1-3 | Leggings):&r -12%/lvl incoming explosion damage."
+	]
+	quest.7A00000000000194.quest_subtitle: "Best Utility and Survival Enchants to Pair With Relics"
+	quest.7A00000000000194.title: "Must-Have Standard Enchants (Table and Loot)"
+	quest.7A00000000000195.quest_desc: [
+		"&6&lWHAT CAN EACH CLASS DO AT ENDGAME? (VAGUE PREVIEW)&r"
+		"Every class has its own craftable B, A, S, and S+ APEX relics in JEI. Here is the vibe each class grows into:"
+		""
+		"&c- Warrior:&r Relentless rushdown bruiser-assassin -- sudden gap-closing leaps and blinks, shield-shattering crimson waves, execution chains, and brief moments where they simply refuse to die."
+		"&9- Vanguard:&r Unmovable counter-thorns fortress -- punishes attackers from afar or up close, yanks enemies straight into melee, drops protective zones, and stores absorbed punishment to unleash huge retribution."
+		"&d- Wizard:&r Slippery space-and-time trickster -- chaotic mobility, position-bending traps, gravity pulls, blinding flashes, and AoE spell storms that make them infuriating to pin down."
+		"&a- Archer:&r Clean, hyper-mobile mid-range duelist -- fluid dashes, aerial shots, stacking focus combos, phantom multi-hits, and sky-born storm volleys."
+		"&b- Gunslinger:&r Five completely distinct gun playstyles -- unseen long-range wallbang snipers, rolling multi-shot outlaw pistols, fiery armor-cracking shotguns, overheating bullet-hose heavies, and cluster-bomb launchers."
+		"&6- Artificer:&r Mech-and-artillery warlord backed by tactical field tech -- unstoppable inside Create Mechs, Airships, and Big Cannons with fortified cockpits and supercharged siege beams, while staying agile on foot with jet-thrusters, drones, EMP fields, and Potato Cannons."
+		"&e- Culinarian:&r Raid-saving squad guardian -- massive team-wide cleanses, deployable healing auras, emergency ally saves, and spicy close-range self-defense."
+	]
+	quest.7A00000000000195.quest_subtitle: "What Each Class Feels Like at Full Power -- No Counter Spoilers"
+	quest.7A00000000000195.title: "Endgame Class Teaser (Vague Preview)"
+	quest.7A00000000000196.quest_desc: [
+		"&6&lALL 85 BOSS RELICS ARE CRAFTED IN JEI USING RNG BOSS MATERIALS!&r"
+		"&7Every legitimate boss kill (not cheesed, not on 30m Boss Fatigue) guarantees Skill XP + XP Bottles and rolls personal &eRNG Boss Currencies&r with &aPersistent Bad-Luck Pity&r (survives deaths and restarts):"
+		""
+		"&a- Tier 1 Bosses:&r &f40% Crimson Shard&r (+8% 2nd | &a+18% pity/dry kill&r, 100% by Kill #5) + 55% Arcane Essence."
+		"&b- Tier 2 Bosses:&r &f34% Dread Sigil&r (+6% 2nd | &a+17% pity/dry kill&r, 100% by Kill #5) + 38% Crimson Shard + 30% Epic Ink."
+		"&9- Tier 3 Bosses:&r &f28% Abyssal Core&r (+5% 2nd | &a+16% pity/dry kill&r, 100% by Kill #6) + 32% Dread Sigil + 38% Epic Ink."
+		""
+		"&7Type &6/bossrates&r anytime to see your exact live Pity % for every tier!"
+	]
+	quest.7A00000000000196.quest_subtitle: "RNG Boss Currencies and Bad-Luck Pity (T1 - T3)"
+	quest.7A00000000000196.title: "Boss Material RNG: Tier 1 to Tier 3"
+	quest.7A00000000000198.quest_desc: [
+		"&5&lTIER 4 BOSSES (HARBINGER, REMNANT, MALEDICTUS, SCYLLA):&r"
+		"&7- &f22% Eclipse Heart&r (+4% 2nd | &a+16% pity/dry kill&r, 100% by Kill #6) + 38% Abyssal Core, 28% Nether Star, 24% Legendary Ink, 35% Precision Mech."
+		""
+		"&6&lTIER 5 RAID BOSSES (THE LEVIATHAN AND IGNIS):&r"
+		"&7- &f18% Sovereign Ember&r (+3% 2nd | &a+15% pity/dry kill&r, 100% by Kill #7) + 34% Eclipse Heart, 42% Abyssal Core, 40% Nether Star, 35% Legendary Ink, 40% Precision Mech."
+		""
+		"&e&lMODDED BOSS DROPS AND LUCK:&r"
+		"&7- Native modded drops (Ignitium, Cursium, Witherite, Void Core, etc.) roll &f65% + Slayer Luck per item&r (&a+20% pity&r if a kill drops none) and teleport straight into your inventory."
+		"&7- &a/slayer Rank&r adds +1%/rank (max +5%), First-Clear adds +8% (both halved on Sovereign Ember)."
+	]
+	quest.7A00000000000198.quest_subtitle: "RNG Boss Currencies and Bad-Luck Pity (T4 - T5)"
+	quest.7A00000000000198.title: "Boss Material RNG: Tier 4 and Tier 5"
+	quest.7A52AF642B23403E.quest_desc: [
+		"&5S Tier Maledictus Phantom Halberd.&r"
+		"&e• Scaling:&r 1.16x Cataclysm Apex + &b+88% Polearm Path&r + &b+40% Sweet-Spot&r + 2 HP Siphon on hit."
+	]
+	quest.7A52AF642B23403E.quest_subtitle: "Halberd | Warrior"
+	quest.7A52AF642B23403E.title: "&5Soul Render"
+	quest.7B00000000000200.quest_desc: [
+		"&b&lWELCOME TO THE BLOOD MOON RPG SERVER!&r"
+		"This pack features long-term progression, anti-cheese rules, and balanced PvP/PvE mechanics."
+		""
+		"&eRead the 7 cards below (plus the Game Mechanics chapter) so you never get caught off-guard by:&r"
+		"&7- The &62,617-node Skill Trees [K]&r and strict 1-Class Oath Lock"
+		"&7- &cFriendly Fire ON&r and how to form safe squads"
+		"&7- &d5-Tier Boss Scaling&r, 50% Combat Integrity and 30m Boss Fatigue"
+		"&7- &eBoss Currencies&r and Hard Endgame Recipes"
+		"&7- &5Anonymous Assassin Masks&r and Fair PvP Rules"
+		"&7- &cAnti-Farm / Spawner XP Locks&r"
+		"&7- &aEssential Server Commands&r"
+	]
+	quest.7B00000000000200.quest_subtitle: "Essential Rules Every Player Should Know"
+	quest.7B00000000000200.title: "Read First: Server Survival Rules"
+	quest.7B00000000000210.quest_desc: [
+		"&6&lPRESS [K] TO OPEN YOUR SKILL TREES:&r"
+		"&7- &cCore Stats (280 nodes, Cap Lv.120):&r Buildcraft matters -- you cannot buy every node, so plan your stats!"
+		"&7- &eClass Mastery (357 nodes, Cap Lv.46):&r Choose &lONE Exclusive Class Oath&r (Warrior, Vanguard, Wizard, Ranger, Gunslinger, Artificer, or Culinarian). Picking an Oath unlocks its Focus Tree."
+		"&7- &bFocus Tree (55 nodes per path, Cap Lv.50):&r Choose 1 exclusive specialization path inside your class tree."
+		""
+		"&6&lWANT TO SWITCH YOUR BUILD OR CLASS?&r"
+		"Type &e/respec&r in chat (requires items in your inventory):"
+		"&7- &f/respec core&r or &f/respec <focus>&r -> &d4x Amethyst Shards&r"
+		"&7- &f/respec class&r (switches Class Oath and re-locks Focus) -> &b1x Diamond&r"
+		"&7- &f/respec all&r (resets all 9 trees) -> &b2x Diamonds&r"
+	]
+	quest.7B00000000000210.quest_subtitle: "Point Caps, Exclusive Oaths and Switching Builds"
+	quest.7B00000000000210.title: "Skill Trees [K], Class Lock and /respec"
+	quest.7B00000000000220.quest_desc: [
+		"&c&lFRIENDLY FIRE IS ENABLED BY DEFAULT!&r"
+		"If you are NOT in an FTB Teams party with your friends, your AoE spells, cleaves, turrets, and relics WILL hurt each other."
+		""
+		"&a&lHOW TO FORM A SAFE SQUAD:&r"
+		"&7- Run &e/ftbteams party create&r"
+		"&7- Invite friends with &e/ftbteams party invite <player>&r"
+		"&7- Friends accept with &e/ftbteams party join <party>&r"
+		""
+		"&a&lSQUAD BENEFITS:&r"
+		"&7- Teammates are &f100% protected&r from your AoE relics, spells, and turrets."
+		"&7- Teammates receive your party heals, defensive shields, and support auras, and share Boss Skill XP within 128m."
+	]
+	quest.7B00000000000220.quest_subtitle: "Team Up Before Raiding Bosses"
+	quest.7B00000000000220.title: "Friendly Fire and Squads (/ftbteams)"
+	quest.7B00000000000230.quest_desc: [
+		"&c&l5-TIER BOSS LADDER AND PARTY SCALING:&r"
+		"&7- All 30+ World and Cataclysm bosses scale across &eTiers 1 through 5&r with higher HP, armor, and damage -- plus party scaling on the first player hit."
+		"&7- All Boss currency rewards teleport straight into every participating raider's inventory (zero hoarding or lava loss!)."
+		""
+		"&c&lANTI-CHEESE BOSS RULES (READ CAREFULLY):&r"
+		"&7- &f50% Real Combat Rule:&r Players must deal at least &e50% of a Boss's Max HP&r in real combat. Suffocation, lava traps, cramming, or void kills forfeit ALL Boss Currencies, Relic Books, and Skill XP!"
+		"&7- &fNo Terrain Traps:&r Bosses are immune to suffocation, cramming, drowning, and boats/minecarts, and take 75% less damage if sniped from >16m while stuck in a wall."
+		"&7- &f30-Minute Boss Fatigue:&r Killing the exact same boss type again within 30 minutes locks Boss Currencies, Relic Books, and Boss Skill XP. Hunt different bosses instead!"
+	]
+	quest.7B00000000000230.quest_subtitle: "How Boss Raids, Loot and Anti-Cheese Work"
+	quest.7B00000000000230.title: "Boss Scaling, 50% Rule and 30m Fatigue"
+	quest.7B00000000000240.quest_desc: [
+		"&6&lTHE 5 NON-SKIPPABLE BOSS CURRENCIES:&r"
+		"&7- &cCrimson Shard (T1):&r Early bosses -> B-Tier Relics, Masks, Warp Stones."
+		"&7- &dDread Sigil (T2 ONLY):&r Mid bosses -> B-Tier and A-Tier Relics + mid-tier Boss gear."
+		"&7- &5Abyssal Core (T3 ONLY):&r Tier 3 bosses -> A-Tier and S-Tier Relics, Apex gear, Blood Moon Masks."
+		"&7- &6Eclipse Heart (T4 ONLY):&r Tier 4 Raid bosses -> S-Tier and S+ APEX Relics."
+		"&7- &4Sovereign Ember (T5 TITANS ONLY):&r Ignis and Leviathan -> S+ APEX Signature Relics and Mythic weapons!"
+		"&7- &aZero Hoarding:&r Boss currencies teleport straight into every participating raider's inventory, and cannot be upconverted!"
+		"&7- &eBoss Summon Tokens (JEI):&r Craft expensive Tier 1-5 Summoning Tokens to fight rematches in a clear 7x6x7 arena (dry land for land bosses, open ocean for aquatic bosses; Crouch + Right-Click to choose)!"
+		""
+		"&e&lPROGRESSION NOTES:&r"
+		"&7- Check &eJEI&r for custom Boss-gated endgame recipes."
+		"&7- Server-griefing nuclear/antimatter/singularity warheads are disabled."
+	]
+	quest.7B00000000000240.quest_subtitle: "Crimson Shards, Abyssal Cores and Eclipse Hearts"
+	quest.7B00000000000240.title: "Boss Currencies and Endgame Recipes"
+	quest.7B00000000000250.quest_desc: [
+		"&5&lANONYMOUS ASSASSIN MASKS (KEEP YOUR HELMET):&r"
+		"Equip &5Phantom Mask&r or &4Blood Moon Mask&r in your &eCurios Head Slot&r (or wear &6Iron Visage&r as an armored helmet):"
+		"&7- Hides your nametag and conceals your name as &8Unknown Assassin&r on PvP kills and Boss announcements."
+		"&7- Loses 10 durability per PvP kill -- repair in crafting with &cCrimson Shard + Phantom Membrane&r."
+		""
+		"&c&lFAIR PVP BALANCE:&r"
+		"&7- Global PvP damage is tuned with a dynamic &eArmor-Scaled Burst Cap&r and anti-pellet armor/shield durability protection."
+	]
+	quest.7B00000000000250.quest_subtitle: "Curios Head Slot, Anonymity and Burst Caps"
+	quest.7B00000000000250.title: "Assassin Masks and Fair PvP Rules"
+	quest.7B00000000000260.quest_desc: [
+		"&c&lTRUE-GRIND PROGRESSION RULES:&r"
+		"Skill XP is earned from &ereal exploration, dungeon clearing, and Boss hunts&r -- AFK mob grinders are intentionally blocked:"
+		""
+		"&7- &cSpawner / Spawn Egg / Bred / Crammed Mobs:&r Automatically tagged on spawn -- they grant &l0 RPG Skill XP&r (but &aVanilla XP farms still drop normal XP orbs&r for Enchanting, Anvils and Mending!)"
+		"&7- &cStationary Kill-Box Throttle:&r Killing 5+ regular mobs while standing inside the same 2-block spot throttles Skill XP until you move and explore."
+		"&7- &cPvP Kill-Trade Lock:&r Repeatedly killing the same player grants 0 Skill XP."
+		"&7- &aBoss Exemption:&r Real Boss fights are ALWAYS exempt from the stationary AFK check."
+	]
+	quest.7B00000000000260.quest_subtitle: "Why Mob Grinders Do Not Level Skills"
+	quest.7B00000000000260.title: "Anti-Farm and Anti-EXP Cheese Guards"
+	quest.7B00000000000270.quest_desc: [
+		"&e&lPLAYER COMMANDS YOU SHOULD USE:&r"
+		"&7- &6/slayer&r -- Opens your Boss Slayer Ledger (unique bosses cleared + First-Clear bonus tracker)."
+		"&7- &6/pathcheck&r -- Shows your active Focus Path rank, scaling %, and held weapon/gun classification."
+		"&7- &6/respec&r -- Refunds skill points in Core, Class Mastery, or Focus Trees (costs Amethyst Shards or Diamonds)."
+		"&7- &6/raidstats&r -- Shows your live DPS, Healing, and Damage Taken leaderboard during Boss Raids."
+		"&7- &6/enchdebug&r -- Lists every custom enchant and Boss Relic detected on your equipped gear + live proc counters."
+		"&7- &6/testaim&r -- Checks your live manual crosshair hitscan and wall-pierce ray."
+		"&7- &6/testfx&r -- Previews custom VFX and SFX."
+		"&7- &6/combatdebug&r -- Toggles live per-hit damage breakdown in chat."
+		"&7- &6/packcheck&r -- Verifies all 126 custom enchantments and pack systems are loaded."
+	]
+	quest.7B00000000000270.quest_subtitle: "Every Useful Command Players Can Run"
+	quest.7B00000000000270.title: "Essential Server Commands Cheat Sheet"
+	quest.7C00000000000300.quest_desc: [
+		"&6&lWELCOME TO THE MODPACK MODS TUTORIAL!&r"
+		"Because this server combines magic, guns, tech, cooking, and boss mods, this chapter gives you a fast, spoiler-free starter guide for every major mod."
+		""
+		"&e&lHOW THIS CHAPTER IS ORGANIZED:&r"
+		"&7- &cTop Row (Combat, Magic and Boss Mods):&r Iron's Spellbooks, Scorched Guns, Cataclysm and Celestisynth, World Boss Mods."
+		"&7- &6Middle Row (Tech, Cooking and Gear Mods):&r Create and Big Cannons, Farmer's Delight, Apothic Enchanting and Reliquary, Curios and Masks."
+		"&7- &aBottom Row (Progression and Exploration):&r Pufferfish's Skills [K], Waystones, Sophisticated Backpacks, FTB Teams and JEI."
+		""
+		"&7Tip: Press &e[R]&r on any item in JEI to see its recipe, and &e[U]&r to see what it crafts into!"
+	]
+	quest.7C00000000000300.quest_subtitle: "How Every Major Mod Works -- Organized Into 3 Clear Rows"
+	quest.7C00000000000300.title: "Modpack Mods Tutorial Hub"
+	quest.7C00000000000310.quest_desc: [
+		"&d&lGETTING STARTED WITH MAGIC (IRON'S SPELLBOOKS):&r"
+		"&71. Loot &dArcane Essence&r and &eSpell Scrolls&r from wizard towers, catacombs, and bosses."
+		"&72. Craft a &bSpell Book&r (equip it in your &eCurios Spellbook Slot&r!) and open the &eInscription Table&r to slot scrolls into your book."
+		"&73. Craft a &6Scroll Forge&r to make new spells using Paper + Ink + School Focus items (Blaze Powder for Fire, Ender Pearls for Ender, Lightning Rods for Lightning, etc.)."
+		"&74. Use an &5Alchemist Cauldron&r to distill weak scrolls into &fInks&r (Common -> Uncommon -> Rare -> Epic -> Legendary) and an &bArcane Anvil&r to upgrade spells or imbue staves/weapons!"
+		""
+		"&e&lCONTROLS AND ADDONS:&r"
+		"&7- Check your Keybinds for &fCast Spell&r and the &fSpell Selection Wheel&r."
+		"&7- Addon spell schools (Abyssal, Geomancy, Technomancy, Spirit/Symmetry, Aeromancy Wind) all work with the Wizard Focus Trees!"
+	]
+	quest.7C00000000000310.quest_subtitle: "How to Craft Scrolls, Inks, Spellbooks and Cast Spells"
+	quest.7C00000000000310.title: "Iron's Spellbooks and Spell Addons"
+	quest.7C00000000000320.quest_desc: [
+		"&b&lGETTING STARTED WITH SCORCHED GUNS:&r"
+		"&71. Craft a &6Gun Bench&r and a &eMacerator / Mechanical Press&r (or alloy smelters) to make Brass, Treated Iron, Anthralite, and Diamond Steel."
+		"&72. Craft &fCasings + Gunpowder + Projectiles&r to assemble matching Ammo for your weapon (hover any gun to see its exact ammo type!)."
+		"&73. Use the &bGun Bench&r to build attachments: Scopes, Silencers, Extended Mags, Stocks, and Underbarrels."
+		"&74. Press &e[R]&r to reload and &eRight-Click&r to Aim Down Sights (ADS)."
+		""
+		"&e&l5 FIREARM ARCHETYPES IN THIS PACK:&r"
+		"&7- &fPistols/Revolvers&r (mobile close/mid), &fShotguns&r (point-blank breachers), &fSnipers/Rifles&r (long-range precision), &fHeavy/SMG/Energy&r (sustained DPS), and &fOrdnance&r (launchers)."
+		"&7- Top-tier Scorched Guns require Boss Currencies -- check JEI!"
+	]
+	quest.7C00000000000320.quest_subtitle: "Gun Bench, Alloys, 5 Firearm Types and Attachments"
+	quest.7C00000000000320.title: "Scorched Guns (Firearms and Ammo)"
+	quest.7C00000000000330.quest_desc: [
+		"&6&lL_ENDER'S CATACLYSM (TIER 3-5 RAID BOSSES):&r"
+		"&7- Craft &eCataclysm Eyes&r in JEI (Eye of Flame, Eye of Abyss, Eye of Mech, Eye of Desert, Eye of Curse, Eye of Storm, Eye of Monstrous, Eye of Void) and throw them like Eyes of Ender to locate boss structures!"
+		"&7- Tier 4 (Harbinger, Remnant, Maledictus, Scylla) drop &6Eclipse Hearts&r; Tier 5 Titans (Ignis and The Leviathan) drop &4Sovereign Embers&r!"
+		""
+		"&5&lCELESTISYNTH (BOSS-GATED APEX WEAPONS):&r"
+		"&7- Celestisynth weapons feature custom right-click combat skills and weapon passives."
+		"&7- In this server, high-tier Celestisynth weapons are crafted using &dDread Sigils (T2)&r, &5Abyssal Cores (T3)&r, &6Eclipse Hearts (T4)&r, and &4Sovereign Embers (T5)&r -- check JEI for exact recipes!"
+	]
+	quest.7C00000000000330.quest_subtitle: "Locating Raid Bosses and Forging Mythic Weapons"
+	quest.7C00000000000330.title: "Cataclysm and Celestisynth (Endgame)"
+	quest.7C00000000000340.quest_desc: [
+		"&c&lHOW TO CLIMB TIERS 1 TO 3 BEFORE CATACLYSM:&r"
+		"&7- &fMowzie's Mobs (Tier 1):&r Explore savannas (Umvuthi), snowy mountains (Frostmaw), and underground chambers (Ferrous Wroughtnaut) for &cCrimson Shards&r."
+		"&7- &fBorn in Chaos (Tier 1):&r Hunt Sir/Lord Pumpkinhead during night encounters and structures."
+		"&7- &fBosses of Mass Destruction (Tier 1-2):&r Follow Void Lilies (Void Blossom), Soul Stars (Night Lich), Nether structures (Gauntlet), and End towers (Obsidilith) for &dDread Sigils&r!"
+		"&7- &fLegendary Monsters (Tier 2-3):&r Clear biome arenas and ruins (Golems, Shulker Mimic, Ancient Guardian, Lava Eater, Possessed Paladin, Dune Sentinel, Obliterator) to farm &dDread Sigils&r and &5Abyssal Cores&r!"
+		""
+		"&aType &e/slayer&a anytime to see which unique bosses still offer First-Clear bonus currencies!"
+	]
+	quest.7C00000000000340.quest_subtitle: "Mowzie's, BOMD, Born in Chaos and Legendary Monsters"
+	quest.7C00000000000340.title: "World Boss Mods (Early and Mid Ladder)"
+	quest.7C00000000000350.quest_desc: [
+		"&6&lGETTING STARTED WITH CREATE:&r"
+		"&71. Hold &e[W]&r while hovering almost ANY Create block in JEI or your inventory to watch an interactive &fPonder 3D Tutorial&r!"
+		"&72. Start with &fAndesite Alloy&r, Water Wheels, Cogwheels, Mechanical Press, and Mechanical Mixer to reach &eBrass&r and &6Precision Mechanisms&r (needed for endgame gear!)."
+		"&73. Build a &bCopper/Netherite Diving Helmet, Backtank, and Diving Boots&r -- all Artificer armor enchants work on them!"
+		""
+		"&c&lCREATE COMBAT AND BIG CANNONS:&r"
+		"&7- Craft a &6Potato Cannon&r for strong on-foot ranged damage, or assemble &eBig Cannons&r and Mech contraptions for siege raids."
+		"&7- Seated pilots get automatic kill credit, Skill XP, and self-saw protection."
+	]
+	quest.7C00000000000350.quest_subtitle: "Rotational Power, Brass Tech, Diving Gear and Artillery"
+	quest.7C00000000000350.title: "Create, Big Cannons and Mechs"
+	quest.7C00000000000360.quest_desc: [
+		"&e&lGETTING STARTED WITH FARMER'S DELIGHT:&r"
+		"&71. Craft a &6Knife&r to harvest Straw from grass and slice ingredients on a &fCutting Board&r."
+		"&72. Place a &eCooking Pot&r directly over a Campfire or Stove (light a Stove with Flint and Steel) to cook Stews, Pastas, Curries, and Plated Feasts."
+		"&73. Use a &fSkillet&r for portable cooking (and combat!) and place &6Feast Blocks&r (Roast Chicken, Honey Glazed Ham, Shepherd's Pie) to serve bowls to your entire squad."
+		""
+		"&a&lWHY EVERY PLAYER BENEFITS:&r"
+		"&7- Farmer's Delight meals grant Nourishment and Comfort, keeping health regenerating in boss fights and powering Culinarian squad relics!"
+	]
+	quest.7C00000000000360.quest_subtitle: "Cooking Pot, Cutting Board, Skillet, Knives and Buffs"
+	quest.7C00000000000360.title: "Farmer's Delight (Cooking and Feasts)"
+	quest.7C00000000000370.quest_desc: [
+		"&5&lAPOTHIC ATTRIBUTES AND CUSTOM ENCHANTING:&r"
+		"&7- Check your character's expanded stats (Crit Chance, Crit Damage, Armor Pierce, Armor Shred, Dodge, Lifesteal, Spell Power) directly in your inventory screen!"
+		"&7- &a41 Standard Custom Enchants&r roll in the Enchanting Table and dungeon chests."
+		"&7- &d85 Class Boss Relics&r are crafted in a Crafting Table using Boss Currencies (search &eJEI&r) and combined in an Anvil with reduced XP costs!"
+		""
+		"&6&lRELIQUARY ARTIFACTS:&r"
+		"&7- Collect mob drops (Rib Bones, Catalyzing Glands, Slime Pearls, Nebulous Hearts) to craft utility charms, potions, and Boss-gated weapons like &eHandgun, Magicbane, and Mercy Cross&r."
+	]
+	quest.7C00000000000370.quest_subtitle: "Apothic Attributes, 126 Custom Enchants and Reliquary Gear"
+	quest.7C00000000000370.title: "Enchanting, Attributes and Reliquary"
+	quest.7C00000000000380.quest_desc: [
+		"&5&lHOW CURIOS ACCESSORIES WORK:&r"
+		"&7- Open your inventory and click the small &eCurios button&r next to your character preview to open extra accessory slots (Head, Necklace, Back, Belt, Rings, Hands, Spellbook, Charm)."
+		"&7- Equip Spellbooks, Backpacks, Rings, and &5Assassin Masks&r in Curios slots so you NEVER have to take off your real Helmet or Chestplate!"
+		""
+		"&4&lASSASSIN MASKS (CUSTOM KUBEJS ITEMS):&r"
+		"&7- Craft &5Phantom Mask&r (Crimson Shard) or &4Blood Moon Mask&r (Abyssal Core) in JEI to conceal your nametag and kill-feed identity as &8Unknown Assassin&r."
+	]
+	quest.7C00000000000380.quest_subtitle: "Extra Accessory Slots Without Losing Armor"
+	quest.7C00000000000380.title: "Curios Slots and Assassin Masks"
+	quest.7C00000000000390.quest_desc: [
+		"&6&lUSING THE SKILL TREE UI:&r"
+		"&71. Press &e[K]&r anytime to open your Skill Trees (click tabs at the top to switch between Core Stats, Class Mastery, and your unlocked Focus Tree)."
+		"&72. Spend your starting point in &eClass Mastery&r to pick ONE Class Oath -- this immediately unlocks your exclusive Focus Tree AND activates your class's craftable Boss Relics!"
+		"&73. Earn Skill XP purely through real exploration combat and Boss kills."
+		"&74. Want to try another path or class? Use &e/respec core&r (4 Amethyst), &e/respec class&r (1 Diamond), or &e/respec all&r (2 Diamonds)."
+	]
+	quest.7C00000000000390.quest_subtitle: "2,617 Skill Nodes Across 9 Trees"
+	quest.7C00000000000390.title: "Pufferfish's Skills [K] and /respec"
+	quest.7C00000000000392.quest_desc: [
+		"&b&lFAST TRAVEL WITH WAYSTONES:&r"
+		"&7- Right-click any &eWaystone&r you find in villages or the wild to activate and name it."
+		"&7- Use your starter &fWarp Scrolls&r to return to any activated Waystone, or craft a reusable &dWarp Stone&r (requires a Tier 1 &cCrimson Shard&r in this pack -- check JEI!)."
+		"&7- Tip: Place a Waystone near Boss arenas so your squad can regroup quickly after gearing up!"
+	]
+	quest.7C00000000000392.quest_subtitle: "Discover Villages, Craft Warp Stones and Travel Fast"
+	quest.7C00000000000392.title: "Waystones (Fast Travel Network)"
+	quest.7C00000000000394.quest_desc: [
+		"&6&lUPGRADING YOUR STARTER BACKPACK:&r"
+		"&7- Equip your starter Backpack in your &eCurios Back Slot&r and bind the &fOpen Backpack&r hotkey (default &e[B]&r) to open it without placing it down!"
+		"&7- Upgrade from Leather -> Iron -> Gold -> Diamond -> &5Netherite&r (Netherite upgrade uses &5Abyssal Cores&r -- check JEI)."
+		"&7- Install &aUpgrade Modules&r inside the backpack: Magnet Upgrade, Auto-Feeding Upgrade (amazing with Farmer's Delight meals!), Pickup Filter, Stack Upgrades, and Crafting Table Upgrade!"
+	]
+	quest.7C00000000000394.quest_subtitle: "Equip in Back Slot, Auto-Feed, Magnets and Tiers"
+	quest.7C00000000000394.title: "Sophisticated Backpacks (Storage and Upgrades)"
+	quest.7C00000000000396.quest_desc: [
+		"&a&lFTB TEAMS (SQUADS):&r"
+		"&7- Click the &eFTB Teams icon&r in the top-left of your inventory (or run &e/ftbteams party create&r) to form a squad."
+		"&7- Squadmates have Friendly Fire turned OFF for each other, share Boss XP within 128m, receive personal Boss currency loot directly in their inventories, and share healing/shield auras!"
+		""
+		"&e&lJEI RECIPE SEARCH TIPS:&r"
+		"&7- Type &f@kubejs&r in JEI to see all custom Boss Currencies and Assassin Masks."
+		"&7- Type &f@rpg_pack&r or search &fEnchanted Book&r in JEI to browse all 85 craftable Boss Relic recipes!"
+	]
+	quest.7C00000000000396.quest_subtitle: "Squads, Chunk Safety and Looking Up Recipes"
+	quest.7C00000000000396.title: "FTB Teams, JEI and Server Co-Op"
+	quest.7C2197B9722C9C40.quest_desc: [
+		"&7E Tier Starter Longbow.&r"
+		"&e• Scaling:&r Benefits from Ranger Longbow Path  High Velocity / Deadeye enchants right away!"
+	]
+	quest.7C2197B9722C9C40.quest_subtitle: "Bow | Ranger"
+	quest.7C2197B9722C9C40.title: "&7Vanilla Bow"
+	quest.7C7A5EEEB8D2F22E.quest_desc: [
+		"&aEarly:&r Apprentice Spellbook + Scrolls"
+		"&bMid:&r Magic From The East, Geomancy Plus, SoMakeSpells"
+		"&6Apex:&r Cataclysm Spellbooks, Legendary Staves"
+	]
+	quest.7C7A5EEEB8D2F22E.quest_subtitle: "Recommended loadout"
+	quest.7C7A5EEEB8D2F22E.title: "Wizard (Mage): Gear"
+	quest.7CD7F2CE088A1041.quest_desc: [
+		"&8F Tier Absolute Bottom of the Barrel.&r"
+		"&e• Verdict:&r If you kill Ignis with this, you win the server."
+	]
+	quest.7CD7F2CE088A1041.quest_subtitle: "Meme | Flex Tier"
+	quest.7CD7F2CE088A1041.title: "&8A Literal Stick"
+	quest.7D2520D696EDC819.quest_desc: [
+		"&eC Tier Create Overclocked Food Launcher.&r"
+		"&e• Scaling:&r 2.8x base + &6+76% Overclocked Gadgets Path&r + +30% Apex Punch + Haste II!"
+	]
+	quest.7D2520D696EDC819.quest_subtitle: "Gadget | Artificer"
+	quest.7D2520D696EDC819.title: "&ePotato Cannon"
+	quest.7D842A40BE85B894.quest_desc: [
+		"&eContraption Paths (Pick 1 of 4 — 27 nodes each):&r"
+		"- &fMech Saws + Drills:&r +94% Mech Arm scaling + Armored Cockpit (-30%/-45% incoming dmg while seated!)."
+		"- &fBig Cannons + Artillery:&r +94% Cannon scaling + Bunker Buster (+28%/+50% Boss Artillery up to 160m!)."
+		"- &fOverclocked Gadgets:&r +76% Potato Cannon/handheld weapon scaling + Haste II surge on hit!"
+	]
+	quest.7D842A40BE85B894.quest_subtitle: "27-node paths"
+	quest.7D842A40BE85B894.title: "Artificer (Engineer): Weapon Paths"
+	quest.7D95F7F9500656B7.quest_desc: [
+		"&bTIER 2 Boss&r"
+		"&eScaling:&r 3.8x HP | 1.35x DMG | +8 Armor (+40% HP/extra player)"
+		""
+		"End Island Obsidian Towers. Break shield runes first."
+		""
+		"&6Kill Bonus:&r 12 Diamonds, 2 Netherite Scrap, 32 XP, 16 Arcane Essence, 1 Epic Ink, 16 Brass + Skill XP."
+	]
+	quest.7D95F7F9500656B7.quest_subtitle: "Tier 2"
+	quest.7D95F7F9500656B7.title: "[T2] Obsidilith"
+	quest.7E28F15250B47758.quest_desc: [
+		"&eClass Mastery:&r Pick Ranger Oath -> expands across 21 nodes to &6Phantom Marksman&r (+25% Boss Ranged dmg)."
+		"&bCore Roots:&r Precision, Agility, Fortune."
+	]
+	quest.7E28F15250B47758.quest_subtitle: "Exclusive Class Path"
+	quest.7E28F15250B47758.title: "Ranger (Archer): Oath"
+	quest.7E8FD5CD669C8CC6.quest_desc: [
+		"&aB Tier Sleeper Boss-Shredder for Culinarians!&r"
+		"&e• Scaling:&r &c+138% Knife/Skillet Path&r + Tenderize 2.8m AoE Cleave + Weakness II + 3 HP heal/hit!"
+	]
+	quest.7E8FD5CD669C8CC6.quest_subtitle: "Knife | Culinarian"
+	quest.7E8FD5CD669C8CC6.title: "&aNetherite Knife (Butcher)"
+	quest.7EB42C6A06F2FF08.quest_desc: [
+		"&dTIER 3 High Raid&r"
+		"&eScaling:&r 4.5x HP | 1.40x DMG | +8 Armor (+40% HP/extra player)"
+		""
+		"Drops the Nether Star for Starlit Factory and Celestial Core."
+		""
+		"&6Kill Bonus:&r 1 Netherite Ingot, 48 XP, 1 Legendary Ink, 1 Ench. Gapple, 4 Precision Mech + Skill XP."
+	]
+	quest.7EB42C6A06F2FF08.quest_subtitle: "Tier 3 Raid"
+	quest.7EB42C6A06F2FF08.title: "[T3] The Wither"
+	quest.7F023ECBEB04B496.quest_desc: ["Refunds 100% of spent points in this tree so you can switch weapon/school paths. Chat shortcut: &e/respec cook&r"]
+	quest.7F023ECBEB04B496.quest_subtitle: "4 Amethyst Shards"
+	quest.7F023ECBEB04B496.title: "Refund: Culinarian Paths"
+	quest.7F4273F26A3BA18F.quest_desc: [
+		"&8F Tier Butter Sword (32 Durability!).&r"
+		"&e• Verdict:&r Breaks faster than a glass cannon. Don't bring this to a dungeon."
+	]
+	quest.7F4273F26A3BA18F.quest_subtitle: "Sword | Meme"
+	quest.7F4273F26A3BA18F.title: "&8Golden Sword"
+	quest.7F8C968C143576C2.quest_desc: [
+		"&5S Tier Crowd-Control DPS.&r"
+		"&e• Why S:&r Applies Slow/Freeze and triggers &3Frostbound Sovereign&r (+70% Ice +40% Shatter bonus)."
+	]
+	quest.7F8C968C143576C2.quest_subtitle: "Ice | Shatter Freeze"
+	quest.7F8C968C143576C2.title: "&5S Cone of Cold  Icicle Barrage"
+	quest.7F8EBAE37D862C4C.quest_desc: [
+		"&aB Tier Early Create Utility Chest.&r"
+		"&e• Tip:&r Great early underwater  gadget utility."
+	]
+	quest.7F8EBAE37D862C4C.quest_subtitle: "Create | Artificer"
+	quest.7F8EBAE37D862C4C.title: "&aCopper Backtank"
+	quest.7FBB257ED4E35D5F.quest_desc: [
+		"&fD Tier Close-Quarters Scrap Handcannon.&r"
+		"&e• Scaling:&r Punchy close-range damage before upgrading to Combat Shotgun."
+	]
+	quest.7FBB257ED4E35D5F.quest_subtitle: "Sidearm | Gunslinger"
+	quest.7FBB257ED4E35D5F.title: "&fBrawler"
+	task.0250B5AAD1923903.title: "Read Warrior paths"
+	task.026EE5E2483C5009.title: "Storage plan set"
+	task.02FE94BD7E210BB9.title: "Read Culinarian (Cook) paths"
+	task.032A0C58951852FA.title: "Read Warrior"
+	task.03CB72E5AAB31CC3.title: "Slay [T2] Cloud Golem"
+	task.04C87B8E036A0E08.title: "&5S Scarf of Invisibility (Artifacts)"
+	task.055055B306201AE8.title: "&6DUNGEONS  LOOT"
+	task.057230AD7F030FAD.title: "&dArtifacts, Relics  Trinkets"
+	task.065D3CEC1ABCF477.title: "&4Enhanced Celestials"
+	task.06A6E41F12D655EE.title: "Slay [T3] The Wither"
+	task.08F8073CBF0769D8.title: "&6S+ Elytra Booster (Relics)"
+	task.095540B8C030C51B.title: "&6S+ Cloud in a Bottle / Springy Boot (Relics/Artifacts)"
+	task.0A9A312B689DDFBF.title: "&6Let It Walk + Walker Pistons"
+	task.0AEF8FB7F5C40AB4.title: "&aApprentice  Wandering Robes"
+	task.0B39792F3408954E.title: "Slay [T1] Void Blossom"
+	task.0B42BDC7985ECC7E.title: "Read Wizard (Mage)"
+	task.0C616BDB2B4571CB.title: "Slay [T2] Shulker Mimic"
+	task.0CAEA702C6F82E23.title: "&bUTILITY  DEFENSE"
+	task.0CC6B34508CA0DCC.title: "&6S+ Chain Lightning  Ball Lightning"
+	task.0D556145C9E6CCF1.title: "Read Artificer (Engineer) gear"
+	task.0DA27554424293E8.title: "Time to cook"
+	task.0E6153CFAD71933D.title: "&8E / F TIER"
+	task.0F70934F6252E537.title: "&cTarget Dummy (MmmMmmMmmMmm)"
+	task.0FA01A6414D1D21A.title: "Slay [T1] Frostmaw"
+	task.10CD786137BFB661.title: "&cDungeon Crawl"
+	task.10D8EC2D0D14211C.title: "&6Reliquary Reincarnations"
+	task.12D163FA568A7669.title: "&eLootr Instanced Chests"
+	task.135BF6F83EB5FC38.title: "Read Ranger (Archer) paths"
+	task.1361B80F43E6E348.title: "&cDAMAGE SPELLS"
+	task.138CF14191338457.title: "&bDark Metal Armor"
+	task.13DD874245A2FC64.title: "Ready to explore"
+	task.150095896C2BFAA0.title: "&aToo Many Bows (Elemental)"
+	task.157F58F0A6D9777F.title: "&5S Nameless Trinkets — Vampire Blood  Ghast Eye"
+	task.15FCD1AD5E15CFC1.title: "&6S+ Power Glove  Fire Gauntlet (Artifacts)"
+	task.186CC06FBD5EE218.title: "Slay [T1] Lord Pumpkinhead"
+	task.1A1624ECE52A6A8E.title: "Read Gunslinger paths"
+	task.1A86707463DF3FEE.title: "&eC / D TIER"
+	task.1AA042BC8382F5D7.title: "&bEnchantment Descriptions"
+	task.1B6317EC319237B9.title: "&6S+ Abyssal Shroud  Oakskin"
+	task.1D1442495A981ECC.title: "Let's go!"
+	task.1D469764AFC175E3.title: "Read Vanguard (Tank) gear"
+	task.1E91D15593B247D8.title: "Conquer [T5 FINAL] Ignis"
+	task.1EA41EC7B2A25D1A.title: "&fFabled Weaponry Arms"
+	task.1F7C4ED5DCA8EA84.title: "Checked controls"
+	task.216A868E27F80A40.title: "Slay [T3] Possessed Paladin"
+	task.2183C155FA8EF81C.title: "&aMOBILITY  FLIGHT"
+	task.24ED656535B4AEF8.title: "&6STEALTH  SNIPER"
+	task.25302B226F933631.title: "Conquer [T5 FINAL] The Leviathan"
+	task.2633636CAE6A3F53.title: "&eTom's Simple Storage"
+	task.271F4A714C3CD041.title: "&6S+ Bastion Ring  Shadow Glaive (Relics)"
+	task.27651B74DD62A7DE.title: "&cCOMBAT  RELIQUARY"
+	task.28DCA1649A33FCDA.title: "Slay [T3] Withered Abomination"
+	task.290752C8D49196A6.title: "&5S Blood Step"
+	task.2A8DB4BD526681AC.title: "&5Elemental Wizard Robes"
+	task.2BB8A285D83AA473.title: "Slay [T3] Ender Guardian"
+	task.2BFDEB637A77B9D5.title: "&5S Universal Attractor  Sophisticated Backpack"
+	task.2D628F8133CF95BB.title: "Slay [T3] The Traverser"
+	task.2F6D578E9E09CD29.title: "&eC TIER"
+	task.2F9079E58B905814.title: "&5S Running Shoes  Roller Skates (Relics)"
+	task.307C673AE29EAE82.title: "&bCreate Aeronautics + Addons"
+	task.324312E039F946C6.title: "Conquer [T4] The Harbinger"
+	task.32E7B67E320451ED.title: "&eDashpanels"
+	task.341E8924B5375D5F.title: "Slay [T2] Obsidilith"
+	task.343C7F36CB025A5A.title: "&5Crusader / Netherite Paladin"
+	task.3463C498D9F581C0.title: "Conquer [T4] Scylla"
+	task.34A8E4B3AA9E1720.title: "&6S+ Cross Necklace  Crystal Heart (Artifacts)"
+	task.35E45D82AA3B4451.title: "&6S+ Twilight Cloak (Reliquary)"
+	task.36D766907605C720.title: "Slay [T3] Lava Eater"
+	task.36F2140224F5F827.title: "Slay [T1] Elder Guardian"
+	task.379C85412D72055B.title: "Read Culinarian (Cook) gear"
+	task.38608F3C6B6A218F.title: "Slay [T3] The Obliterator"
+	task.3A2F58566380C1BE.title: "Good to know"
+	task.3A65BE9CFCC945D2.title: "Checked Curios"
+	task.3BA9724D3EB2C54B.title: "&cExpanded Combat"
+	task.3C1A33386511C3AD.title: "&9A Diamond  Gold Spellbooks"
+	task.3CF3DAE54A3685DB.title: "&fD TIER"
+	task.3D81F0F1BC36D762.title: "&fExpanded Combat Weapons"
+	task.3E7BBF2715C7F331.title: "&5S Heartstop"
+	task.3F57B7E2F3FB7033.title: "Slay [T3] Ancient Guardian"
+	task.41CC99BC5B4C98BE.title: "&4Big Cannons + More Shells"
+	task.43588362A0A2B922.title: "Slay [T1] Sir Pumpkinhead"
+	task.43C7BE576E96773B.title: "&6S+ Eldritch Blast  Sonic Boom"
+	task.458C19BFE2124F9E.title: "&7E TIER"
+	task.46095965392C8ED7.title: "&6S+ Night Vision Goggles (Artifacts)"
+	task.466C8C0010D650C1.title: "Read Wizard (Mage) paths"
+	task.4672C3D1472F8C0A.title: "Read Gunslinger"
+	task.47B86A0E285D33C4.title: "Slay [T3] Ender Dragon"
+	task.489ACB6DA9235521.title: "&cCOMBAT  DPS"
+	task.48C3807B43233CEC.title: "&aQOL, COOKING  WORLD"
+	task.49616570BEAD81F5.title: "Understood"
+	task.4A18630C7D04F3EE.title: "Conquer [T4] Maledictus"
+	task.4A1BFD95D0AD397F.title: "Slay [T3] Dune Sentinel"
+	task.4A299B75177C13E7.title: "&9A Counterspell  Root"
+	task.4AEC4ED1B3FA7C8E.title: "&6S+ Cataclysm  Necronomicon Books"
+	task.4BA1DD2E8DCCC499.title: "Read Ranger (Archer) gear"
+	task.4C003C5718CEED90.title: "Opened [K]"
+	task.4C08FDDD61B8225D.title: "&bA TIER ARMOR"
+	task.4C8CA0BD46D9126D.title: "&aMOBILITY SPELLS"
+	task.4C9C2EA00F411643.title: "&8A Literal Stick"
+	task.4CC543F7D389F295.title: "Read Gunslinger gear"
+	task.4E9B81236955A4E0.title: "&aB TIER"
+	task.4F1B8C6FC6AC1AC3.title: "&6S+ Dragonskin  Netherite Spellbooks"
+	task.4F603688FECBD611.title: "Read Ranger (Archer)"
+	task.4F75752D57AB1518.title: "&5BOOKS  SCHOOLS"
+	task.4F9D9137CED79A3D.title: "&6S+ True Invisibility"
+	task.5320C4ACEFE17C2C.title: "&5S Cone of Cold  Icicle Barrage"
+	task.534E7AB896EB8229.title: "Slay [T1] Ferrous Wroughtnaut"
+	task.56022997B9434219.title: "&bSURVIVAL  UTILITY"
+	task.560331ACE1943A77.title: "&5S Summon Vex / Polar Bear / Undead"
+	task.5765ABC9EE7E7DAC.title: "Slay [T3] The Warden"
+	task.57B93F7A6EB9D3CF.title: "&aB TIER ARMOR"
+	task.5812B2B4DFD28DEB.title: "&6Hands-On Delight"
+	task.5835B4D9B49650B5.title: "Read Artificer (Engineer)"
+	task.58C3EC1C7A3FA255.title: "&6S+ Teleport"
+	task.595125805A54626A.title: "&5S Geomancy Plus  Magic From The East"
+	task.59B89D8CD4645EB5.title: "Slay [T2] Nether Gauntlet"
+	task.5AD8C626C60C9E4F.title: "&aYUNG's Dungeons  Compasses"
+	task.5CEA22C8C6259355.title: "&bA TIER"
+	task.5DC2DD7510882DF6.title: "Slay [T2] Frostbitten Golem"
+	task.60BF258F7351FB7D.title: "&6S+ Greater Heal  Healing Circle"
+	task.68C8C15E03CC0B1B.title: "&6S+ Ascension  Angel Wings"
+	task.691359A78A293A8E.title: "&6Cursium Armor"
+	task.697E799212B70FB1.title: "Slay [T2] Night Lich"
+	task.6A1176702129B0F2.title: "&5S TIER ARMOR"
+	task.6C6180F5793942EE.title: "&5S Frost Step  Burning Dash"
+	task.6CCBFCF6C15A259C.title: "&9A Magic Missile  Blood Slash"
+	task.6CE87D70B21759F1.title: "&6APEX ARMOR"
+	task.6DB613C10AD98067.title: "Fair enough"
+	task.6DC1EE70683A13FF.title: "&9A Charge  Recall"
+	task.6E1753CA3D2A1EB2.title: "Read Wizard (Mage) gear"
+	task.6EC79A496710BA2E.title: "&8F TIER"
+	task.6F660B38D63B679C.title: "&5S Starfall  Black Hole"
+	task.6FBF4E5B6A831F11.title: "Read Artificer (Engineer) paths"
+	task.70A73A404CEBEBA3.title: "Conquer [T4] Ancient Remnant"
+	task.713BA14DC2EB7CBA.title: "Read Culinarian (Cook)"
+	task.71769212B9EA5DF3.title: "Slay [T2] Overgrown Colossus"
+	task.7237CB29D906FD14.title: "Slay [T1] Umvuthi, the Sunbird"
+	task.72C8957F65F27C4A.title: "Read Vanguard (Tank)"
+	task.73B958BB1A117FC8.title: "Read Vanguard (Tank) paths"
+	task.74F475ADEAA1A810.title: "&6Netherite Battlemage"
+	task.752C70C2C24442D1.title: "&5S TIER"
+	task.766CEA42E8C86EF8.title: "Read Warrior gear"
+	task.7692703B90B77419.title: "&6S+ Vampire Glove (Artifacts)  Rage Glove (Relics)"
+	task.7800CF4B047EE89C.title: "&5Netherite Ranger / Deadeye"
+	task.78C99D725C63E38C.title: "&5When Dungeons Arise"
+	task.799CE7513593F30C.title: "Slay [T3] Netherite Monstrosity"
+	task.7A00000000000101.title: "Read and Understand"
+	task.7A00000000000103.title: "Read and Understand"
+	task.7A00000000000105.title: "Read and Understand"
+	task.7A00000000000107.title: "Read and Understand"
+	task.7A00000000000109.title: "Read and Understand"
+	task.7A00000000000111.title: "Read and Understand"
+	task.7A00000000000121.title: "Read and Understand"
+	task.7A00000000000123.title: "Read and Understand"
+	task.7A00000000000125.title: "Read and Understand"
+	task.7A00000000000131.title: "Read and Understand"
+	task.7A00000000000133.title: "Read and Understand"
+	task.7A00000000000135.title: "Read and Understand"
+	task.7A00000000000141.title: "Read and Understand"
+	task.7A00000000000143.title: "Read and Understand"
+	task.7A00000000000145.title: "Read and Understand"
+	task.7A00000000000151.title: "Read and Understand"
+	task.7A00000000000153.title: "Read and Understand"
+	task.7A00000000000155.title: "Read and Understand"
+	task.7A00000000000161.title: "Read and Understand"
+	task.7A00000000000163.title: "Read and Understand"
+	task.7A00000000000165.title: "Read and Understand"
+	task.7A00000000000171.title: "Read and Understand"
+	task.7A00000000000173.title: "Read and Understand"
+	task.7A00000000000175.title: "Read and Understand"
+	task.7A00000000000181.title: "Read and Understand"
+	task.7A00000000000183.title: "Read and Understand"
+	task.7A00000000000185.title: "Read and Understand"
+	task.7A00000000000191.title: "Read and Understand"
+	task.7A00000000000193.title: "Read and Understand"
+	task.7A00000000000195.title: "Read and Understand"
+	task.7A00000000000196.title: "Read and Understand"
+	task.7A00000000000197.title: "Read and Understand"
+	task.7A00000000000199.title: "Read and Understand"
+	task.7A4A952AA28D933B.title: "&6APEX TIER"
+	task.7B00000000000201.title: "Read and Understand"
+	task.7B00000000000211.title: "Read and Understand"
+	task.7B00000000000221.title: "Read and Understand"
+	task.7B00000000000231.title: "Read and Understand"
+	task.7B00000000000241.title: "Read and Understand"
+	task.7B00000000000251.title: "Read and Understand"
+	task.7B00000000000261.title: "Read and Understand"
+	task.7B00000000000271.title: "Read and Understand"
+	task.7C00000000000301.title: "Read and Understand"
+	task.7C00000000000311.title: "Read and Understand"
+	task.7C00000000000321.title: "Read and Understand"
+	task.7C00000000000331.title: "Read and Understand"
+	task.7C00000000000341.title: "Read and Understand"
+	task.7C00000000000351.title: "Read and Understand"
+	task.7C00000000000361.title: "Read and Understand"
+	task.7C00000000000371.title: "Read and Understand"
+	task.7C00000000000381.title: "Read and Understand"
+	task.7C00000000000391.title: "Read and Understand"
+	task.7C00000000000393.title: "Read and Understand"
+	task.7C00000000000395.title: "Read and Understand"
+	task.7C00000000000397.title: "Read and Understand"
+	task.7C5F6AC4AF5B1AA2.title: "&6S+ Fireball  Magma Bomb"
+	task.7CEE102408BF8092.title: "&6MECHS  AIRSHIPS"
+	task.7F789FDC8EFC45B8.title: "Slay [T2] Dead King"
+	chapter.7B24310000000001.title: "PvP, Boss RNG and Dungeon Mastery"
+	quest.7B24310000000010.title: "v24.31 Server Systems Hub"
+	quest.7B24310000000010.quest_subtitle: "PvP Balance, RNG Boss Pity and Dungeon Skill XP"
+	quest.7B24310000000010.quest_desc: [
+		"&6&lWELCOME TO THE v24.31 COMBAT AND PROGRESSION UPDATE!&r"
+		"&7Explore the three branches from this hub to learn every rule:"
+		""
+		"&c- TOP BRANCH (PvP Ruleset):&r 100% PvE/PvP separation, anti-oneshot ceilings, anti-spam fatigue, 1vX clutch buffs, combat tag, and 85% PvP durability protection."
+		"&6- MIDDLE BRANCH (Boss RNG and Pity):&r All 85 Relics stay craftable in JEI using RNG Boss Currencies backed by Persistent Bad-Luck Pity and Fair Anti-Softlock Boss Tokens."
+		"&d- BOTTOM BRANCH (Dungeon Skill XP):&r 1.65x-1.75x Skill Tree XP inside ALL Dungeon structures, plus anti-abuse spawner caps and spawner-clear XP bursts!"
+		""
+		"&eCommands:&r &6/pvpstatus&r, &6/bossrates&r, &6/dungeonrates&r, &6/slayer&r"
+	]
+	quest.7B24310000000011.title: "PvP Core and Anti-Spam Rules"
+	quest.7B24310000000011.quest_subtitle: "PvE 100% Untouched -- Fair Skill-Based PvP"
+	quest.7B24310000000011.quest_desc: [
+		"&c&l100% PvE / PvP SEPARATION:&r"
+		"&7Every PvP rule only activates against enemy players (or while 15s Combat Tagged). Bosses and mobs are completely untouched!"
+		""
+		"&e- Hard Single-Hit Ceilings:&r No blind 100-to-0 one-shots! Pre-armor caps at &f1.95x Max HP physical&r (~58-62% post-Prot IV) and flat &f1.15x Max HP magic&r per 1.5s."
+		"&e- Rapid-Hit Spam Fatigue:&r Hits <= 0.5s apart decay (&f100% -> 55% -> 32% -> 20% -> 12%&r) with a tight 1.5s spam cap. Shotguns keep a 1-tick pellet grace."
+		"&e- Relic and Weapon Fairness:&r Internal relic procs cap per 1.5s, &cKeres&r is Greatsword-only (no triple-dipping), Create/Mech PvP hits scale 0.72x, and Gunslingers cap at &f3 active offensive gun relics&r in PvP."
+	]
+	quest.7B24310000000012.title: "1vX Anti-Dogpile and Clutch Momentum"
+	quest.7B24310000000012.quest_subtitle: "Zero Effect in 1v1 -- Fair Odds When Outnumbered"
+	quest.7B24310000000012.quest_desc: [
+		"&b&lOUTNUMBERED PROTECTIONS (1v1 IS 100% UNCHANGED!):&r"
+		"&7- &eFocus-Fire DR:&r Unique enemy attackers hitting you within 4s grant automatic DR: &f1v1 = 0%&r, &a1v2 = -15%&r, &b1v3 = -25%&r, &d1v4+ = -30% max&r."
+		"&7- &e1vX Shared Incoming Cap:&r When 2+ enemies pile on, total incoming damage across ALL attackers combined softens above &f1.65x Max HP / 1.5s&r (prevents instant 0.2s dogpiles)."
+		""
+		"&6&lCLUTCH MOMENTUM:&r"
+		"&7- Scoring a PvP kill while outnumbered by 2+ enemies (within 6s) restores &a+14% Max HP&r, cleanses negative debuffs and Anti-Heal, and &eresets your mobility relic cooldowns&r!"
+	]
+	quest.7B24310000000013.title: "Combat Tag, Sustain and Mobility"
+	quest.7B24310000000013.quest_subtitle: "15s Escape Lock, Healing Dampen and Save Cooldowns"
+	quest.7B24310000000013.quest_desc: [
+		"&c&l15-SECOND PvP COMBAT TAG:&r"
+		"&7- Blocks Waystones, Warp Scrolls/Stones, &f/home /tpa /warp /back /spawn&r, dimension hops, and long-range recalls (>28m). Normal short-range spells and blinks still work!"
+		""
+		"&e&lSUSTAIN, SAVES AND MOBILITY COOLDOWNS (PvP ONLY):&r"
+		"&7- &aHealing Dampen:&r -38% healing and lifesteal while combat-tagged. Culinarian &cSearing Cleaver / Pepper Spray&r apply an extra &c-40% Anti-Heal (4s)&r."
+		"&7- &6Totem of Undying:&r 60s PvP cooldown."
+		"&7- &6Enchanted Golden Apple:&r 50s PvP cooldown."
+		"&7- &bElytra Fireworks:&r Disabled for 4s after taking a PvP hit."
+		"&7- &dEnder Pearls:&r 8s PvP cooldown while combat-tagged."
+	]
+	quest.7B24310000000014.title: "CC Resolve, Telegraphs and 85% Durability"
+	quest.7B24310000000014.quest_subtitle: "Counterplay, Stat Clamps and Gear Protection"
+	quest.7B24310000000014.quest_desc: [
+		"&b&lCROWD CONTROL AND TELEGRAPHS:&r"
+		"&7- Negative CC from players is cut by &f-50% duration&r (Slowness II max; Darkness/Nausea/Blindness 2.5s max). After major CC or Silence Hex ends, gain &b5s CC Resolve immunity&r!"
+		"&7- &eSniper and Tech Counterplay:&r Phase Rounds cap at &f3 blocks (-35% dmg)&r vs players; Railgun Sight and 2.0s Orbital Laser send audio + bar warnings; Ghost Ghillie shimmers within 14m and breaks on dealing or taking PvP damage."
+		""
+		"&a&l85% PvP DURABILITY AND APOTHIC CLAMPS:&r"
+		"&7- Armor and direct melee weapons gain &a85% durability protection&r in PvP so you never have to fear fighting in endgame gear!"
+		"&7- Apothic Crit Damage caps at &f1.5x&r, Armor/Prot Shred is halved, % Current-HP procs disable, and Dodge converts to a &b50% Glancing Blow&r."
+	]
+	quest.7B24310000000021.title: "RNG Boss Materials and Bad-Luck Pity"
+	quest.7B24310000000021.quest_subtitle: "Craft All 85 Relics in JEI -- Zero Cursed Dry Streaks"
+	quest.7B24310000000021.quest_desc: [
+		"&6&lHARDER BOSS MATERIALS -- FAIR FOR EVERYONE:&r"
+		"&7All 85 Boss Relics and endgame weapons stay &a100% craftable in JEI&r, but Boss Currencies drop by RNG with &aPersistent Bad-Luck Pity&r (saved permanently across deaths and restarts!):"
+		""
+		"&a- T1 Crimson Shard:&r 40% base | &a+18%/dry&r (100% by Kill #5)"
+		"&b- T2 Dread Sigil:&r 34% base | &a+17%/dry&r (100% by Kill #5)"
+		"&9- T3 Abyssal Core:&r 28% base | &a+16%/dry&r (100% by Kill #6)"
+		"&5- T4 Eclipse Heart:&r 22% base | &a+16%/dry&r (100% by Kill #6)"
+		"&6- T5 Sovereign Ember:&r 18% base | &a+15%/dry&r (100% by Kill #7)"
+		"&e- Modded Boss Drops:&r 65% + Slayer Luck/item (&a+20% pity&r if dry)"
+		""
+		"&7Check your live pity stacks anytime with &6/bossrates&r!"
+	]
+	quest.7B24310000000022.title: "Fair Anti-Softlock Boss Tokens"
+	quest.7B24310000000022.quest_subtitle: "Rematch Any Tier Without Burning Same-Tier Currency"
+	quest.7B24310000000022.quest_desc: [
+		"&b&lZERO-SOFTLOCK REMATCH SYSTEM:&r"
+		"&7After defeating at least one natural boss of a tier, craft its Boss Summoning Token in JEI using &eprevious-tier currency&r + vanilla catalysts (no Beacon required on T5!):"
+		"&7- &fT2 Token:&r Crimson Shards + Diamonds + Echo Shards + Netherite Scrap"
+		"&7- &fT3 Token:&r Dread Sigils + Echo Shards + Netherite Scrap + Wither Skull"
+		"&7- &fT4 Token:&r Abyssal Cores + Echo Shards + Netherite Ingots + Totem + Nether Star"
+		"&7- &fT5 Token:&r Eclipse Hearts + Netherite Ingots + Nether Stars + Echo Shards + Totem"
+		""
+		"&c&lANTI-CHEESE AND 30-MIN FATIGUE:&r"
+		"&7Deal >=50% real player damage and rotate different bosses (30m server-wide fatigue per boss type locks currencies and modded drops)."
+	]
+	quest.7B24310000000023.title: "Hardened Endgame Armory"
+	quest.7B24310000000023.quest_subtitle: "Updated Endgame Recipes for Apex Weapons and Gear"
+	quest.7B24310000000023.quest_desc: [
+		"&6&lEARNED ENDGAME CRAFTABLES (CHECK JEI FOR EXACT GRIDS):&r"
+		"&7- &cCelestisynth Apex (Keres and Rainfall Serenity):&r Now require &62x Sovereign Ember&r + &52x Eclipse Heart&r + &92x Abyssal Core&r + Precision Mechanisms + Netherite."
+		"&7- &dCelestisynth High (6 Weapons) and Scorched Guns Apex (8 Firearms):&r Now require &51x Eclipse Heart&r + &92x Abyssal Core&r + &b2x Dread Sigil&r + Precision Mechanisms + Netherite."
+		"&7- &5Legendary Ink and Bloodmoon Mask:&r Now also require &5Eclipse Heart&r."
+		""
+		"&7Boss Currencies also craft all 85 Boss Relics, Phantom Mask, Waystone Warp Stone, and the Netherite Backpack Upgrade!"
+	]
+	quest.7B24310000000024.title: "First Blood: Boss Material"
+	quest.7B24310000000024.quest_subtitle: "Hunt a Tier 1 Boss and Earn a Crimson Shard"
+	quest.7B24310000000024.quest_desc: [
+		"&a&lYOUR FIRST BOSS CURRENCY!&r"
+		"&7Defeat any Tier 1 Boss (Elder Guardian, Ferrous Wroughtnaut, Umvuthi, Frostmaw, Void Blossom, or Pumpkinheads) to roll your first &cCrimson Shard&r."
+		"&7Even if RNG misses on Kill #1, your &aBad-Luck Pity&r climbs (+18% per dry kill) until it drops!"
+	]
+	quest.7B24310000000031.title: "Dungeon Structure Skill Tree XP"
+	quest.7B24310000000031.quest_subtitle: "1.65x - 1.75x More Skill XP Inside ALL Dungeons!"
+	quest.7B24310000000031.quest_desc: [
+		"&d&lDUNGEON CRAWLING PAYS FAR MORE SKILL XP [K]:&r"
+		"&7- &7Outside World and Peaceful Structures (Villages, Shipwrecks, Ruined Portals):&r &f1.00x Base Skill XP&r (Spawners = &c0 XP&r)."
+		"&7- &aClassic Dungeons (1.65x / +65%):&r Dungeon Crawl, YUNG's Better Dungeons, When Dungeons Arise, Iron's Spellbooks, Mowzie's, Born in Chaos, Strongholds, Mineshafts, Outposts, Temples."
+		"&7- &6High-Danger Dungeons (1.75x / +75%):&r Cataclysm, Trial Chambers, Bastions, Nether Fortresses, Ancient Cities, Mansions, Monuments, End Cities, BOMD, Legendary Monsters."
+		""
+		"&7Stand inside any structure and type &6/dungeoncheck&r to verify live 3D room detection!"
+	]
+	quest.7B24310000000032.title: "Anti-Abuse Spawner Rules and Clear Bonus"
+	quest.7B24310000000032.quest_subtitle: "Fair Dungeon Spawner XP + Big Room-Clear Burst"
+	quest.7B24310000000032.quest_desc: [
+		"&b&lGENUINE DUNGEON SPAWNERS (1.35x SKILL XP):&r"
+		"&7Spawner and Trial Spawner mobs INSIDE real dungeon structures earn &b1.35x Skill XP&r under strict anti-abuse caps:"
+		"&7- &ePer-Room Cap:&r Max &f6 spawner kills per room per 60 minutes&r."
+		"&7- &eGlobal Cap:&r Max &f24 dungeon spawner kills per 15 minutes&r."
+		"&7- &cZero Abuse:&r Base/outside spawners, spawn eggs, crammed traps, stationary kill-boxes, and player-placed spawner rooms (persistent 3x3x3 cell lock) give &c0 Skill XP&r."
+		""
+		"&a&lSMASH SPAWNERS FOR BIG BONUS XP:&r"
+		"&7Destroying a genuine dungeon spawner in Survival (NO Silk Touch on main hand) awards &a+30 Core / +25 Class / +28 Focus Skill XP&r (&6x1.25 in High-Danger&r; max 12/15m)!"
+	]
+	quest.7B24310000000033.title: "Dungeon Crawl and Boss Grind Guide"
+	quest.7B24310000000033.quest_subtitle: "Fastest Legit Path to Max Skill Trees"
+	quest.7B24310000000033.quest_desc: [
+		"&e&lHOW TO LEVEL YOUR SKILL TREES FASTEST:&r"
+		"&71. &fVanilla XP Orbs&r (Enchanting/Mending) still work everywhere, including mob farms."
+		"&72. &fKeep Moving Room-to-Room:&r Standing within 2 blocks for 5+ kills pauses Skill XP. Push deeper through dungeon halls!"
+		"&73. &fHunt 80+ HP Dungeon Elites:&r Tough dungeon elites and Apothic invaders earn huge &a1.65x-1.75x Skill XP&r and are &a100% UNCAPPED&r!"
+		"&74. &fClear and Smash Spawners:&r Fight up to 6 spawner mobs per room, break the spawner without Silk Touch for the Room-Clear burst, and move on."
+		"&75. &fClimb the Boss Ladder:&r Track unclaimed first-clear luck bonuses with &6/slayer&r and inspect live odds with &6/bossrates&r and &6/dungeonrates&r."
+	]
+}

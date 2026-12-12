@@ -1,0 +1,414 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "class_guides"
+	group: ""
+	icon: {
+		id: "minecraft:netherite_chestplate"
+	}
+	id: "3230090B4BCA79D5"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "65271927AC8CB80F"
+			rewards: [{
+				id: "5B74BE6FFF08AB83"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "032A0C58951852FA"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "celestisynth:keres"
+			}
+			id: "161ADC7B51147EEB"
+			rewards: [{
+				id: "6376B5EB82ABC51D"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "0250B5AAD1923903"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "celestisynth:solaris"
+			}
+			id: "572483410FFA0A06"
+			rewards: [{
+				id: "0681A913E669E435"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "766CEA42E8C86EF8"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:netherite_chestplate"
+			}
+			id: "4F5FE601FF3DA8F4"
+			rewards: [{
+				id: "0D1D96F56EE35D15"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "72C8957F65F27C4A"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:mace"
+			}
+			id: "51CF54156E5B4E35"
+			rewards: [{
+				id: "448103103369AAB6"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "73B958BB1A117FC8"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "celestisynth:crescentia"
+			}
+			id: "1488DB741430E458"
+			rewards: [{
+				id: "50C322D7A90D58A9"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "1D469764AFC175E3"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:legendary_ink"
+			}
+			id: "175984C781D36C7A"
+			rewards: [{
+				id: "526BAAB2BA9F10EA"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "0B42BDC7985ECC7E"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "3E4D90B2E5BA9776"
+			rewards: [{
+				id: "02DCE12036BA8A5C"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "466C8C0010D650C1"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:arcane_essence"
+			}
+			id: "7C7A5EEEB8D2F22E"
+			rewards: [{
+				id: "2F32350AF7A71F8D"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "6E1753CA3D2A1EB2"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "7E28F15250B47758"
+			rewards: [{
+				id: "5BEC0F5A320C990E"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "4F603688FECBD611"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "celestisynth:rainfall_serenity"
+			}
+			id: "110F8FB852802DBA"
+			rewards: [{
+				id: "2A6E9F902AB4EC1F"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "135BF6F83EB5FC38"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "2B8631AA9FD1D3B8"
+			rewards: [{
+				id: "1FFEFFF905968E15"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "4BA1DD2E8DCCC499"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "4106CF40C91BD1AE"
+			rewards: [{
+				id: "79B6C79DEEA0F903"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "4672C3D1472F8C0A"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "34A610AD59A084F1"
+			rewards: [{
+				id: "04E4CAF8F766C41B"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "1A1624ECE52A6A8E"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:gunpowder"
+			}
+			id: "301EE56257C2F346"
+			rewards: [{
+				id: "7211A8A7DBCF43C3"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "4CC543F7D389F295"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "76AF95227B0BB55B"
+			rewards: [{
+				id: "0E3D212F87872B74"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "5835B4D9B49650B5"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "create:brass_hand"
+			}
+			id: "7D842A40BE85B894"
+			rewards: [{
+				id: "2B7673C28E90BF23"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "6FBF4E5B6A831F11"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "341542CEE85AB236"
+			rewards: [{
+				id: "48437232CD2E8D3F"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "0D556145C9E6CCF1"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "64C277AD214A6ED5"
+			rewards: [{
+				id: "38C255A206C6963E"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "713BA14DC2EB7CBA"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "farmersdelight:netherite_knife"
+			}
+			id: "35543BF876564BB9"
+			rewards: [{
+				id: "6278AEDC6058E645"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "02FE94BD7E210BB9"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "22F21F2AE70A99A2"
+			rewards: [{
+				id: "08D97AAFE09FE381"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "379C85412D72055B"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+	]
+}

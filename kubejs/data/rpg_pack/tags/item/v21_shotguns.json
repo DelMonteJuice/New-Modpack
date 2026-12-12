@@ -1,0 +1,61 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "scguns:boomstick",
+      "required": false
+    },
+    {
+      "id": "scguns:combat_shotgun",
+      "required": false
+    },
+    {
+      "id": "scguns:callwell",
+      "required": false
+    },
+    {
+      "id": "scguns:big_bore",
+      "required": false
+    },
+    {
+      "id": "scguns:floundergat",
+      "required": false
+    },
+    {
+      "id": "scguns:bruiser",
+      "required": false
+    },
+    {
+      "id": "scguns:jackhammer",
+      "required": false
+    },
+    {
+      "id": "scguns:plasmabuss",
+      "required": false
+    },
+    {
+      "id": "scguns:venturi",
+      "required": false
+    },
+    {
+      "id": "scguns:shellurker",
+      "required": false
+    },
+    {
+      "id": "scguns:mangalitsa",
+      "required": false
+    },
+    {
+      "id": "scguns:turnpike",
+      "required": false
+    },
+    {
+      "id": "scguns:trenchur",
+      "required": false
+    },
+    {
+      "id": "#scguns:shotguns",
+      "required": false
+    }
+  ]
+}

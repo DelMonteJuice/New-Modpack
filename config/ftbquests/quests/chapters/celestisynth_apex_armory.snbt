@@ -1,0 +1,317 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "celestisynth_apex_armory"
+	group: ""
+	icon: {
+		id: "celestisynth:starlit_factory"
+	}
+	id: "0ACBDDB1E90ED79A"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "celestisynth:starlit_factory"
+			}
+			id: "255C1FF38CC2B8C9"
+			rewards: [
+				{
+					id: "1B80F320D3EB74AA"
+					type: "xp"
+					xp: 220
+				}
+				{
+					count: 4
+					id: "21A144667CF1AACA"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_block"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.17d
+			tasks: [{
+				id: "7298A1373F707AA4"
+				item: { count: 1, id: "celestisynth:starlit_factory" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			icon: {
+				id: "celestisynth:celestial_core"
+			}
+			id: "439435817C74F30E"
+			rewards: [
+				{
+					id: "2A7B806C87CC49D1"
+					type: "xp"
+					xp: 220
+				}
+				{
+					count: 2
+					id: "7D4F1B8FB2819CE8"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.17d
+			tasks: [{
+				id: "3FFB731AF2CD3596"
+				item: { count: 1, id: "celestisynth:celestial_core" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			icon: {
+				id: "celestisynth:solaris"
+			}
+			id: "0167E1C9AE3FB70E"
+			rewards: [
+				{
+					id: "0986021934712594"
+					type: "xp"
+					xp: 320
+				}
+				{
+					id: "2B6066388CD92022"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 2.03d
+			tasks: [{
+				id: "022C0A63E45A8A0D"
+				item: { count: 1, id: "celestisynth:solaris" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 0.3d
+		}
+		{
+			icon: {
+				id: "celestisynth:crescentia"
+			}
+			id: "35A537F259B13418"
+			rewards: [
+				{
+					id: "7AE38509FCA54D07"
+					type: "xp"
+					xp: 320
+				}
+				{
+					id: "78608340AB2FAB7D"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 2.03d
+			tasks: [{
+				id: "631C5F27996EB30E"
+				item: { count: 1, id: "celestisynth:crescentia" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 0.3d
+		}
+		{
+			icon: {
+				id: "celestisynth:breezebreaker"
+			}
+			id: "61E30D7F5E7001DB"
+			rewards: [
+				{
+					id: "1AFBB1D3955D28F9"
+					type: "xp"
+					xp: 320
+				}
+				{
+					id: "04E550C7AD89FC18"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 2.03d
+			tasks: [{
+				id: "036B0F8A7F367A20"
+				item: { count: 1, id: "celestisynth:breezebreaker" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.3d
+		}
+		{
+			icon: {
+				id: "celestisynth:poltergeist"
+			}
+			id: "752FF20C5C26C3B2"
+			rewards: [
+				{
+					id: "360AE8ACB95CDD64"
+					type: "xp"
+					xp: 320
+				}
+				{
+					id: "0D55D7B18E1FE633"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 2.03d
+			tasks: [{
+				id: "4AADCBE68B9648A2"
+				item: { count: 1, id: "celestisynth:poltergeist" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: 0.3d
+		}
+		{
+			icon: {
+				id: "celestisynth:aquaflora"
+			}
+			id: "257F01AF4107BEC7"
+			rewards: [
+				{
+					id: "0872D57E3246989C"
+					type: "xp"
+					xp: 320
+				}
+				{
+					id: "258E3CA7370AFBC5"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 2.03d
+			tasks: [{
+				id: "660968C5EF781BD6"
+				item: { count: 1, id: "celestisynth:aquaflora" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 4.2d
+		}
+		{
+			icon: {
+				id: "celestisynth:frostbound"
+			}
+			id: "69F3F09019A89DAB"
+			rewards: [
+				{
+					id: "1D3EB7204BD1DBC2"
+					type: "xp"
+					xp: 320
+				}
+				{
+					id: "103FD8F288105917"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 2.03d
+			tasks: [{
+				id: "41C29E282A9ED699"
+				item: { count: 1, id: "celestisynth:frostbound" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 4.2d
+		}
+		{
+			icon: {
+				id: "celestisynth:rainfall_serenity"
+			}
+			id: "568998D81C07D47E"
+			rewards: [
+				{
+					id: "7088FCC29E49F5A0"
+					type: "xp"
+					xp: 320
+				}
+				{
+					id: "23E55AD76AD74C37"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.03d
+			tasks: [{
+				id: "24F6F7CC8B6FDE83"
+				item: { count: 1, id: "celestisynth:rainfall_serenity" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 4.2d
+		}
+		{
+			icon: {
+				id: "celestisynth:keres"
+			}
+			id: "18A397741A60A117"
+			rewards: [
+				{
+					id: "1D0CB76982F54A2A"
+					type: "xp"
+					xp: 320
+				}
+				{
+					id: "4452538A5A3C84BA"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.25d
+			tasks: [{
+				id: "00EB08C64B6EF874"
+				item: { count: 1, id: "celestisynth:keres" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: 4.2d
+		}
+	]
+}

@@ -1,0 +1,442 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "tier_armors"
+	group: ""
+	icon: {
+		id: "cataclysm:ignitium_chestplate"
+	}
+	id: "494C9321296CA849"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cataclysm:ignitium_chestplate"
+			}
+			id: "201EA2E2543D1A20"
+			rewards: [{
+				id: "0512CFC3A8652843"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "hexagon"
+			size: 3.2d
+			tasks: [{
+				id: "6CE87D70B21759F1"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: -9.25d
+		}
+		{
+			icon: {
+				id: "cataclysm:ignitium_chestplate"
+			}
+			id: "67882343D50AD209"
+			rewards: [{
+				id: "6FDB476D66AFC6F9"
+				type: "xp"
+				xp: 180
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "3BCE2692F7AB4D35"
+				item: { count: 1, id: "cataclysm:ignitium_chestplate" }
+				type: "item"
+			}]
+			x: -4.6d
+			y: -9.25d
+		}
+		{
+			icon: {
+				id: "minecraft:netherite_chestplate"
+			}
+			id: "482EB51DB90BD06E"
+			rewards: [{
+				id: "409EB6FB048EB503"
+				type: "xp"
+				xp: 180
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "691359A78A293A8E"
+				type: "checkmark"
+			}]
+			x: -1.75d
+			y: -9.25d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:legendary_ink"
+			}
+			id: "07B11A61EED74595"
+			rewards: [{
+				id: "0AF2A91004517D20"
+				type: "xp"
+				xp: 180
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "74F475ADEAA1A810"
+				type: "checkmark"
+			}]
+			x: 1.1d
+			y: -9.25d
+		}
+		{
+			icon: {
+				id: "create:netherite_backtank"
+			}
+			id: "5B6671930824D569"
+			rewards: [{
+				id: "42F0365CCB619616"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "hexagon"
+			size: 3.2d
+			tasks: [{
+				id: "6A1176702129B0F2"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: -5.55d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:epic_ink"
+			}
+			id: "6B8E785DB2E4426F"
+			rewards: [{
+				id: "5B4FC0F4BD060946"
+				type: "xp"
+				xp: 130
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "2A8DB4BD526681AC"
+				type: "checkmark"
+			}]
+			x: -4.6d
+			y: -5.55d
+		}
+		{
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "3CBAF77EC7B2D5C1"
+			rewards: [{
+				id: "1F9F8E9C0BAD524F"
+				type: "xp"
+				xp: 130
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "7800CF4B047EE89C"
+				type: "checkmark"
+			}]
+			x: -1.75d
+			y: -5.55d
+		}
+		{
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "152D46D4856BC689"
+			rewards: [{
+				id: "59BFF74F5CCFB1D1"
+				type: "xp"
+				xp: 130
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "343C7F36CB025A5A"
+				type: "checkmark"
+			}]
+			x: 1.1d
+			y: -5.55d
+		}
+		{
+			icon: {
+				id: "create:netherite_backtank"
+			}
+			id: "219E9B344D927E99"
+			rewards: [{
+				id: "33C49DBB950D655B"
+				type: "xp"
+				xp: 130
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "7B1B57A7AC7F4094"
+				item: { count: 1, id: "create:netherite_backtank" }
+				type: "item"
+			}]
+			x: 3.95d
+			y: -5.55d
+		}
+		{
+			icon: {
+				id: "minecraft:netherite_chestplate"
+			}
+			id: "61FEC4A3146AF6E0"
+			rewards: [{
+				id: "2307E222C7C4F4A5"
+				type: "xp"
+				xp: 110
+			}]
+			shape: "hexagon"
+			size: 3.2d
+			tasks: [{
+				id: "4C08FDDD61B8225D"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: -1.85d
+		}
+		{
+			icon: {
+				id: "minecraft:netherite_chestplate"
+			}
+			id: "72B7227CFC3C943B"
+			rewards: [{
+				id: "793D4D7A69BA166A"
+				type: "xp"
+				xp: 90
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "0650A22E0543FD30"
+				item: { count: 1, id: "minecraft:netherite_chestplate" }
+				type: "item"
+			}]
+			x: -4.6d
+			y: -1.85d
+		}
+		{
+			icon: {
+				id: "born_in_chaos_v1:darkwarblade"
+			}
+			id: "52FD2A671764024D"
+			rewards: [{
+				id: "1811DEF8101E2FF1"
+				type: "xp"
+				xp: 90
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "138CF14191338457"
+				type: "checkmark"
+			}]
+			x: -1.75d
+			y: -1.85d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond_chestplate"
+			}
+			id: "0EF2360055E77ECA"
+			rewards: [{
+				id: "5CA5C2D91866D1A2"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "hexagon"
+			size: 3.2d
+			tasks: [{
+				id: "57B93F7A6EB9D3CF"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 1.85d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond_chestplate"
+			}
+			id: "37D50B52787AB3EA"
+			rewards: [{
+				id: "2AAD37A7843A4595"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "43D402CC65C791B0"
+				item: { count: 1, id: "minecraft:diamond_chestplate" }
+				type: "item"
+			}]
+			x: -4.6d
+			y: 1.85d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:arcane_essence"
+			}
+			id: "31C4B7FE75519E57"
+			rewards: [{
+				id: "2998BC4C6513E06A"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "0AEF8FB7F5C40AB4"
+				type: "checkmark"
+			}]
+			x: -1.75d
+			y: 1.85d
+		}
+		{
+			icon: {
+				id: "create:copper_backtank"
+			}
+			id: "7F8EBAE37D862C4C"
+			rewards: [{
+				id: "1F199C0B78C7737C"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "71B0CB6FB1C50404"
+				item: { count: 1, id: "create:copper_backtank" }
+				type: "item"
+			}]
+			x: 1.1d
+			y: 1.85d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "342ED77544BC870D"
+			rewards: [{
+				id: "3AE5AD4EAA18EC31"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 3.2d
+			tasks: [{
+				id: "1A86707463DF3FEE"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 5.55d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "3E12300DFE2F8985"
+			rewards: [{
+				id: "346614750FAC56BF"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "1EB1209F1DA75F9A"
+				item: { count: 1, id: "minecraft:iron_chestplate" }
+				type: "item"
+			}]
+			x: -4.6d
+			y: 5.55d
+		}
+		{
+			icon: {
+				id: "minecraft:chainmail_chestplate"
+			}
+			id: "10B93BBDC006739D"
+			rewards: [{
+				id: "373CE23CBE0436AE"
+				type: "xp"
+				xp: 35
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "2E744C15BEBBCD5C"
+				item: { count: 1, id: "minecraft:chainmail_chestplate" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: 5.55d
+		}
+		{
+			icon: {
+				id: "minecraft:leather_chestplate"
+			}
+			id: "5A17A7A54B3A98D0"
+			rewards: [{
+				id: "41E320AAF449DDC2"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "hexagon"
+			size: 3.2d
+			tasks: [{
+				id: "0E6153CFAD71933D"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 9.25d
+		}
+		{
+			icon: {
+				id: "minecraft:golden_chestplate"
+			}
+			id: "457431D60A289FE4"
+			rewards: [{
+				id: "15D8553AE33F8A11"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "2F7FB2798DEEE15D"
+				item: { count: 1, id: "minecraft:golden_chestplate" }
+				type: "item"
+			}]
+			x: -4.6d
+			y: 9.25d
+		}
+		{
+			icon: {
+				id: "minecraft:leather_chestplate"
+			}
+			id: "4863B8BFB51A115E"
+			rewards: [{
+				id: "54A06282FC294772"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "rsquare"
+			size: 2.35d
+			tasks: [{
+				id: "0864BCD73BF435E3"
+				item: { count: 1, id: "minecraft:leather_chestplate" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: 9.25d
+		}
+	]
+}

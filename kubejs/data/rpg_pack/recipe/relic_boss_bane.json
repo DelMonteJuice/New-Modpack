@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "LBR",
+    "CMC"
+  ],
+  "key": {
+    "C": {
+      "item": "kubejs:abyssal_core"
+    },
+    "T": {
+      "item": "kubejs:eclipse_heart"
+    },
+    "M": {
+      "item": "kubejs:eclipse_heart"
+    },
+    "L": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "R": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "rpg_pack:boss_bane": 1
+        }
+      }
+    }
+  }
+}

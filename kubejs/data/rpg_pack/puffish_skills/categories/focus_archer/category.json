@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": true,
+  "title": "Ranger Mastery: 4 Bow & Skirmish Paths",
+  "description": "Unlocked by Oath of the Ranger! Pick 1 of 4 Exclusive 55-node Paths: Longbows, Crossbows, Elemental Bows, or Skirmisher/Shortbows.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:bow"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+  "starting_points": 1
+}

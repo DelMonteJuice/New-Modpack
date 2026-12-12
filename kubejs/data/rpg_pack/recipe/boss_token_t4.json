@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "LML",
+    "CTC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "T": {
+      "item": "kubejs:abyssal_core"
+    },
+    "L": {
+      "item": "minecraft:nether_star"
+    },
+    "M": {
+      "item": "kubejs:eclipse_heart"
+    }
+  },
+  "result": {
+    "id": "kubejs:boss_token_t4",
+    "count": 1
+  }
+}

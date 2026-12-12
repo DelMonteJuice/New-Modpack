@@ -1,0 +1,6806 @@
+{
+  "ft_sh_0": {
+    "title": "PATH: Shield & Bulwark \u2014 Iron Bastion (+3.5% Shield-Combat Dmg, +0.66 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r1",
+          "lock_command": "tag @s remove ft_sh_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.66,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "ft_sh_1": {
+    "title": "Shield & Bulwark: Basics (+3.5% Shield-Combat Dmg, +1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r2",
+          "lock_command": "tag @s remove ft_sh_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_2": {
+    "title": "Shield & Bulwark: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_3": {
+    "title": "Shield & Bulwark: Basics (+3.5% Shield-Combat Dmg, +1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r3",
+          "lock_command": "tag @s remove ft_sh_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_4": {
+    "title": "Shield & Bulwark: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_5": {
+    "title": "Shield & Bulwark: Basics (+3.5% Shield-Combat Dmg, +0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r4",
+          "lock_command": "tag @s remove ft_sh_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_6": {
+    "title": "Shield & Bulwark: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_7": {
+    "title": "Shield & Bulwark: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_8": {
+    "title": "Shield & Bulwark: Basics (+1.5% KB Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_9": {
+    "title": "MID-MASTERY: Iron Thorns (Reflects melee + -12% Boss Dmg!) [+0.77 Armor, +1.43 Max HP]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_mid",
+          "lock_command": "tag @s remove ft_sh_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.77,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "ft_sh_10": {
+    "title": "Shield & Bulwark: Mastery (+3.5% Shield-Combat Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r5",
+          "lock_command": "tag @s remove ft_sh_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_11": {
+    "title": "Shield & Bulwark: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_12": {
+    "title": "Shield & Bulwark: Mastery (+0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_13": {
+    "title": "Shield & Bulwark: Mastery (+3.5% Shield-Combat Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r6",
+          "lock_command": "tag @s remove ft_sh_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_14": {
+    "title": "Shield & Bulwark: Mastery (+1.7% KB Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.0172,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_15": {
+    "title": "Shield & Bulwark: Mastery (+3.5% Shield-Combat Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r7",
+          "lock_command": "tag @s remove ft_sh_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_16": {
+    "title": "Shield & Bulwark: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_17": {
+    "title": "Shield & Bulwark: Mastery (+3.5% Shield-Combat Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r8",
+          "lock_command": "tag @s remove ft_sh_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_18": {
+    "title": "VETERAN: Fortified Bulwark (Stronger Thorns + -17% Boss Dmg!) [+0.85 Armor, +1.59 Max HP, +1.9% KB Res]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:diamond_chestplate"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_vet",
+          "lock_command": "tag @s remove ft_sh_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.8525,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.0187,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "ft_sh_19": {
+    "title": "Shield & Bulwark: Veteran (+3.5% Shield-Combat Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r9",
+          "lock_command": "tag @s remove ft_sh_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_20": {
+    "title": "Shield & Bulwark: Veteran (+1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_21": {
+    "title": "Shield & Bulwark: Veteran (+0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_22": {
+    "title": "Shield & Bulwark: Veteran (+3.5% Shield-Combat Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r10",
+          "lock_command": "tag @s remove ft_sh_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_23": {
+    "title": "Shield & Bulwark: Veteran (+1.9% KB Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.0195,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_24": {
+    "title": "Shield & Bulwark: Veteran (+3.5% Shield-Combat Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r11",
+          "lock_command": "tag @s remove ft_sh_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_25": {
+    "title": "Shield & Bulwark: Veteran (+3.5% Shield-Combat Dmg, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r12",
+          "lock_command": "tag @s remove ft_sh_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_26": {
+    "title": "Shield & Bulwark: Veteran (+3.5% Shield-Combat Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r13",
+          "lock_command": "tag @s remove ft_sh_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_27": {
+    "title": "ASCENDANT: Aegis Retribution (30% Thorns + -22% Boss Dmg!) [+0.96 Armor, +1.76 Max HP, +2.2% KB Res]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_asc",
+          "lock_command": "tag @s remove ft_sh_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.9625,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.76,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.0217,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "ft_sh_28": {
+    "title": "Shield & Bulwark: Grandmastery (+3.5% Shield-Combat Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r14",
+          "lock_command": "tag @s remove ft_sh_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_29": {
+    "title": "Shield & Bulwark: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_30": {
+    "title": "Shield & Bulwark: Grandmastery (+0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_31": {
+    "title": "Shield & Bulwark: Grandmastery (+3.5% Shield-Combat Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r15",
+          "lock_command": "tag @s remove ft_sh_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_32": {
+    "title": "Shield & Bulwark: Grandmastery (+2.2% KB Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.0217,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_33": {
+    "title": "Shield & Bulwark: Grandmastery (+3.5% Shield-Combat Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r16",
+          "lock_command": "tag @s remove ft_sh_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_34": {
+    "title": "Shield & Bulwark: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_35": {
+    "title": "Shield & Bulwark: Grandmastery (+3.5% Shield-Combat Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r17",
+          "lock_command": "tag @s remove ft_sh_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_36": {
+    "title": "Shield & Bulwark: Grandmastery (+3.5% Shield-Combat Dmg, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r18",
+          "lock_command": "tag @s remove ft_sh_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_37": {
+    "title": "Shield & Bulwark: Grandmastery (+2.2% KB Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.0217,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_38": {
+    "title": "APEX CROWN: Unbreakable Bastion (38% Thorns, -26% Boss Dmg & +81% Mastery!) (+18% Extra Shield-Combat Dmg [81.0% Total] + +1.21 Armor, +2.2 Max HP, +2.8% KB Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_apex",
+          "lock_command": "tag @s remove ft_sh_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1.21,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.0285,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "ft_hm_0": {
+    "title": "PATH: Paladin Hammers & Maces \u2014 Crusader (+3.5% Hammer Dmg, +0.54 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:void_forge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r1",
+          "lock_command": "tag @s remove ft_hm_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.54,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "ft_hm_1": {
+    "title": "Paladin Hammers & Maces: Basics (+3.5% Hammer Dmg, +1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r2",
+          "lock_command": "tag @s remove ft_hm_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_2": {
+    "title": "Paladin Hammers & Maces: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_3": {
+    "title": "Paladin Hammers & Maces: Basics (+3.5% Hammer Dmg, +1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r3",
+          "lock_command": "tag @s remove ft_hm_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_4": {
+    "title": "Paladin Hammers & Maces: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_5": {
+    "title": "Paladin Hammers & Maces: Basics (+3.5% Hammer Dmg, +0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r4",
+          "lock_command": "tag @s remove ft_hm_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_6": {
+    "title": "Paladin Hammers & Maces: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_7": {
+    "title": "Paladin Hammers & Maces: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_8": {
+    "title": "Paladin Hammers & Maces: Basics (+0.45 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_9": {
+    "title": "MID-MASTERY: Aegis Ward (Heavy hits trigger Absorption + 4 HP Ally Heal!) [+0.63 Melee, +1.43 Max HP]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_mid",
+          "lock_command": "tag @s remove ft_hm_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.63,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "ft_hm_10": {
+    "title": "Paladin Hammers & Maces: Mastery (+3.5% Hammer Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r5",
+          "lock_command": "tag @s remove ft_hm_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_11": {
+    "title": "Paladin Hammers & Maces: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_12": {
+    "title": "Paladin Hammers & Maces: Mastery (+0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_13": {
+    "title": "Paladin Hammers & Maces: Mastery (+3.5% Hammer Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r6",
+          "lock_command": "tag @s remove ft_hm_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_14": {
+    "title": "Paladin Hammers & Maces: Mastery (+0.52 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_15": {
+    "title": "Paladin Hammers & Maces: Mastery (+3.5% Hammer Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r7",
+          "lock_command": "tag @s remove ft_hm_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_16": {
+    "title": "Paladin Hammers & Maces: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_17": {
+    "title": "Paladin Hammers & Maces: Mastery (+3.5% Hammer Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r8",
+          "lock_command": "tag @s remove ft_hm_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_18": {
+    "title": "VETERAN: Sanctified Slam (+10% Boss Hammer + 6 HP Ally Heal!) [+0.7 Melee, +1.59 Max HP, +0.56 Holy Heal]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_vet",
+          "lock_command": "tag @s remove ft_hm_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6975,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.5625,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "ft_hm_19": {
+    "title": "Paladin Hammers & Maces: Veteran (+3.5% Hammer Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r9",
+          "lock_command": "tag @s remove ft_hm_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_20": {
+    "title": "Paladin Hammers & Maces: Veteran (+1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_21": {
+    "title": "Paladin Hammers & Maces: Veteran (+0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_22": {
+    "title": "Paladin Hammers & Maces: Veteran (+3.5% Hammer Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r10",
+          "lock_command": "tag @s remove ft_hm_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_23": {
+    "title": "Paladin Hammers & Maces: Veteran (+0.59 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_24": {
+    "title": "Paladin Hammers & Maces: Veteran (+3.5% Hammer Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r11",
+          "lock_command": "tag @s remove ft_hm_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_25": {
+    "title": "Paladin Hammers & Maces: Veteran (+3.5% Hammer Dmg, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r12",
+          "lock_command": "tag @s remove ft_hm_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_26": {
+    "title": "Paladin Hammers & Maces: Veteran (+3.5% Hammer Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r13",
+          "lock_command": "tag @s remove ft_hm_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_27": {
+    "title": "ASCENDANT: Radiant Crusader (+15% Boss Hammer + 7 HP Party Heal!) [+0.79 Melee, +1.76 Max HP, +0.65 Holy Heal]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:totem_of_undying"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_asc",
+          "lock_command": "tag @s remove ft_hm_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.7875,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.76,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "ft_hm_28": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+3.5% Hammer Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r14",
+          "lock_command": "tag @s remove ft_hm_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_29": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_30": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_31": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+3.5% Hammer Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r15",
+          "lock_command": "tag @s remove ft_hm_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_32": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+0.65 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_33": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+3.5% Hammer Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r16",
+          "lock_command": "tag @s remove ft_hm_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_34": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_35": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+3.5% Hammer Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r17",
+          "lock_command": "tag @s remove ft_hm_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_36": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+3.5% Hammer Dmg, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r18",
+          "lock_command": "tag @s remove ft_hm_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_37": {
+    "title": "Paladin Hammers & Maces: Grandmastery (+0.65 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gold_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_38": {
+    "title": "APEX CROWN: Immortal Crusader (+22% Boss Hammer, 10 HP Party Heal & +81% Mastery!) (+18% Extra Hammer Dmg [81.0% Total] + +0.99 Melee, +2.2 Max HP, +0.85 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_apex",
+          "lock_command": "tag @s remove ft_hm_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.99,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.855,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "ft_gn_0": {
+    "title": "PATH: Gauntlets & Brawlers \u2014 Iron Fist (+3.5% Gauntlet Dmg, +0.66 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:gauntlet_of_maelstrom"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r1",
+          "lock_command": "tag @s remove ft_gn_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.66,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "ft_gn_1": {
+    "title": "Gauntlets & Brawlers: Basics (+3.5% Gauntlet Dmg, +0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r2",
+          "lock_command": "tag @s remove ft_gn_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_2": {
+    "title": "Gauntlets & Brawlers: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_3": {
+    "title": "Gauntlets & Brawlers: Basics (+3.5% Gauntlet Dmg, +0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r3",
+          "lock_command": "tag @s remove ft_gn_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_4": {
+    "title": "Gauntlets & Brawlers: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_5": {
+    "title": "Gauntlets & Brawlers: Basics (+3.5% Gauntlet Dmg, +0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r4",
+          "lock_command": "tag @s remove ft_gn_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_6": {
+    "title": "Gauntlets & Brawlers: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_7": {
+    "title": "Gauntlets & Brawlers: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_8": {
+    "title": "Gauntlets & Brawlers: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_9": {
+    "title": "MID-MASTERY: Armor Slam (+0.18x Armor Flat Bonus dmg, cap 50 Armor!) [+0.77 Armor, +0.59 Melee]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_block"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_mid",
+          "lock_command": "tag @s remove ft_gn_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.77,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "ft_gn_10": {
+    "title": "Gauntlets & Brawlers: Mastery (+3.5% Gauntlet Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r5",
+          "lock_command": "tag @s remove ft_gn_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_11": {
+    "title": "Gauntlets & Brawlers: Mastery (+0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_12": {
+    "title": "Gauntlets & Brawlers: Mastery (+0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_13": {
+    "title": "Gauntlets & Brawlers: Mastery (+3.5% Gauntlet Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r6",
+          "lock_command": "tag @s remove ft_gn_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_14": {
+    "title": "Gauntlets & Brawlers: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_15": {
+    "title": "Gauntlets & Brawlers: Mastery (+3.5% Gauntlet Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r7",
+          "lock_command": "tag @s remove ft_gn_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_16": {
+    "title": "Gauntlets & Brawlers: Mastery (+0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_17": {
+    "title": "Gauntlets & Brawlers: Mastery (+3.5% Gauntlet Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r8",
+          "lock_command": "tag @s remove ft_gn_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_18": {
+    "title": "VETERAN: Kinetic Brawler (+0.24x Armor Slam + Resistance!) [+0.85 Armor, +0.65 Melee, +1.38 Max HP]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:obsidian"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_vet",
+          "lock_command": "tag @s remove ft_gn_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.8525,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.375,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "ft_gn_19": {
+    "title": "Gauntlets & Brawlers: Veteran (+3.5% Gauntlet Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r9",
+          "lock_command": "tag @s remove ft_gn_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_20": {
+    "title": "Gauntlets & Brawlers: Veteran (+0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_21": {
+    "title": "Gauntlets & Brawlers: Veteran (+0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_22": {
+    "title": "Gauntlets & Brawlers: Veteran (+3.5% Gauntlet Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r10",
+          "lock_command": "tag @s remove ft_gn_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_23": {
+    "title": "Gauntlets & Brawlers: Veteran (+1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_24": {
+    "title": "Gauntlets & Brawlers: Veteran (+3.5% Gauntlet Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r11",
+          "lock_command": "tag @s remove ft_gn_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_25": {
+    "title": "Gauntlets & Brawlers: Veteran (+3.5% Gauntlet Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r12",
+          "lock_command": "tag @s remove ft_gn_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_26": {
+    "title": "Gauntlets & Brawlers: Veteran (+3.5% Gauntlet Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r13",
+          "lock_command": "tag @s remove ft_gn_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_27": {
+    "title": "ASCENDANT: Seismic Fist (+0.30x Armor Slam + Uppercut Boost!) [+0.96 Armor, +0.72 Melee, +1.59 Max HP]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_asc",
+          "lock_command": "tag @s remove ft_gn_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.9625,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.72,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "ft_gn_28": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+3.5% Gauntlet Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r14",
+          "lock_command": "tag @s remove ft_gn_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_29": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_30": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_31": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+3.5% Gauntlet Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r15",
+          "lock_command": "tag @s remove ft_gn_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_32": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_33": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+3.5% Gauntlet Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r16",
+          "lock_command": "tag @s remove ft_gn_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_34": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_35": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+3.5% Gauntlet Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r17",
+          "lock_command": "tag @s remove ft_gn_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_36": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+3.5% Gauntlet Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r18",
+          "lock_command": "tag @s remove ft_gn_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_37": {
+    "title": "Gauntlets & Brawlers: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_38": {
+    "title": "APEX CROWN: Titan Brawler (+0.35x Armor Slam, AoE Uppercut & +81% Mastery!) (+18% Extra Gauntlet Dmg [81.0% Total] + +1.21 Armor, +0.9 Melee, +2.09 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_apex",
+          "lock_command": "tag @s remove ft_gn_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1.21,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.09,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "ft_cl_0": {
+    "title": "PATH: Sacred Cleric \u2014 High Priest (+3.3% Holy Dmg, +0.54 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "reliquary:mercy_cross"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r1",
+          "lock_command": "tag @s remove ft_cl_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.54,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "ft_cl_1": {
+    "title": "Sacred Cleric: Basics (+3.3% Holy Dmg, +1.6% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r2",
+          "lock_command": "tag @s remove ft_cl_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.016,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_2": {
+    "title": "Sacred Cleric: Basics (+0.45 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_3": {
+    "title": "Sacred Cleric: Basics (+3.3% Holy Dmg, +1.6% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r3",
+          "lock_command": "tag @s remove ft_cl_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.016,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_4": {
+    "title": "Sacred Cleric: Basics (+0.45 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_5": {
+    "title": "Sacred Cleric: Basics (+3.3% Holy Dmg, +0.45 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r4",
+          "lock_command": "tag @s remove ft_cl_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_6": {
+    "title": "Sacred Cleric: Basics (+1.6% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.016,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_7": {
+    "title": "Sacred Cleric: Basics (+0.45 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_8": {
+    "title": "Sacred Cleric: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_9": {
+    "title": "MID-MASTERY: Sanctuary Aura (Cleanses debuffs + 4 HP Party Heal!) [+0.63 Holy Heal, +2.1% Healing]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_mid",
+          "lock_command": "tag @s remove ft_cl_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.63,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0208,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "ft_cl_10": {
+    "title": "Sacred Cleric: Mastery (+3.3% Holy Dmg, +0.52 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r5",
+          "lock_command": "tag @s remove ft_cl_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_11": {
+    "title": "Sacred Cleric: Mastery (+1.8% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0184,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_12": {
+    "title": "Sacred Cleric: Mastery (+0.52 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_13": {
+    "title": "Sacred Cleric: Mastery (+3.3% Holy Dmg, +0.52 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r6",
+          "lock_command": "tag @s remove ft_cl_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_14": {
+    "title": "Sacred Cleric: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_15": {
+    "title": "Sacred Cleric: Mastery (+3.3% Holy Dmg, +0.52 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r7",
+          "lock_command": "tag @s remove ft_cl_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_16": {
+    "title": "Sacred Cleric: Mastery (+1.8% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0184,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_17": {
+    "title": "Sacred Cleric: Mastery (+3.3% Holy Dmg, +0.52 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r8",
+          "lock_command": "tag @s remove ft_cl_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_18": {
+    "title": "VETERAN: Blessed Ward (-12% Boss/Magic Dmg + 5 HP Party Heal!) [+0.7 Holy Heal, +2.3% Healing, +1.38 Max HP]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:totem_of_undying"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_vet",
+          "lock_command": "tag @s remove ft_cl_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.6975,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.375,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "ft_cl_19": {
+    "title": "Sacred Cleric: Veteran (+3.3% Holy Dmg, +0.59 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r9",
+          "lock_command": "tag @s remove ft_cl_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_20": {
+    "title": "Sacred Cleric: Veteran (+2.1% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0208,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_21": {
+    "title": "Sacred Cleric: Veteran (+0.59 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_22": {
+    "title": "Sacred Cleric: Veteran (+3.3% Holy Dmg, +0.59 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r10",
+          "lock_command": "tag @s remove ft_cl_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_23": {
+    "title": "Sacred Cleric: Veteran (+1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_24": {
+    "title": "Sacred Cleric: Veteran (+3.3% Holy Dmg, +0.59 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r11",
+          "lock_command": "tag @s remove ft_cl_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_25": {
+    "title": "Sacred Cleric: Veteran (+3.3% Holy Dmg, +2.1% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r12",
+          "lock_command": "tag @s remove ft_cl_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0208,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_26": {
+    "title": "Sacred Cleric: Veteran (+3.3% Holy Dmg, +0.59 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r13",
+          "lock_command": "tag @s remove ft_cl_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_27": {
+    "title": "ASCENDANT: Divine Bastion (-16% Boss/Magic Dmg + 6 HP Party Heal & Res!) [+0.79 Holy Heal, +2.6% Healing, +1.59 Max HP]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_asc",
+          "lock_command": "tag @s remove ft_cl_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.7875,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0256,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "ft_cl_28": {
+    "title": "Sacred Cleric: Grandmastery (+3.3% Holy Dmg, +0.65 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r14",
+          "lock_command": "tag @s remove ft_cl_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_29": {
+    "title": "Sacred Cleric: Grandmastery (+2.3% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_30": {
+    "title": "Sacred Cleric: Grandmastery (+0.65 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_31": {
+    "title": "Sacred Cleric: Grandmastery (+3.3% Holy Dmg, +0.65 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r15",
+          "lock_command": "tag @s remove ft_cl_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_32": {
+    "title": "Sacred Cleric: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_33": {
+    "title": "Sacred Cleric: Grandmastery (+3.3% Holy Dmg, +0.65 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r16",
+          "lock_command": "tag @s remove ft_cl_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_34": {
+    "title": "Sacred Cleric: Grandmastery (+2.3% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_35": {
+    "title": "Sacred Cleric: Grandmastery (+3.3% Holy Dmg, +0.65 Holy Heal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r17",
+          "lock_command": "tag @s remove ft_cl_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_36": {
+    "title": "Sacred Cleric: Grandmastery (+3.3% Holy Dmg, +2.3% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r18",
+          "lock_command": "tag @s remove ft_cl_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_37": {
+    "title": "Sacred Cleric: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_38": {
+    "title": "APEX CROWN: Archpriest Sovereign (-20% Boss/Magic Dmg, +30% Boss Smite & Barrier!) (+16% Extra Holy Dmg [75.4% Total] + +0.99 Holy Heal, +3.2% Healing, +2.09 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_apex",
+          "lock_command": "tag @s remove ft_cl_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.99,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.032,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.09,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "ft_cl_39": {
+    "title": "Sacred Cleric: Mythic Refinement (+0.9 Holy Healing)",
+    "description": "Grants +0.9 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "reliquary:mercy_cross"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_40": {
+    "title": "Sacred Cleric: Mythic Technique (+2% Healing Power)",
+    "description": "Grants +2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_41": {
+    "title": "Sacred Cleric: Mythic Refinement (+0.9 Holy Healing)",
+    "description": "Grants +0.9 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "reliquary:mercy_cross"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_42": {
+    "title": "Sacred Cleric: Mythic Rank 19 (+1.75% Cleric Healing & Smite [Rank 19/24], +0.9 Holy Healing)",
+    "description": "Grants +1.75% Cleric Healing & Smite [Rank 19/24], +0.9 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "reliquary:mercy_cross"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r19",
+          "lock_command": "tag @s remove ft_cl_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_43": {
+    "title": "Sacred Cleric: Mythic Discipline (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_44": {
+    "title": "Sacred Cleric: Mythic Refinement (+0.9 Holy Healing)",
+    "description": "Mythic Branch Node: Grants +0.9 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "reliquary:mercy_cross"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "ft_cl_45": {
+    "title": "Sacred Cleric: Mythic Specialization (+1.8 Max HP)",
+    "description": "Mythic Branch Node: Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "ft_cl_46": {
+    "title": "MYTHIC CONVERGENCE: Sacred Cleric Rank 20 (+1.75% Cleric Healing & Smite [Rank 20/24], +0.9 Holy Healing, +2% Healing Power)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Cleric Healing & Smite [Rank 20/24], +0.9 Holy Healing, +2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r20",
+          "lock_command": "tag @s remove ft_cl_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "ft_cl_47": {
+    "title": "Sacred Cleric: Mythic Refinement (+1.75% Cleric Healing & Smite [Rank 21/24], +0.9 Holy Healing)",
+    "description": "Grants +1.75% Cleric Healing & Smite [Rank 21/24], +0.9 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "reliquary:mercy_cross"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r21",
+          "lock_command": "tag @s remove ft_cl_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_48": {
+    "title": "Sacred Cleric: Mythic Technique (+2% Healing Power)",
+    "description": "Grants +2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ft_cl_49": {
+    "title": "Sacred Cleric: Mythic Discipline (+1.75% Cleric Healing & Smite [Rank 22/24], +1.8 Max HP)",
+    "description": "Grants +1.75% Cleric Healing & Smite [Rank 22/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r22",
+          "lock_command": "tag @s remove ft_cl_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_50": {
+    "title": "Sacred Cleric: Mythic Refinement (+1.75% Cleric Healing & Smite [Rank 23/24], +0.9 Holy Healing)",
+    "description": "Grants +1.75% Cleric Healing & Smite [Rank 23/24], +0.9 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "reliquary:mercy_cross"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r23",
+          "lock_command": "tag @s remove ft_cl_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_51": {
+    "title": "Sacred Cleric: Mythic Specialization (+1.75% Cleric Healing & Smite [Rank 24/24], +1.8 Max HP)",
+    "description": "Grants +1.75% Cleric Healing & Smite [Rank 24/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_r24",
+          "lock_command": "tag @s remove ft_cl_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_cl_52": {
+    "title": "Sacred Cleric: Fury Aspect (+0.9 Holy Healing, +2% Healing Power)",
+    "description": "Mythic Specialization Wing: Grants +0.9 Holy Healing, +2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "reliquary:mercy_cross"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "ft_cl_53": {
+    "title": "Sacred Cleric: Mastery Aspect (+2% Healing Power, +1.8 Max HP)",
+    "description": "Mythic Specialization Wing: Grants +2% Healing Power, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "ft_cl_54": {
+    "title": "TRANSCENDENT CROWN: Sacred Cleric Paragon (+7% Cleric Healing & Smite [Transcendent Crown], +0.9 Holy Healing, +2% Healing Power, +1.8 Max HP)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Cleric Healing & Smite [Transcendent Crown], +0.9 Holy Healing, +2% Healing Power, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_cl_trans",
+          "lock_command": "tag @s remove ft_cl_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "ft_gn_39": {
+    "title": "Gauntlets & Brawlers: Mythic Refinement (+0.35 Melee Damage)",
+    "description": "Grants +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:gauntlet_of_maelstrom"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_40": {
+    "title": "Gauntlets & Brawlers: Mythic Technique (+0.45 Armor)",
+    "description": "Grants +0.45 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_41": {
+    "title": "Gauntlets & Brawlers: Mythic Refinement (+0.35 Melee Damage)",
+    "description": "Grants +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:gauntlet_of_maelstrom"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_42": {
+    "title": "Gauntlets & Brawlers: Mythic Rank 19 (+1.75% Gauntlet & Brawler Dmg [Rank 19/24], +0.35 Melee Damage)",
+    "description": "Grants +1.75% Gauntlet & Brawler Dmg [Rank 19/24], +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:gauntlet_of_maelstrom"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r19",
+          "lock_command": "tag @s remove ft_gn_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_43": {
+    "title": "Gauntlets & Brawlers: Mythic Discipline (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_44": {
+    "title": "Gauntlets & Brawlers: Mythic Refinement (+0.35 Melee Damage)",
+    "description": "Mythic Branch Node: Grants +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:gauntlet_of_maelstrom"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "ft_gn_45": {
+    "title": "Gauntlets & Brawlers: Mythic Specialization (+1.8 Max HP)",
+    "description": "Mythic Branch Node: Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "ft_gn_46": {
+    "title": "MYTHIC CONVERGENCE: Gauntlets & Brawlers Rank 20 (+1.75% Gauntlet & Brawler Dmg [Rank 20/24], +0.35 Melee Damage, +0.45 Armor)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Gauntlet & Brawler Dmg [Rank 20/24], +0.35 Melee Damage, +0.45 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r20",
+          "lock_command": "tag @s remove ft_gn_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "ft_gn_47": {
+    "title": "Gauntlets & Brawlers: Mythic Refinement (+1.75% Gauntlet & Brawler Dmg [Rank 21/24], +0.35 Melee Damage)",
+    "description": "Grants +1.75% Gauntlet & Brawler Dmg [Rank 21/24], +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:gauntlet_of_maelstrom"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r21",
+          "lock_command": "tag @s remove ft_gn_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_48": {
+    "title": "Gauntlets & Brawlers: Mythic Technique (+0.45 Armor)",
+    "description": "Grants +0.45 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_49": {
+    "title": "Gauntlets & Brawlers: Mythic Discipline (+1.75% Gauntlet & Brawler Dmg [Rank 22/24], +1.8 Max HP)",
+    "description": "Grants +1.75% Gauntlet & Brawler Dmg [Rank 22/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r22",
+          "lock_command": "tag @s remove ft_gn_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_50": {
+    "title": "Gauntlets & Brawlers: Mythic Refinement (+1.75% Gauntlet & Brawler Dmg [Rank 23/24], +0.35 Melee Damage)",
+    "description": "Grants +1.75% Gauntlet & Brawler Dmg [Rank 23/24], +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:gauntlet_of_maelstrom"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r23",
+          "lock_command": "tag @s remove ft_gn_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_51": {
+    "title": "Gauntlets & Brawlers: Mythic Specialization (+1.75% Gauntlet & Brawler Dmg [Rank 24/24], +1.8 Max HP)",
+    "description": "Grants +1.75% Gauntlet & Brawler Dmg [Rank 24/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_r24",
+          "lock_command": "tag @s remove ft_gn_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_gn_52": {
+    "title": "Gauntlets & Brawlers: Fury Aspect (+0.35 Melee Damage, +0.45 Armor)",
+    "description": "Mythic Specialization Wing: Grants +0.35 Melee Damage, +0.45 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:gauntlet_of_maelstrom"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "ft_gn_53": {
+    "title": "Gauntlets & Brawlers: Mastery Aspect (+0.45 Armor, +1.8 Max HP)",
+    "description": "Mythic Specialization Wing: Grants +0.45 Armor, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "ft_gn_54": {
+    "title": "TRANSCENDENT CROWN: Gauntlets & Brawlers Paragon (+7% Gauntlet & Brawler Dmg [Transcendent Crown], +0.35 Melee Damage, +0.45 Armor, +1.8 Max HP)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Gauntlet & Brawler Dmg [Transcendent Crown], +0.35 Melee Damage, +0.45 Armor, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_gn_trans",
+          "lock_command": "tag @s remove ft_gn_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "ft_hm_39": {
+    "title": "Paladin Hammers: Mythic Refinement (+0.35 Melee Damage)",
+    "description": "Grants +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:void_forge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_40": {
+    "title": "Paladin Hammers: Mythic Technique (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_41": {
+    "title": "Paladin Hammers: Mythic Refinement (+0.35 Melee Damage)",
+    "description": "Grants +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:void_forge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_42": {
+    "title": "Paladin Hammers: Mythic Rank 19 (+1.5% Paladin Hammer Dmg [Rank 19/24], +0.35 Melee Damage)",
+    "description": "Grants +1.5% Paladin Hammer Dmg [Rank 19/24], +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:void_forge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r19",
+          "lock_command": "tag @s remove ft_hm_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_43": {
+    "title": "Paladin Hammers: Mythic Discipline (+0.7 Holy Healing)",
+    "description": "Grants +0.7 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_44": {
+    "title": "Paladin Hammers: Mythic Refinement (+0.35 Melee Damage)",
+    "description": "Mythic Branch Node: Grants +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:void_forge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "ft_hm_45": {
+    "title": "Paladin Hammers: Mythic Specialization (+0.7 Holy Healing)",
+    "description": "Mythic Branch Node: Grants +0.7 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "ft_hm_46": {
+    "title": "MYTHIC CONVERGENCE: Paladin Hammers Rank 20 (+1.5% Paladin Hammer Dmg [Rank 20/24], +0.35 Melee Damage, +1.8 Max HP)",
+    "description": "Mythic Convergence Milestone: Grants +1.5% Paladin Hammer Dmg [Rank 20/24], +0.35 Melee Damage, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r20",
+          "lock_command": "tag @s remove ft_hm_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "ft_hm_47": {
+    "title": "Paladin Hammers: Mythic Refinement (+1.5% Paladin Hammer Dmg [Rank 21/24], +0.35 Melee Damage)",
+    "description": "Grants +1.5% Paladin Hammer Dmg [Rank 21/24], +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:void_forge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r21",
+          "lock_command": "tag @s remove ft_hm_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_48": {
+    "title": "Paladin Hammers: Mythic Technique (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_49": {
+    "title": "Paladin Hammers: Mythic Discipline (+1.5% Paladin Hammer Dmg [Rank 22/24], +0.7 Holy Healing)",
+    "description": "Grants +1.5% Paladin Hammer Dmg [Rank 22/24], +0.7 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r22",
+          "lock_command": "tag @s remove ft_hm_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_50": {
+    "title": "Paladin Hammers: Mythic Refinement (+1.5% Paladin Hammer Dmg [Rank 23/24], +0.35 Melee Damage)",
+    "description": "Grants +1.5% Paladin Hammer Dmg [Rank 23/24], +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:void_forge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r23",
+          "lock_command": "tag @s remove ft_hm_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_51": {
+    "title": "Paladin Hammers: Mythic Specialization (+1.5% Paladin Hammer Dmg [Rank 24/24], +0.7 Holy Healing)",
+    "description": "Grants +1.5% Paladin Hammer Dmg [Rank 24/24], +0.7 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_r24",
+          "lock_command": "tag @s remove ft_hm_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_hm_52": {
+    "title": "Paladin Hammers: Fury Aspect (+0.35 Melee Damage, +1.8 Max HP)",
+    "description": "Mythic Specialization Wing: Grants +0.35 Melee Damage, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "cataclysm:void_forge"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "ft_hm_53": {
+    "title": "Paladin Hammers: Mastery Aspect (+1.8 Max HP, +0.7 Holy Healing)",
+    "description": "Mythic Specialization Wing: Grants +1.8 Max HP, +0.7 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "ft_hm_54": {
+    "title": "TRANSCENDENT CROWN: Paladin Hammers Paragon (+6% Paladin Hammer Dmg [Transcendent Crown], +0.35 Melee Damage, +1.8 Max HP, +0.7 Holy Healing)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +6% Paladin Hammer Dmg [Transcendent Crown], +0.35 Melee Damage, +1.8 Max HP, +0.7 Holy Healing.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_hm_trans",
+          "lock_command": "tag @s remove ft_hm_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "spell_power:healing",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "ft_sh_39": {
+    "title": "Shield & Bulwark: Mythic Refinement (+0.55 Armor)",
+    "description": "Grants +0.55 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_40": {
+    "title": "Shield & Bulwark: Mythic Technique (+2 Max HP)",
+    "description": "Grants +2 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_41": {
+    "title": "Shield & Bulwark: Mythic Refinement (+0.55 Armor)",
+    "description": "Grants +0.55 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_42": {
+    "title": "Shield & Bulwark: Mythic Rank 19 (+1.25% Shield DR & Counter [Rank 19/24], +0.55 Armor)",
+    "description": "Grants +1.25% Shield DR & Counter [Rank 19/24], +0.55 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r19",
+          "lock_command": "tag @s remove ft_sh_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_43": {
+    "title": "Shield & Bulwark: Mythic Discipline (+1.5% Knockback Resist)",
+    "description": "Grants +1.5% Knockback Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_44": {
+    "title": "Shield & Bulwark: Mythic Refinement (+0.55 Armor)",
+    "description": "Mythic Branch Node: Grants +0.55 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "ft_sh_45": {
+    "title": "Shield & Bulwark: Mythic Specialization (+1.5% Knockback Resist)",
+    "description": "Mythic Branch Node: Grants +1.5% Knockback Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.015,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "ft_sh_46": {
+    "title": "MYTHIC CONVERGENCE: Shield & Bulwark Rank 20 (+1.25% Shield DR & Counter [Rank 20/24], +0.55 Armor, +2 Max HP)",
+    "description": "Mythic Convergence Milestone: Grants +1.25% Shield DR & Counter [Rank 20/24], +0.55 Armor, +2 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r20",
+          "lock_command": "tag @s remove ft_sh_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "ft_sh_47": {
+    "title": "Shield & Bulwark: Mythic Refinement (+1.25% Shield DR & Counter [Rank 21/24], +0.55 Armor)",
+    "description": "Grants +1.25% Shield DR & Counter [Rank 21/24], +0.55 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r21",
+          "lock_command": "tag @s remove ft_sh_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_48": {
+    "title": "Shield & Bulwark: Mythic Technique (+2 Max HP)",
+    "description": "Grants +2 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_49": {
+    "title": "Shield & Bulwark: Mythic Discipline (+1.25% Shield DR & Counter [Rank 22/24], +1.5% Knockback Resist)",
+    "description": "Grants +1.25% Shield DR & Counter [Rank 22/24], +1.5% Knockback Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r22",
+          "lock_command": "tag @s remove ft_sh_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_50": {
+    "title": "Shield & Bulwark: Mythic Refinement (+1.25% Shield DR & Counter [Rank 23/24], +0.55 Armor)",
+    "description": "Grants +1.25% Shield DR & Counter [Rank 23/24], +0.55 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r23",
+          "lock_command": "tag @s remove ft_sh_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_51": {
+    "title": "Shield & Bulwark: Mythic Specialization (+1.25% Shield DR & Counter [Rank 24/24], +1.5% Knockback Resist)",
+    "description": "Grants +1.25% Shield DR & Counter [Rank 24/24], +1.5% Knockback Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_r24",
+          "lock_command": "tag @s remove ft_sh_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ft_sh_52": {
+    "title": "Shield & Bulwark: Fury Aspect (+0.55 Armor, +2 Max HP)",
+    "description": "Mythic Specialization Wing: Grants +0.55 Armor, +2 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "ft_sh_53": {
+    "title": "Shield & Bulwark: Mastery Aspect (+2 Max HP, +1.5% Knockback Resist)",
+    "description": "Mythic Specialization Wing: Grants +2 Max HP, +1.5% Knockback Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_chestplate"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.015,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "ft_sh_54": {
+    "title": "TRANSCENDENT CROWN: Shield & Bulwark Paragon (+5% Shield DR & Counter [Transcendent Crown], +0.55 Armor, +2 Max HP, +1.5% Knockback Resist)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +5% Shield DR & Counter [Transcendent Crown], +0.55 Armor, +2 Max HP, +1.5% Knockback Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add ft_sh_trans",
+          "lock_command": "tag @s remove ft_sh_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.015,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  }
+}

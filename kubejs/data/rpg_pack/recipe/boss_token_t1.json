@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "LML",
+    "CTC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "T": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "L": {
+      "item": "minecraft:ender_eye"
+    },
+    "M": {
+      "item": "minecraft:diamond_block"
+    }
+  },
+  "result": {
+    "id": "kubejs:boss_token_t1",
+    "count": 1
+  }
+}

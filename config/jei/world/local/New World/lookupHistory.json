@@ -1,0 +1,17 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"relics:chorus_inhibitor","components":"{\"relics:data\":{abilities:{abilities:{blink:{extender:{cooldown:0,cooldownCap:0,ticking:0b},lock:{breaks:5},points:0,research:{links:{},researched:0b},stats:{cooldown:{initialValue:6.04704d},distance:{initialValue:29.26283d}}}}},leveling:{experience:0,level:0,luck:0,points:0}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:jungle_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mowziesmobs:clawed_log"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"armourers_workshop:mannequin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"armourers_workshop:skinning-table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:brass_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:brass_casing"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:mechanical_crafter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:crushing_wheel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:powdered_obsidian"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:sturdy_sheet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:rara_avis"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:para_bellum"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:cyber_arm"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

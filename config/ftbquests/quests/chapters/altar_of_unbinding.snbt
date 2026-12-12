@@ -1,0 +1,274 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "altar_of_unbinding"
+	group: ""
+	icon: {
+		id: "minecraft:amethyst_cluster"
+	}
+	id: "724C1EF76DF48CEB"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "5EB9A444977D7A0C"
+			rewards: [{
+				command: "/respec reset core @s"
+				id: "5CD83B3B8FC96B14"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "508270A6B38C87C9"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.2d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "0B7F760144A86EEF"
+			rewards: [{
+				command: "/respec reset class @s"
+				id: "43C8EA0FF61A8A97"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 1.65d
+			tasks: [{
+				consume_items: true
+				id: "2AC8C278BBE59EC6"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.2d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "59225CCBAE7E9418"
+			rewards: [{
+				command: "/respec resetall @s"
+				id: "6D5E4E2FDCE6FB2B"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "36EE77AA20035285"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.2d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "celestisynth:keres"
+			}
+			id: "29EFC8FCCD53F451"
+			rewards: [{
+				command: "/respec reset warrior @s"
+				id: "761FD93FEB816060"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "3FCEC376B2424D60"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:netherite_chestplate"
+			}
+			id: "3D1EB8AF59C3646A"
+			rewards: [{
+				command: "/respec reset tank @s"
+				id: "2988B3B2765D34B5"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "32BDC9F66876F8AA"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "6516CCDC2EFBEC58"
+			rewards: [{
+				command: "/respec reset mage @s"
+				id: "7831390CAD8229A7"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "0A8BD540DD83951A"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "celestisynth:rainfall_serenity"
+			}
+			id: "3A84E0E9D962A213"
+			rewards: [{
+				command: "/respec reset archer @s"
+				id: "1E54712D3F940CB5"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "780D62A8DDA1B7AE"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "412D80E53F93851E"
+			rewards: [{
+				command: "/respec reset gunslinger @s"
+				id: "61F041F54488B739"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "1E99FCB054FDBF9C"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "16D806B5B2BEC7DE"
+			rewards: [{
+				command: "/respec reset engineer @s"
+				id: "41E61BB8CF8A6E5D"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "2CAC9FF812586433"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "7F023ECBEB04B496"
+			rewards: [{
+				command: "/respec reset cook @s"
+				id: "77B3761BB368BC37"
+				permission_level: 2
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "401C2294A93DE1D4"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

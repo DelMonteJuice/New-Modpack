@@ -1,0 +1,133 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "scguns:repeating_musket",
+      "required": false
+    },
+    {
+      "id": "scguns:makeshift_rifle",
+      "required": false
+    },
+    {
+      "id": "scguns:marlin",
+      "required": false
+    },
+    {
+      "id": "scguns:winnie",
+      "required": false
+    },
+    {
+      "id": "scguns:saketini",
+      "required": false
+    },
+    {
+      "id": "scguns:m3_carabine",
+      "required": false
+    },
+    {
+      "id": "scguns:fencer_carabine",
+      "required": false
+    },
+    {
+      "id": "scguns:mk43_rifle",
+      "required": false
+    },
+    {
+      "id": "scguns:mas_55",
+      "required": false
+    },
+    {
+      "id": "scguns:kalaskah",
+      "required": false
+    },
+    {
+      "id": "scguns:grandle",
+      "required": false
+    },
+    {
+      "id": "scguns:iron_spear",
+      "required": false
+    },
+    {
+      "id": "scguns:iron_javelin",
+      "required": false
+    },
+    {
+      "id": "scguns:gauss_rifle",
+      "required": false
+    },
+    {
+      "id": "scguns:rocket_rifle",
+      "required": false
+    },
+    {
+      "id": "scguns:astella",
+      "required": false
+    },
+    {
+      "id": "scguns:lockewood",
+      "required": false
+    },
+    {
+      "id": "scguns:sequoia",
+      "required": false
+    },
+    {
+      "id": "scguns:stigg",
+      "required": false
+    },
+    {
+      "id": "scguns:niami",
+      "required": false
+    },
+    {
+      "id": "scguns:micina",
+      "required": false
+    },
+    {
+      "id": "scguns:llr_director",
+      "required": false
+    },
+    {
+      "id": "scguns:laser_musket",
+      "required": false
+    },
+    {
+      "id": "minecraft:spyglass",
+      "required": false
+    },
+    {
+      "id": "scguns:vulcanic_repeater",
+      "required": false
+    },
+    {
+      "id": "scguns:plasgun",
+      "required": false
+    },
+    {
+      "id": "scguns:sculk_resonator",
+      "required": false
+    },
+    {
+      "id": "scguns:prima_materia",
+      "required": false
+    },
+    {
+      "id": "scguns:nervepinch",
+      "required": false
+    },
+    {
+      "id": "scguns:echoes_2",
+      "required": false
+    },
+    {
+      "id": "scguns:pyroclastic_flow",
+      "required": false
+    },
+    {
+      "id": "#scguns:rifles",
+      "required": false
+    }
+  ]
+}

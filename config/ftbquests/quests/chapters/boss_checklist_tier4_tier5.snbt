@@ -1,0 +1,255 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "boss_checklist_tier4_tier5"
+	group: ""
+	icon: {
+		id: "minecraft:blaze_rod"
+	}
+	id: "57096881917CB622"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:redstone_block"
+			}
+			id: "3D2EE3138BEDFC63"
+			rewards: [
+				{
+					id: "5239AD03DB12DE0F"
+					type: "xp"
+					xp: 700
+				}
+				{
+					id: "77D07DC096E7FAF6"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3EDF9DD613983AC4"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "324312E039F946C6"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:bone_block"
+			}
+			id: "415DCAC93343D349"
+			rewards: [
+				{
+					id: "544CFBAC1D6E80D9"
+					type: "xp"
+					xp: 700
+				}
+				{
+					id: "7B24FB54FF29D8A9"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6378367B9D05A4E3"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "70A73A404CEBEBA3"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "47F8BFF24885078A"
+			rewards: [
+				{
+					id: "74746597F3398E66"
+					type: "xp"
+					xp: 700
+				}
+				{
+					id: "4C35AD5E9054573F"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6FB07AE09DD4A974"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "4A18630C7D04F3EE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:trident"
+			}
+			id: "2507F86F14BDB015"
+			rewards: [
+				{
+					id: "571004F7CB2CD997"
+					type: "xp"
+					xp: 700
+				}
+				{
+					id: "61FABE948E0851E6"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0D8A88740844AB39"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "3463C498D9F581C0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:conduit"
+			}
+			id: "25B04A04CC2C59B0"
+			rewards: [
+				{
+					id: "24C9FC9ECB1B9E37"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					id: "1BAC8DD71AF357F4"
+					item: {
+						count: 1
+						id: "minecraft:netherite_block"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1744EB21B5E07A85"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "25302B226F933631"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.6d
+			y: 2.4d
+		}
+		{
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "5CC43179B0F1783B"
+			rewards: [
+				{
+					id: "2CD36077A507DED9"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					id: "5132AD5C4C32ABF4"
+					item: {
+						count: 1
+						id: "minecraft:netherite_block"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "20C6216E6E0778A5"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.9d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "1E91D15593B247D8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.6d
+			y: 2.4d
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "LBR",
+    "CMC"
+  ],
+  "key": {
+    "C": {
+      "item": "kubejs:dread_sigil"
+    },
+    "T": {
+      "item": "kubejs:abyssal_core"
+    },
+    "M": {
+      "item": "kubejs:abyssal_core"
+    },
+    "L": {
+      "item": "minecraft:redstone_block"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "R": {
+      "item": "minecraft:observer"
+    }
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "rpg_pack:auto_turret_drone": 1
+        }
+      }
+    }
+  }
+}

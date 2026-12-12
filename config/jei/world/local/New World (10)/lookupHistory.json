@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"scguns:ultra_knight_hawk","components":"{\"minecraft:custom_data\":{AmmoCount:3}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"reliquary:magazines/neutral_magazine","components":"{\"minecraft:potion_contents\":{custom_effects:[{duration:350,id:\"minecraft:night_vision\",\"neoforge:cures\":[\"protected_by_totem\",\"milk\"],show_icon:1b}]}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"artifacts:night_vision_goggles"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

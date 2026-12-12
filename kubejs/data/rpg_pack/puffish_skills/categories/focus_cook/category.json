@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": true,
+  "title": "Culinarian Kitchen: 4 Feast & Brew Paths",
+  "description": "Unlocked by Oath of the Culinarian! Pick 1 of 4 Exclusive 55-node Paths: Plated Feasts, Knives & Skillets, Hearty Meals, or Alchemical Brewmaster.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:cake"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png",
+  "starting_points": 1
+}

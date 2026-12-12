@@ -1,0 +1,13 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"celestisynth:keres"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fabledweaponry:aegis_gold"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:meat_shredder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"aero_additions:air_staff"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"somakespells:withered_rose_staff","components":"{\"irons_spellbooks:spell_container\":{data:[{id:\"somakespells:rose_secret\",index:0,level:5,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"somakespells:core_splitter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"too_many_bows:worldeater"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"too_many_bows:dark_bow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"expanded_combat:void_touched_great_hammer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"legendary_monsters:soul_great_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

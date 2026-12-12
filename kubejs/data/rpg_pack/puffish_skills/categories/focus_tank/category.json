@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": true,
+  "title": "Vanguard Oath: 4 Bastion Paths",
+  "description": "Unlocked by Oath of the Vanguard! Pick 1 of 4 Exclusive 55-node Paths: Shield & Bulwark, Paladin Hammers, Gauntlets/Brawlers, or Sacred Cleric.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:shield"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+  "starting_points": 1
+}

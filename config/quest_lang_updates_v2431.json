@@ -1,0 +1,199 @@
+{
+  "replace_if_exists": {
+    "quest.7A00000000000172.quest_desc": [
+      "&6&lHELMET / CREATE DIVING HELMET / GOGGLES:&r",
+      "&61. Tesla Coil (Lv.1-2 | Craft in JEI):&r &b18m EMP Anti-Sniper Dome&r -- cuts incoming wall-phased hits on you and teammates by -35%, jams enemy Seeker Locks, &creveals cloaked Ghost Ghillie snipers&r, and auto-zaps 3/5 foes within 12m every 2.5s (18/32 PvE)!",
+      "&62. Orbital Laser (Lv.1-2 | Craft in JEI):&r &fCrouch + Right-Click&r aimed up to 48m (18s CD) paints a pulsing crimson beacon -> &c1.0s impact in PvE / 2.0s telegraphed impact with warning alert in PvP&r!",
+      "",
+      "&6&lCHESTPLATE / CREATE BACKTANK:&r",
+      "&63. Kinetic Overclock (Lv.1-2 | Craft in JEI):&r +20%/+32% Mech, Cannon, Gadget and Artificer damage + rapidly repairs held tools in combat or while seated!",
+      "&64. Auto-Turret Drone (Lv.1-2 | Craft in JEI):&r While in combat, fires a homing electric bolt every 2s at the nearest foe within 16m (12/20 PvE, 6/10 PvP + Glowing)!"
+    ],
+    "quest.7A00000000000172.quest_subtitle": "Tesla Coil, Orbital Laser (2.0s PvP Telegraph), Kinetic Overclock, Drone",
+    "quest.7A00000000000172.title": "Artificer Head and Chest (+ Create Gear)",
+    "quest.7A00000000000184.quest_desc": [
+      "&65. Aromatic Broth (Lv.1-2 | Slot: FD Knife or Skillet | Craft in JEI):&r",
+      "&7- &fActive:&r Hold your Knife or Skillet (mainhand or offhand) and &fRight-Click&r (12s CD) to drop a &a7m Soothing Steam Aura for 5s&r that pulses heals (2/3.5 HP) and cleanses Poison, Wither, Darkness and Weakness from all teammates inside!",
+      "",
+      "&66. Royal Banquet (Lv.1-2 | Slot: Chestplate, FD Knife, or Skillet | Craft in JEI):&r",
+      "&7- Eating a Feast or Hearty Meal heals nearby teammates (26m) for 6/10 HP and extends meal durations +25%/+45% (14s CD; works for ALL classes!).",
+      "",
+      "&67. Searing Cleaver (Lv.1-2 | Slot: FD Knife, Skillet, or Melee | Craft in JEI):&r",
+      "&7- Ignites foes (+22%/+35% vs burning/weakened), erupts a 4.8m Blazing Flambe Ring every 3rd hit, AND inflicts &cPvP Anti-Heal (-40% healing received for 4s)&r!"
+    ],
+    "quest.7A00000000000184.quest_subtitle": "Aromatic Broth, Royal Banquet, Searing Cleaver (PvP Anti-Heal)",
+    "quest.7A00000000000184.title": "Culinarian Kitchen Tools: Knives and Skillets",
+    "quest.7A00000000000192.quest_desc": [
+      "&e&lUSE THESE COMMANDS ANYTIME:&r",
+      "&7- &6/slayer&r -- Opens your Blood Moon Slayer Ledger (unique bosses cleared, PvE rank perks, and +8% First-Clear Boss Material Luck).",
+      "&7- &6/bossrates&r and &6/bosscheck&r -- View RNG Boss Material drop odds, your live Bad-Luck Pity stacks, and hook status.",
+      "&7- &6/dungeonrates&r and &6/dungeoncheck&r -- Inspect live Dungeon Structure Skill XP multipliers and anti-abuse spawner budgets.",
+      "&7- &6/pvpstatus&r, &6/pvpcheck&r, and &6/pvpdebug&r -- Check PvP Combat Tag, Totem/Gapple/Pearl cooldowns, and live PvP hit math.",
+      "&7- &6/enchdebug&r, &6/pathcheck&r, and &6/raidstats&r -- Inspect equipped relics, Focus Path scaling, and live Raid DPS/Tank stats.",
+      "&7- &6/packcheck&r -- Verifies all custom scripts, enchants, and systems loaded cleanly."
+    ],
+    "quest.7A00000000000192.quest_subtitle": "Slayer, Boss RNG Pity, Dungeon XP, PvP & Diagnostics",
+    "quest.7A00000000000192.title": "Live Commands and Diagnostics",
+    "quest.7A00000000000196.quest_desc": [
+      "&6&lALL 85 BOSS RELICS ARE CRAFTED IN JEI USING RNG BOSS MATERIALS!&r",
+      "&7Every legitimate boss kill (not cheesed, not on 30m Boss Fatigue) guarantees Skill XP + XP Bottles and rolls personal &eRNG Boss Currencies&r with &aPersistent Bad-Luck Pity&r (survives deaths & restarts):",
+      "",
+      "&a- Tier 1 Bosses:&r &f40% Crimson Shard&r (+8% 2nd | &a+18% pity/dry kill&r, 100% by Kill #5) + 55% Arcane Essence.",
+      "&b- Tier 2 Bosses:&r &f34% Dread Sigil&r (+6% 2nd | &a+17% pity/dry kill&r, 100% by Kill #5) + 38% Crimson Shard + 30% Epic Ink.",
+      "&9- Tier 3 Bosses:&r &f28% Abyssal Core&r (+5% 2nd | &a+16% pity/dry kill&r, 100% by Kill #6) + 32% Dread Sigil + 38% Epic Ink.",
+      "",
+      "&7Type &6/bossrates&r anytime to see your exact live Pity % for every tier!"
+    ],
+    "quest.7A00000000000196.quest_subtitle": "RNG Boss Currencies & Bad-Luck Pity (T1 - T3)",
+    "quest.7A00000000000196.title": "Boss Material RNG: Tier 1 to Tier 3",
+    "quest.7A00000000000198.quest_desc": [
+      "&5&lTIER 4 BOSSES (HARBINGER, REMNANT, MALEDICTUS, SCYLLA):&r",
+      "&7- &f22% Eclipse Heart&r (+4% 2nd | &a+16% pity/dry kill&r, 100% by Kill #6) + 38% Abyssal Core, 28% Nether Star, 24% Legendary Ink, 35% Precision Mech.",
+      "",
+      "&6&lTIER 5 RAID BOSSES (THE LEVIATHAN AND IGNIS):&r",
+      "&7- &f18% Sovereign Ember&r (+3% 2nd | &a+15% pity/dry kill&r, 100% by Kill #7) + 34% Eclipse Heart, 42% Abyssal Core, 40% Nether Star, 35% Legendary Ink, 40% Precision Mech.",
+      "",
+      "&e&lMODDED BOSS DROPS & LUCK:&r",
+      "&7- Native modded drops (Ignitium, Cursium, Witherite, Void Core, etc.) roll &f65% + Slayer Luck per item&r (&a+20% pity&r if a kill drops none) and teleport straight into your inventory.",
+      "&7- &a/slayer Rank&r adds +1%/rank (max +5%), First-Clear adds +8% (both halved on Sovereign Ember)."
+    ],
+    "quest.7A00000000000198.quest_subtitle": "RNG Boss Currencies & Bad-Luck Pity (T4 - T5)",
+    "quest.7A00000000000198.title": "Boss Material RNG: Tier 4 and Tier 5"
+  },
+  "upsert": {
+    "chapter.7B24310000000001.title": "PvP, Boss RNG & Dungeon Mastery",
+    "quest.7B24310000000010.title": "v24.31 Server Systems Hub",
+    "quest.7B24310000000010.quest_subtitle": "PvP Balance, RNG Boss Pity & Dungeon Skill XP",
+    "quest.7B24310000000010.quest_desc": [
+      "&6&lWELCOME TO THE v24.31 COMBAT & PROGRESSION UPDATE!&r",
+      "&7Explore the three branches from this hub to learn every rule:",
+      "",
+      "&c- TOP BRANCH (PvP Ruleset):&r 100% PvE/PvP separation, anti-oneshot ceilings, anti-spam fatigue, 1vX clutch buffs, combat tag, and 85% PvP durability protection.",
+      "&6- MIDDLE BRANCH (Boss RNG & Pity):&r All 85 Relics stay craftable in JEI using RNG Boss Currencies backed by Persistent Bad-Luck Pity and Fair Anti-Softlock Boss Tokens.",
+      "&d- BOTTOM BRANCH (Dungeon Skill XP):&r 1.65x-1.75x Skill Tree XP inside ALL Dungeon structures, plus anti-abuse spawner caps and spawner-clear XP bursts!",
+      "",
+      "&eCommands:&r &6/pvpstatus&r, &6/bossrates&r, &6/dungeonrates&r, &6/slayer&r"
+    ],
+    "quest.7B24310000000011.title": "PvP Core & Anti-Spam Rules",
+    "quest.7B24310000000011.quest_subtitle": "PvE 100% Untouched -- Fair Skill-Based PvP",
+    "quest.7B24310000000011.quest_desc": [
+      "&c&l100% PvE / PvP SEPARATION:&r",
+      "&7Every PvP rule only activates against enemy players (or while 15s Combat Tagged). Bosses and mobs are completely untouched!",
+      "",
+      "&e- Hard Single-Hit Ceilings:&r No blind 100-to-0 one-shots! Pre-armor caps at &f1.95x Max HP physical&r (~58-62% post-Prot IV) and flat &f1.15x Max HP magic&r per 1.5s.",
+      "&e- Rapid-Hit Spam Fatigue:&r Hits <= 0.5s apart decay (&f100% -> 55% -> 32% -> 20% -> 12%&r) with a tight 1.5s spam cap. Shotguns keep a 1-tick pellet grace.",
+      "&e- Relic & Weapon Fairness:&r Internal relic procs cap per 1.5s, &cKeres&r is Greatsword-only (no triple-dipping), Create/Mech PvP hits scale 0.72x, and Gunslingers cap at &f3 active offensive gun relics&r in PvP."
+    ],
+    "quest.7B24310000000012.title": "1vX Anti-Dogpile & Clutch Momentum",
+    "quest.7B24310000000012.quest_subtitle": "Zero Effect in 1v1 -- Fair Odds When Outnumbered",
+    "quest.7B24310000000012.quest_desc": [
+      "&b&lOUTNUMBERED PROTECTIONS (1v1 IS 100% UNCHANGED!):&r",
+      "&7- &eFocus-Fire DR:&r Unique enemy attackers hitting you within 4s grant automatic DR: &f1v1 = 0%&r, &a1v2 = -15%&r, &b1v3 = -25%&r, &d1v4+ = -30% max&r.",
+      "&7- &e1vX Shared Incoming Cap:&r When 2+ enemies pile on, total incoming damage across ALL attackers combined softens above &f1.65x Max HP / 1.5s&r (prevents instant 0.2s dogpiles).",
+      "",
+      "&6&lCLUTCH MOMENTUM:&r",
+      "&7- Scoring a PvP kill while outnumbered by 2+ enemies (within 6s) restores &a+14% Max HP&r, cleanses negative debuffs & Anti-Heal, and &eresets your mobility relic cooldowns&r!"
+    ],
+    "quest.7B24310000000013.title": "Combat Tag, Sustain & Mobility",
+    "quest.7B24310000000013.quest_subtitle": "15s Escape Lock, Healing Dampen & Save Cooldowns",
+    "quest.7B24310000000013.quest_desc": [
+      "&c&l15-SECOND PvP COMBAT TAG:&r",
+      "&7- Blocks Waystones, Warp Scrolls/Stones, &f/home /tpa /warp /back /spawn&r, dimension hops, and long-range recalls (>28m). Normal short-range spells and blinks still work!",
+      "",
+      "&e&lSUSTAIN, SAVES & MOBILITY COOLDOWNS (PvP ONLY):&r",
+      "&7- &aHealing Dampen:&r -38% healing & lifesteal while combat-tagged. Culinarian &cSearing Cleaver / Pepper Spray&r apply an extra &c-40% Anti-Heal (4s)&r.",
+      "&7- &6Totem of Undying:&r 60s PvP cooldown.",
+      "&7- &6Enchanted Golden Apple:&r 50s PvP cooldown.",
+      "&7- &bElytra Fireworks:&r Disabled for 4s after taking a PvP hit.",
+      "&7- &dEnder Pearls:&r 8s PvP cooldown while combat-tagged."
+    ],
+    "quest.7B24310000000014.title": "CC Resolve, Telegraphs & 85% Durability",
+    "quest.7B24310000000014.quest_subtitle": "Counterplay, Stat Clamps & Gear Protection",
+    "quest.7B24310000000014.quest_desc": [
+      "&b&lCROWD CONTROL & TELEGRAPHS:&r",
+      "&7- Negative CC from players is cut by &f-50% duration&r (Slowness II max; Darkness/Nausea/Blindness 2.5s max). After major CC or Silence Hex ends, gain &b5s CC Resolve immunity&r!",
+      "&7- &eSniper & Tech Counterplay:&r Phase Rounds cap at &f3 blocks (-35% dmg)&r vs players; Railgun Sight and 2.0s Orbital Laser send audio + bar warnings; Ghost Ghillie shimmers within 14m and breaks on dealing or taking PvP damage.",
+      "",
+      "&a&l85% PvP DURABILITY & APOTHIC CLAMPS:&r",
+      "&7- Armor and direct melee weapons gain &a85% durability protection&r in PvP so you never have to fear fighting in endgame gear!",
+      "&7- Apothic Crit Damage caps at &f1.5x&r, Armor/Prot Shred is halved, % Current-HP procs disable, and Dodge converts to a &b50% Glancing Blow&r."
+    ],
+    "quest.7B24310000000021.title": "RNG Boss Materials & Bad-Luck Pity",
+    "quest.7B24310000000021.quest_subtitle": "Craft All 85 Relics in JEI -- Zero Cursed Dry Streaks",
+    "quest.7B24310000000021.quest_desc": [
+      "&6&lHARDER BOSS MATERIALS -- FAIR FOR EVERYONE:&r",
+      "&7All 85 Boss Relics & endgame weapons stay &a100% craftable in JEI&r, but Boss Currencies drop by RNG with &aPersistent Bad-Luck Pity&r (saved permanently across deaths and restarts!):",
+      "",
+      "&a- T1 Crimson Shard:&r 40% base | &a+18%/dry&r (100% by Kill #5)",
+      "&b- T2 Dread Sigil:&r 34% base | &a+17%/dry&r (100% by Kill #5)",
+      "&9- T3 Abyssal Core:&r 28% base | &a+16%/dry&r (100% by Kill #6)",
+      "&5- T4 Eclipse Heart:&r 22% base | &a+16%/dry&r (100% by Kill #6)",
+      "&6- T5 Sovereign Ember:&r 18% base | &a+15%/dry&r (100% by Kill #7)",
+      "&e- Modded Boss Drops:&r 65% + Slayer Luck/item (&a+20% pity&r if dry)",
+      "",
+      "&7Check your live pity stacks anytime with &6/bossrates&r!"
+    ],
+    "quest.7B24310000000022.title": "Fair Anti-Softlock Boss Tokens",
+    "quest.7B24310000000022.quest_subtitle": "Rematch Any Tier Without Burning Same-Tier Currency",
+    "quest.7B24310000000022.quest_desc": [
+      "&b&lZERO-SOFTLOCK REMATCH SYSTEM:&r",
+      "&7After defeating at least one natural boss of a tier, craft its Boss Summoning Token in JEI using &eprevious-tier currency&r + vanilla catalysts (no Beacon required on T5!):",
+      "&7- &fT2 Token:&r Crimson Shards + Diamonds + Echo Shards + Netherite Scrap",
+      "&7- &fT3 Token:&r Dread Sigils + Echo Shards + Netherite Scrap + Wither Skull",
+      "&7- &fT4 Token:&r Abyssal Cores + Echo Shards + Netherite Ingots + Totem + Nether Star",
+      "&7- &fT5 Token:&r Eclipse Hearts + Netherite Ingots + Nether Stars + Echo Shards + Totem",
+      "",
+      "&c&lANTI-CHEESE & 30-MIN FATIGUE:&r",
+      "&7Deal >=50% real player damage and rotate different bosses (30m server-wide fatigue per boss type locks currencies and modded drops)."
+    ],
+    "quest.7B24310000000023.title": "Hardened Endgame Armory",
+    "quest.7B24310000000023.quest_subtitle": "Updated Endgame Recipes for Apex Weapons & Gear",
+    "quest.7B24310000000023.quest_desc": [
+      "&6&lEARNED ENDGAME CRAFTABLES (CHECK JEI FOR EXACT GRIDS):&r",
+      "&7- &cCelestisynth Apex (Keres & Rainfall Serenity):&r Now require &62x Sovereign Ember&r + &52x Eclipse Heart&r + &92x Abyssal Core&r + Precision Mechanisms + Netherite.",
+      "&7- &dCelestisynth High (6 Weapons) & Scorched Guns Apex (8 Firearms):&r Now require &51x Eclipse Heart&r + &92x Abyssal Core&r + &b2x Dread Sigil&r + Precision Mechanisms + Netherite.",
+      "&7- &5Legendary Ink & Bloodmoon Mask:&r Now also require &5Eclipse Heart&r.",
+      "",
+      "&7Boss Currencies also craft all 85 Boss Relics, Phantom Mask, Waystone Warp Stone, and the Netherite Backpack Upgrade!"
+    ],
+    "quest.7B24310000000024.title": "First Blood: Boss Material",
+    "quest.7B24310000000024.quest_subtitle": "Hunt a Tier 1 Boss & Earn a Crimson Shard",
+    "quest.7B24310000000024.quest_desc": [
+      "&a&lYOUR FIRST BOSS CURRENCY!&r",
+      "&7Defeat any Tier 1 Boss (Elder Guardian, Ferrous Wroughtnaut, Umvuthi, Frostmaw, Void Blossom, or Pumpkinheads) to roll your first &cCrimson Shard&r.",
+      "&7Even if RNG misses on Kill #1, your &aBad-Luck Pity&r climbs (+18% per dry kill) until it drops!"
+    ],
+    "quest.7B24310000000031.title": "Dungeon Structure Skill Tree XP",
+    "quest.7B24310000000031.quest_subtitle": "1.65x - 1.75x More Skill XP Inside ALL Dungeons!",
+    "quest.7B24310000000031.quest_desc": [
+      "&d&lDUNGEON CRAWLING PAYS FAR MORE SKILL XP [K]:&r",
+      "&7- &7Outside World & Peaceful Structures (Villages, Shipwrecks, Ruined Portals):&r &f1.00x Base Skill XP&r (Spawners = &c0 XP&r).",
+      "&7- &aClassic Dungeons (1.65x / +65%):&r Dungeon Crawl, YUNG's Better Dungeons, When Dungeons Arise, Iron's Spellbooks, Mowzie's, Born in Chaos, Strongholds, Mineshafts, Outposts, Temples.",
+      "&7- &6High-Danger Dungeons (1.75x / +75%):&r Cataclysm, Trial Chambers, Bastions, Nether Fortresses, Ancient Cities, Mansions, Monuments, End Cities, BOMD, Legendary Monsters.",
+      "",
+      "&7Stand inside any structure and type &6/dungeoncheck&r to verify live 3D room detection!"
+    ],
+    "quest.7B24310000000032.title": "Anti-Abuse Spawner Rules & Clear Bonus",
+    "quest.7B24310000000032.quest_subtitle": "Fair Dungeon Spawner XP + Big Room-Clear Burst",
+    "quest.7B24310000000032.quest_desc": [
+      "&b&lGENUINE DUNGEON SPAWNERS (1.35x SKILL XP):&r",
+      "&7Spawner and Trial Spawner mobs INSIDE real dungeon structures earn &b1.35x Skill XP&r under strict anti-abuse caps:",
+      "&7- &ePer-Room Cap:&r Max &f6 spawner kills per room per 60 minutes&r.",
+      "&7- &eGlobal Cap:&r Max &f24 dungeon spawner kills per 15 minutes&r.",
+      "&7- &cZero Abuse:&r Base/outside spawners, spawn eggs, crammed traps, stationary kill-boxes, and player-placed spawner rooms (persistent 3x3x3 cell lock) give &c0 Skill XP&r.",
+      "",
+      "&a&lSMASH SPAWNERS FOR BIG BONUS XP:&r",
+      "&7Destroying a genuine dungeon spawner in Survival (NO Silk Touch on main hand) awards &a+30 Core / +25 Class / +28 Focus Skill XP&r (&6x1.25 in High-Danger&r; max 12/15m)!"
+    ],
+    "quest.7B24310000000033.title": "Dungeon Crawl & Boss Grind Guide",
+    "quest.7B24310000000033.quest_subtitle": "Fastest Legit Path to Max Skill Trees",
+    "quest.7B24310000000033.quest_desc": [
+      "&e&lHOW TO LEVEL YOUR SKILL TREES FASTEST:&r",
+      "&71. &fVanilla XP Orbs&r (Enchanting/Mending) still work everywhere, including mob farms.",
+      "&72. &fKeep Moving Room-to-Room:&r Standing within 2 blocks for 5+ kills pauses Skill XP. Push deeper through dungeon halls!",
+      "&73. &fHunt 80+ HP Dungeon Elites:&r Tough dungeon elites & Apothic invaders earn huge &a1.65x-1.75x Skill XP&r and are &a100% UNCAPPED&r!",
+      "&74. &fClear & Smash Spawners:&r Fight up to 6 spawner mobs per room, break the spawner without Silk Touch for the Room-Clear burst, and move on.",
+      "&75. &fClimb the Boss Ladder:&r Track unclaimed first-clear luck bonuses with &6/slayer&r and inspect live odds with &6/bossrates&r & &6/dungeonrates&r."
+    ]
+  }
+}

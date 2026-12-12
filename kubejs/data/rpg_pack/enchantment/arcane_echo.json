@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.rpg_pack.arcane_echo"
+  },
+  "supported_items": "#minecraft:enchantable/head_armor",
+  "weight": 4,
+  "max_level": 3,
+  "min_cost": {
+    "base": 12,
+    "per_level_above_first": 9
+  },
+  "max_cost": {
+    "base": 42,
+    "per_level_above_first": 9
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "head"
+  ],
+  "effects": {}
+}

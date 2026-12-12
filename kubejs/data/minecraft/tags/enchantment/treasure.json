@@ -1,0 +1,120 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rpg_pack:boss_bane",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:blood_frenzy",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:phantom_salvo",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:chronomancy",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:last_stand",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:feast_blessing",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:apex_railcharge",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:soul_reaver",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:astral_overdrive",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:celestial_ward",
+      "required": false
+    },
+    "rpg_pack:seeker_rounds",
+    "rpg_pack:phase_rounds",
+    "rpg_pack:phantom_arrow",
+    "rpg_pack:sundering_wave",
+    "rpg_pack:bulwark_nova",
+    "rpg_pack:null_barrier",
+    "rpg_pack:arcane_cataclysm",
+    "rpg_pack:kinetic_overclock",
+    "rpg_pack:overdrive_chassis",
+    "rpg_pack:royal_banquet",
+    "rpg_pack:searing_cleaver",
+    "rpg_pack:crimson_tempest",
+    "rpg_pack:titan_cleave",
+    "rpg_pack:aegis_reflect",
+    "rpg_pack:martyr_vow",
+    "rpg_pack:leyline_surge",
+    "rpg_pack:prismatic_rift",
+    "rpg_pack:starfall_volley",
+    "rpg_pack:windpiercer",
+    "rpg_pack:ricochet_slug",
+    "rpg_pack:deadman_chamber",
+    "rpg_pack:tesla_coil",
+    "rpg_pack:siege_capacitor",
+    "rpg_pack:ambrosia_aura",
+    "rpg_pack:hearthfire_baste",
+    "rpg_pack:phantom_guillotine",
+    "rpg_pack:blood_pact",
+    "rpg_pack:gravity_bastion",
+    "rpg_pack:citadel_dome",
+    "rpg_pack:mirror_swap",
+    "rpg_pack:silence_hex",
+    "rpg_pack:ricochet_feather",
+    "rpg_pack:duelist_rhythm",
+    "rpg_pack:ghost_ghillie",
+    "rpg_pack:quickdraw_holster",
+    "rpg_pack:orbital_laser",
+    "rpg_pack:auto_turret_drone",
+    "rpg_pack:aromatic_broth",
+    "rpg_pack:iron_stomach",
+    "rpg_pack:fan_the_hammer",
+    "rpg_pack:outlaws_roll",
+    "rpg_pack:dragons_breath",
+    "rpg_pack:concussion_slug",
+    "rpg_pack:overheat_spool",
+    "rpg_pack:suppressing_fire",
+    "rpg_pack:cluster_warhead",
+    "rpg_pack:bunker_buster",
+    "rpg_pack:berserkers_nova",
+    "rpg_pack:warlords_leap",
+    "rpg_pack:ironblood_parry",
+    "rpg_pack:juggernauts_wrath",
+    "rpg_pack:titans_aegis",
+    "rpg_pack:earthshaker_slam",
+    "rpg_pack:arcane_singularity",
+    "rpg_pack:spellwarp_cloak",
+    "rpg_pack:tempest_barrage",
+    "rpg_pack:hawks_eye",
+    "rpg_pack:zephyr_mantle",
+    "rpg_pack:piercing_quiver",
+    "rpg_pack:aether_railcannon",
+    "rpg_pack:shockwave_thrusters",
+    "rpg_pack:chrono_repair_core",
+    "rpg_pack:magnetic_snare",
+    "rpg_pack:divine_feast",
+    "rpg_pack:pepper_spray",
+    "rpg_pack:chefs_resolve",
+    "rpg_pack:warlords_crown",
+    "rpg_pack:vanguard_charge",
+    "rpg_pack:astral_obliteration",
+    "rpg_pack:eclipse_volley",
+    "rpg_pack:tactical_visor",
+    "rpg_pack:kevlar_reactive_rig",
+    "rpg_pack:clockwork_overdrive",
+    "rpg_pack:sugar_rush_stride",
+    "rpg_pack:ballistic_greaves"
+  ]
+}

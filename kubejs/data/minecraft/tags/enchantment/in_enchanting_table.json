@@ -1,0 +1,148 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rpg_pack:bloodthirst",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:sundering",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:executioner",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:long_reach",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:duelist_tempo",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:deadeye",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:high_velocity",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:hollow_point",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:armor_shredder",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:arcane_reservoir",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:mana_flow",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:quickcast",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:spellforce",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:adamant_plating",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:vitality",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:steadfast",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:aegis_parry",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:windstride",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:architect_reach",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:living_steel",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:ballistic_accelerator",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:rifled_barrel",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:tracer_rounds",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:steady_aim",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:shadowstrike",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:venom_edge",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:frostbite_edge",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:colossus_breaker",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:arcane_echo",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:mana_siphon",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:spellward",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:bastion_guard",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:phantom_step",
+      "required": false
+    },
+    {
+      "id": "rpg_pack:second_wind",
+      "required": false
+    },
+    "rpg_pack:thermal_optics",
+    "rpg_pack:silencer_baffle",
+    "rpg_pack:gravity_draw",
+    "rpg_pack:parry_riposte",
+    "rpg_pack:unyielding_soul",
+    "rpg_pack:spell_leech",
+    "rpg_pack:blast_deflector"
+  ]
+}

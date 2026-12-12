@@ -1,0 +1,7 @@
+[*]
+background: ftblibrary:textures/gui/background_squares.png; color=#FF181C26; tile_size=64
+chapter_panel_background: hollow_rectangle:#2A3042; round_edges + ftblibrary:textures/gui/background_squares.png; color=#FF131720; tile_size=64; padding=1
+key_reference_background: ftblibrary:textures/gui/background_squares.png; color=#FF181C26; tile_size=64
+context_menu: hollow_rectangle:#2A3042; round_edges + ftblibrary:textures/gui/background_squares.png; color=#FF131720; tile_size=64; padding=1
+quest_view_background: hollow_rectangle:#2A3042; round_edges + ftblibrary:textures/gui/background_squares.png; color=#FF131720; tile_size=64; padding=1
+quest_view_border: #2A3042

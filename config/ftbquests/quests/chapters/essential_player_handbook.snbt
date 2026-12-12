@@ -1,0 +1,134 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "essential_player_handbook"
+	group: ""
+	icon: {
+		id: "minecraft:book"
+	}
+	id: "7B00000000000001"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "7B00000000000200"
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				id: "7B00000000000201"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.2d
+		}
+		{
+			dependencies: ["7B00000000000200"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "7B00000000000210"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7B00000000000211"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B00000000000200"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "7B00000000000220"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7B00000000000221"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B00000000000200"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "7B00000000000230"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7B00000000000231"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B00000000000200"]
+			icon: {
+				id: "kubejs:eclipse_heart"
+			}
+			id: "7B00000000000240"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7B00000000000241"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B00000000000200"]
+			icon: {
+				id: "kubejs:bloodmoon_mask"
+			}
+			id: "7B00000000000250"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7B00000000000251"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["7B00000000000200"]
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "7B00000000000260"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7B00000000000261"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["7B00000000000200"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "7B00000000000270"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7B00000000000271"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.6d
+		}
+	]
+}

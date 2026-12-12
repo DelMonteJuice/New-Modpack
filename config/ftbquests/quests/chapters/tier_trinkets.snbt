@@ -1,0 +1,319 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "tier_trinkets"
+	group: ""
+	icon: {
+		id: "minecraft:totem_of_undying"
+	}
+	id: "1985F7D61D605F05"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "7108DA4BE799186D"
+			rewards: [{
+				id: "0F6D78679C4B44A9"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 2.84d
+			tasks: [{
+				id: "24ED656535B4AEF8"
+				type: "checkmark"
+			}]
+			x: -10.36d
+			y: -4.44d
+		}
+		{
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "15D092D8D048199B"
+			rewards: [{
+				id: "35E0F83DD1E4EC8E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "35E45D82AA3B4451"
+				type: "checkmark"
+			}]
+			x: -6.81d
+			y: -4.44d
+		}
+		{
+			icon: {
+				id: "minecraft:golden_carrot"
+			}
+			id: "0459E568A23EBEFC"
+			rewards: [{
+				id: "7782BE8F7D69BD56"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "46095965392C8ED7"
+				type: "checkmark"
+			}]
+			x: -4.29d
+			y: -4.44d
+		}
+		{
+			icon: {
+				id: "minecraft:glass_bottle"
+			}
+			id: "6E00FBC97C3335FF"
+			rewards: [{
+				id: "5AAA2DCA0A2CA841"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "04C87B8E036A0E08"
+				type: "checkmark"
+			}]
+			x: -1.78d
+			y: -4.44d
+		}
+		{
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "492B4C188911E79A"
+			rewards: [{
+				id: "5AA3C17D1D2A7158"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 2.84d
+			tasks: [{
+				id: "489ACB6DA9235521"
+				type: "checkmark"
+			}]
+			x: -10.36d
+			y: -1.48d
+		}
+		{
+			icon: {
+				id: "minecraft:redstone_block"
+			}
+			id: "1D617A51BCD22455"
+			rewards: [{
+				id: "4918B662C549F86A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "7692703B90B77419"
+				type: "checkmark"
+			}]
+			x: -6.81d
+			y: -1.48d
+		}
+		{
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "10AEF4B0B8579E82"
+			rewards: [{
+				id: "126A419AE11CF1A7"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "15FCD1AD5E15CFC1"
+				type: "checkmark"
+			}]
+			x: -4.29d
+			y: -1.48d
+		}
+		{
+			icon: {
+				id: "minecraft:ghast_tear"
+			}
+			id: "3091D26BB89E7A0D"
+			rewards: [{
+				id: "1A599D0BBB24A471"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "157F58F0A6D9777F"
+				type: "checkmark"
+			}]
+			x: -1.78d
+			y: -1.48d
+		}
+		{
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "3E409E2491E6A518"
+			rewards: [{
+				id: "423BF46272DC1CC6"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 2.84d
+			tasks: [{
+				id: "2183C155FA8EF81C"
+				type: "checkmark"
+			}]
+			x: -10.36d
+			y: 1.48d
+		}
+		{
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "1DDEFB2459FB22FA"
+			rewards: [{
+				id: "7949EF8AE20021F1"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "08F8073CBF0769D8"
+				type: "checkmark"
+			}]
+			x: -6.81d
+			y: 1.48d
+		}
+		{
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "31E97DFC0D1AD501"
+			rewards: [{
+				id: "422EC4CE682E9E11"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "095540B8C030C51B"
+				type: "checkmark"
+			}]
+			x: -4.29d
+			y: 1.48d
+		}
+		{
+			icon: {
+				id: "minecraft:rabbit_foot"
+			}
+			id: "619C89D660C436D9"
+			rewards: [{
+				id: "370FFFBD762A0079"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "2F9079E58B905814"
+				type: "checkmark"
+			}]
+			x: -1.78d
+			y: 1.48d
+		}
+		{
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "6D88D50DEB7B4C32"
+			rewards: [{
+				id: "536902B28BB94C1C"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 2.84d
+			tasks: [{
+				id: "56022997B9434219"
+				type: "checkmark"
+			}]
+			x: -10.36d
+			y: 4.44d
+		}
+		{
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "3C8A741B3B202A7F"
+			rewards: [{
+				id: "7F01B7244D8B378D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "34A8E4B3AA9E1720"
+				type: "checkmark"
+			}]
+			x: -6.81d
+			y: 4.44d
+		}
+		{
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "320A7AD6F39137B1"
+			rewards: [{
+				id: "4BDD17BC9AA37596"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "271F4A714C3CD041"
+				type: "checkmark"
+			}]
+			x: -4.29d
+			y: 4.44d
+		}
+		{
+			icon: {
+				id: "minecraft:ender_chest"
+			}
+			id: "47411B04B9DFB760"
+			rewards: [{
+				id: "75F0922D5EBF3F81"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [{
+				id: "2BFDEB637A77B9D5"
+				type: "checkmark"
+			}]
+			x: -1.78d
+			y: 4.44d
+		}
+	]
+}

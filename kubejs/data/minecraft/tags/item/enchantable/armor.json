@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "kubejs:iron_visage",
+      "required": false
+    }
+  ]
+}

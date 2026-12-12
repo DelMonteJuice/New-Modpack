@@ -1,0 +1,6806 @@
+{
+  "fe_tp_0": {
+    "title": "PATH: Mech Saws & Drills — Titan Pilot (+3.8% Mech Dmg, +0.66 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_saw"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r1",
+          "lock_command": "tag @s remove fe_tp_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.66,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fe_tp_1": {
+    "title": "Mech Saws & Drills: Basics (+3.8% Mech Dmg, +1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r2",
+          "lock_command": "tag @s remove fe_tp_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_2": {
+    "title": "Mech Saws & Drills: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_3": {
+    "title": "Mech Saws & Drills: Basics (+3.8% Mech Dmg, +1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r3",
+          "lock_command": "tag @s remove fe_tp_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_4": {
+    "title": "Mech Saws & Drills: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_5": {
+    "title": "Mech Saws & Drills: Basics (+3.8% Mech Dmg, +0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r4",
+          "lock_command": "tag @s remove fe_tp_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_6": {
+    "title": "Mech Saws & Drills: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_7": {
+    "title": "Mech Saws & Drills: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_8": {
+    "title": "Mech Saws & Drills: Basics (+2.5% Mining)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_tp_9": {
+    "title": "MID-MASTERY: Armored Cockpit (-25% Damage Taken while Seated in Mech!) [+0.77 Armor, +1.43 Max HP]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_casing"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_mid",
+          "lock_command": "tag @s remove fe_tp_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.77,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fe_tp_10": {
+    "title": "Mech Saws & Drills: Mastery (+3.8% Mech Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r5",
+          "lock_command": "tag @s remove fe_tp_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_11": {
+    "title": "Mech Saws & Drills: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_12": {
+    "title": "Mech Saws & Drills: Mastery (+0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_13": {
+    "title": "Mech Saws & Drills: Mastery (+3.8% Mech Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r6",
+          "lock_command": "tag @s remove fe_tp_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_14": {
+    "title": "Mech Saws & Drills: Mastery (+2.9% Mining)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.0287,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_tp_15": {
+    "title": "Mech Saws & Drills: Mastery (+3.8% Mech Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r7",
+          "lock_command": "tag @s remove fe_tp_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_16": {
+    "title": "Mech Saws & Drills: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_17": {
+    "title": "Mech Saws & Drills: Mastery (+3.8% Mech Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r8",
+          "lock_command": "tag @s remove fe_tp_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_18": {
+    "title": "VETERAN: Hydraulic Torque (+12% Mech Dmg + -32% Seated Dmg!) [+0.85 Armor, +1.59 Max HP, +3.1% Mining]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_vet",
+          "lock_command": "tag @s remove fe_tp_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.8525,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.0312,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fe_tp_19": {
+    "title": "Mech Saws & Drills: Veteran (+3.8% Mech Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r9",
+          "lock_command": "tag @s remove fe_tp_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_20": {
+    "title": "Mech Saws & Drills: Veteran (+1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_21": {
+    "title": "Mech Saws & Drills: Veteran (+0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_22": {
+    "title": "Mech Saws & Drills: Veteran (+3.8% Mech Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r10",
+          "lock_command": "tag @s remove fe_tp_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_23": {
+    "title": "Mech Saws & Drills: Veteran (+3.2% Mining)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.0325,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_tp_24": {
+    "title": "Mech Saws & Drills: Veteran (+3.8% Mech Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r11",
+          "lock_command": "tag @s remove fe_tp_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_25": {
+    "title": "Mech Saws & Drills: Veteran (+3.8% Mech Dmg, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r12",
+          "lock_command": "tag @s remove fe_tp_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_26": {
+    "title": "Mech Saws & Drills: Veteran (+3.8% Mech Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r13",
+          "lock_command": "tag @s remove fe_tp_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_27": {
+    "title": "ASCENDANT: Dreadnought Frame (+18% Mech Dmg + -38% Seated Dmg!) [+0.96 Armor, +1.76 Max HP, +3.6% Mining]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:netherite_backtank"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_asc",
+          "lock_command": "tag @s remove fe_tp_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.9625,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.76,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.0362,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fe_tp_28": {
+    "title": "Mech Saws & Drills: Grandmastery (+3.8% Mech Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r14",
+          "lock_command": "tag @s remove fe_tp_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_29": {
+    "title": "Mech Saws & Drills: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_30": {
+    "title": "Mech Saws & Drills: Grandmastery (+0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_31": {
+    "title": "Mech Saws & Drills: Grandmastery (+3.8% Mech Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r15",
+          "lock_command": "tag @s remove fe_tp_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_32": {
+    "title": "Mech Saws & Drills: Grandmastery (+3.6% Mining)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.0362,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_tp_33": {
+    "title": "Mech Saws & Drills: Grandmastery (+3.8% Mech Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r16",
+          "lock_command": "tag @s remove fe_tp_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_34": {
+    "title": "Mech Saws & Drills: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_35": {
+    "title": "Mech Saws & Drills: Grandmastery (+3.8% Mech Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r17",
+          "lock_command": "tag @s remove fe_tp_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_36": {
+    "title": "Mech Saws & Drills: Grandmastery (+3.8% Mech Dmg, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r18",
+          "lock_command": "tag @s remove fe_tp_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_37": {
+    "title": "Mech Saws & Drills: Grandmastery (+3.6% Mining)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:andesite_alloy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.0362,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_tp_38": {
+    "title": "APEX CROWN: Titan Mech Sovereign (-45% Seated Dmg, +22% Mech & +86.4% Mastery!) (+18% Extra Mech Dmg [86.4% Total] + +1.21 Armor, +2.2 Max HP, +4.8% Mining)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_apex",
+          "lock_command": "tag @s remove fe_tp_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1.21,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.0475,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fe_am_0": {
+    "title": "PATH: Big Cannons & Artillery — Siege Master (+3.8% Cannon Dmg, +0.84 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r1",
+          "lock_command": "tag @s remove fe_am_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.84,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fe_am_1": {
+    "title": "Big Cannons & Artillery: Basics (+3.8% Cannon Dmg, +0.14 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r2",
+          "lock_command": "tag @s remove fe_am_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.14,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_2": {
+    "title": "Big Cannons & Artillery: Basics (+0.7 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_3": {
+    "title": "Big Cannons & Artillery: Basics (+3.8% Cannon Dmg, +0.14 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r3",
+          "lock_command": "tag @s remove fe_am_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.14,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_4": {
+    "title": "Big Cannons & Artillery: Basics (+0.7 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_5": {
+    "title": "Big Cannons & Artillery: Basics (+3.8% Cannon Dmg, +0.7 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r4",
+          "lock_command": "tag @s remove fe_am_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_6": {
+    "title": "Big Cannons & Artillery: Basics (+0.14 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.14,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_7": {
+    "title": "Big Cannons & Artillery: Basics (+0.7 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_8": {
+    "title": "Big Cannons & Artillery: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_9": {
+    "title": "MID-MASTERY: Bunker Buster (+22% Boss Artillery Dmg!) [+0.98 Armor Pierce, +0.18 Block Reach]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_mid",
+          "lock_command": "tag @s remove fe_am_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.98,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.182,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fe_am_10": {
+    "title": "Big Cannons & Artillery: Mastery (+3.8% Cannon Dmg, +0.8 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r5",
+          "lock_command": "tag @s remove fe_am_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.805,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_11": {
+    "title": "Big Cannons & Artillery: Mastery (+0.16 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.161,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_12": {
+    "title": "Big Cannons & Artillery: Mastery (+0.8 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.805,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_13": {
+    "title": "Big Cannons & Artillery: Mastery (+3.8% Cannon Dmg, +0.8 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r6",
+          "lock_command": "tag @s remove fe_am_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.805,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_14": {
+    "title": "Big Cannons & Artillery: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_15": {
+    "title": "Big Cannons & Artillery: Mastery (+3.8% Cannon Dmg, +0.8 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r7",
+          "lock_command": "tag @s remove fe_am_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.805,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_16": {
+    "title": "Big Cannons & Artillery: Mastery (+0.16 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.161,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_17": {
+    "title": "Big Cannons & Artillery: Mastery (+3.8% Cannon Dmg, +0.8 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r8",
+          "lock_command": "tag @s remove fe_am_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.805,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_18": {
+    "title": "VETERAN: Rangefinder Optics (+32% Boss Artillery Dmg!) [+1.08 Armor Pierce, +0.2 Block Reach, +1.38 Max HP]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fire_charge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_vet",
+          "lock_command": "tag @s remove fe_am_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.085,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.203,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.375,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fe_am_19": {
+    "title": "Big Cannons & Artillery: Veteran (+3.8% Cannon Dmg, +0.91 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r9",
+          "lock_command": "tag @s remove fe_am_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.91,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_20": {
+    "title": "Big Cannons & Artillery: Veteran (+0.18 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.182,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_21": {
+    "title": "Big Cannons & Artillery: Veteran (+0.91 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.91,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_22": {
+    "title": "Big Cannons & Artillery: Veteran (+3.8% Cannon Dmg, +0.91 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r10",
+          "lock_command": "tag @s remove fe_am_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.91,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_23": {
+    "title": "Big Cannons & Artillery: Veteran (+1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_24": {
+    "title": "Big Cannons & Artillery: Veteran (+3.8% Cannon Dmg, +0.91 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r11",
+          "lock_command": "tag @s remove fe_am_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.91,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_25": {
+    "title": "Big Cannons & Artillery: Veteran (+3.8% Cannon Dmg, +0.18 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r12",
+          "lock_command": "tag @s remove fe_am_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.182,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_26": {
+    "title": "Big Cannons & Artillery: Veteran (+3.8% Cannon Dmg, +0.91 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r13",
+          "lock_command": "tag @s remove fe_am_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.91,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_27": {
+    "title": "ASCENDANT: Ballistic Calibration (+40% Boss Artillery Dmg!) [+1.22 Armor Pierce, +0.22 Block Reach, +1.59 Max HP]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:obsidian"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_asc",
+          "lock_command": "tag @s remove fe_am_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.225,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.224,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fe_am_28": {
+    "title": "Big Cannons & Artillery: Grandmastery (+3.8% Cannon Dmg, +1.01 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r14",
+          "lock_command": "tag @s remove fe_am_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_29": {
+    "title": "Big Cannons & Artillery: Grandmastery (+0.2 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.203,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_30": {
+    "title": "Big Cannons & Artillery: Grandmastery (+1.01 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_31": {
+    "title": "Big Cannons & Artillery: Grandmastery (+3.8% Cannon Dmg, +1.01 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r15",
+          "lock_command": "tag @s remove fe_am_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_32": {
+    "title": "Big Cannons & Artillery: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_33": {
+    "title": "Big Cannons & Artillery: Grandmastery (+3.8% Cannon Dmg, +1.01 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r16",
+          "lock_command": "tag @s remove fe_am_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_34": {
+    "title": "Big Cannons & Artillery: Grandmastery (+0.2 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.203,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_35": {
+    "title": "Big Cannons & Artillery: Grandmastery (+3.8% Cannon Dmg, +1.01 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r17",
+          "lock_command": "tag @s remove fe_am_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_36": {
+    "title": "Big Cannons & Artillery: Grandmastery (+3.8% Cannon Dmg, +0.2 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r18",
+          "lock_command": "tag @s remove fe_am_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.203,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_37": {
+    "title": "Big Cannons & Artillery: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_38": {
+    "title": "APEX CROWN: Siege Sovereign (+52% Boss Artillery & +86.4% Cannon Mastery!) (+18% Extra Cannon Dmg [86.4% Total] + +1.54 Armor Pierce, +0.28 Block Reach, +2.09 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_apex",
+          "lock_command": "tag @s remove fe_am_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.54,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.28,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.09,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fe_bo_0": {
+    "title": "PATH: Overclocked Gadgets — Clockwork Duelist (+3.2% All-Wpn Dmg, +0.54 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:potato_cannon"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r1",
+          "lock_command": "tag @s remove fe_bo_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.54,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fe_bo_1": {
+    "title": "Overclocked Gadgets: Basics (+3.2% All-Wpn Dmg, +0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r2",
+          "lock_command": "tag @s remove fe_bo_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_2": {
+    "title": "Overclocked Gadgets: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_3": {
+    "title": "Overclocked Gadgets: Basics (+3.2% All-Wpn Dmg, +0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r3",
+          "lock_command": "tag @s remove fe_bo_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_4": {
+    "title": "Overclocked Gadgets: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_5": {
+    "title": "Overclocked Gadgets: Basics (+3.2% All-Wpn Dmg, +0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r4",
+          "lock_command": "tag @s remove fe_bo_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_6": {
+    "title": "Overclocked Gadgets: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_7": {
+    "title": "Overclocked Gadgets: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_8": {
+    "title": "Overclocked Gadgets: Basics (+1.2% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.012,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_bo_9": {
+    "title": "MID-MASTERY: Kinetic Surge (Haste II + +15% Potato Cannon Dmg!) [+0.63 Melee, +0.59 Ranged]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:electron_tube"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_mid",
+          "lock_command": "tag @s remove fe_bo_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.63,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fe_bo_10": {
+    "title": "Overclocked Gadgets: Mastery (+3.2% All-Wpn Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r5",
+          "lock_command": "tag @s remove fe_bo_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_11": {
+    "title": "Overclocked Gadgets: Mastery (+0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_12": {
+    "title": "Overclocked Gadgets: Mastery (+0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_13": {
+    "title": "Overclocked Gadgets: Mastery (+3.2% All-Wpn Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r6",
+          "lock_command": "tag @s remove fe_bo_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_14": {
+    "title": "Overclocked Gadgets: Mastery (+1.4% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0138,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_bo_15": {
+    "title": "Overclocked Gadgets: Mastery (+3.2% All-Wpn Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r7",
+          "lock_command": "tag @s remove fe_bo_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_16": {
+    "title": "Overclocked Gadgets: Mastery (+0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_17": {
+    "title": "Overclocked Gadgets: Mastery (+3.2% All-Wpn Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r8",
+          "lock_command": "tag @s remove fe_bo_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_18": {
+    "title": "VETERAN: Springloaded Rig (Haste II + Speed I + +22% Potato Dmg!) [+0.7 Melee, +0.65 Ranged, +1.5% Move Spd]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:wrench"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_vet",
+          "lock_command": "tag @s remove fe_bo_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6975,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fe_bo_19": {
+    "title": "Overclocked Gadgets: Veteran (+3.2% All-Wpn Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r9",
+          "lock_command": "tag @s remove fe_bo_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_20": {
+    "title": "Overclocked Gadgets: Veteran (+0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_21": {
+    "title": "Overclocked Gadgets: Veteran (+0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_22": {
+    "title": "Overclocked Gadgets: Veteran (+3.2% All-Wpn Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r10",
+          "lock_command": "tag @s remove fe_bo_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_23": {
+    "title": "Overclocked Gadgets: Veteran (+1.6% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0156,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_bo_24": {
+    "title": "Overclocked Gadgets: Veteran (+3.2% All-Wpn Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r11",
+          "lock_command": "tag @s remove fe_bo_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_25": {
+    "title": "Overclocked Gadgets: Veteran (+3.2% All-Wpn Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r12",
+          "lock_command": "tag @s remove fe_bo_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_26": {
+    "title": "Overclocked Gadgets: Veteran (+3.2% All-Wpn Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r13",
+          "lock_command": "tag @s remove fe_bo_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_27": {
+    "title": "ASCENDANT: Turbo Actuator (Haste II + Speed II + +30% Potato Dmg!) [+0.79 Melee, +0.72 Ranged, +1.7% Move Spd]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:extendo_grip"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_asc",
+          "lock_command": "tag @s remove fe_bo_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.7875,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.72,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fe_bo_28": {
+    "title": "Overclocked Gadgets: Grandmastery (+3.2% All-Wpn Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r14",
+          "lock_command": "tag @s remove fe_bo_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_29": {
+    "title": "Overclocked Gadgets: Grandmastery (+0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_30": {
+    "title": "Overclocked Gadgets: Grandmastery (+0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_31": {
+    "title": "Overclocked Gadgets: Grandmastery (+3.2% All-Wpn Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r15",
+          "lock_command": "tag @s remove fe_bo_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_32": {
+    "title": "Overclocked Gadgets: Grandmastery (+1.7% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_bo_33": {
+    "title": "Overclocked Gadgets: Grandmastery (+3.2% All-Wpn Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r16",
+          "lock_command": "tag @s remove fe_bo_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_34": {
+    "title": "Overclocked Gadgets: Grandmastery (+0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_35": {
+    "title": "Overclocked Gadgets: Grandmastery (+3.2% All-Wpn Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r17",
+          "lock_command": "tag @s remove fe_bo_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_36": {
+    "title": "Overclocked Gadgets: Grandmastery (+3.2% All-Wpn Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r18",
+          "lock_command": "tag @s remove fe_bo_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_37": {
+    "title": "Overclocked Gadgets: Grandmastery (+1.7% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_bo_38": {
+    "title": "APEX CROWN: Clockwork Overdrive (+38% Potato Punch & +36.8% On-Foot Wpn!) (+8% Extra On-Foot Dmg + +0.99 Melee, +0.9 Ranged, +2.3% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_apex",
+          "lock_command": "tag @s remove fe_bo_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.99,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.9,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0228,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fe_nv_0": {
+    "title": "PATH: Aero & Naval Commander — Sky-Sea Captain (+3.8% Aero/Naval Dmg, +0.66 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r1",
+          "lock_command": "tag @s remove fe_nv_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.66,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fe_nv_1": {
+    "title": "Aero & Naval Commander: Basics (+3.8% Aero/Naval Dmg, +0.14 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r2",
+          "lock_command": "tag @s remove fe_nv_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.14,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_2": {
+    "title": "Aero & Naval Commander: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_3": {
+    "title": "Aero & Naval Commander: Basics (+3.8% Aero/Naval Dmg, +0.14 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r3",
+          "lock_command": "tag @s remove fe_nv_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.14,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_4": {
+    "title": "Aero & Naval Commander: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_5": {
+    "title": "Aero & Naval Commander: Basics (+3.8% Aero/Naval Dmg, +0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r4",
+          "lock_command": "tag @s remove fe_nv_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_6": {
+    "title": "Aero & Naval Commander: Basics (+0.14 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.14,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_7": {
+    "title": "Aero & Naval Commander: Basics (+0.55 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.55,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_8": {
+    "title": "Aero & Naval Commander: Basics (+0.22 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.22,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_9": {
+    "title": "MID-MASTERY: Radar Lock-On (Water Breathing + +18% Vehicle/Marked Siege!) [+0.77 Armor, +0.18 Block Reach]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:compass"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_mid",
+          "lock_command": "tag @s remove fe_nv_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.77,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.182,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fe_nv_10": {
+    "title": "Aero & Naval Commander: Mastery (+3.8% Aero/Naval Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r5",
+          "lock_command": "tag @s remove fe_nv_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_11": {
+    "title": "Aero & Naval Commander: Mastery (+0.16 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.161,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_12": {
+    "title": "Aero & Naval Commander: Mastery (+0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_13": {
+    "title": "Aero & Naval Commander: Mastery (+3.8% Aero/Naval Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r6",
+          "lock_command": "tag @s remove fe_nv_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_14": {
+    "title": "Aero & Naval Commander: Mastery (+0.25 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.253,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_15": {
+    "title": "Aero & Naval Commander: Mastery (+3.8% Aero/Naval Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r7",
+          "lock_command": "tag @s remove fe_nv_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_16": {
+    "title": "Aero & Naval Commander: Mastery (+0.16 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.161,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_17": {
+    "title": "Aero & Naval Commander: Mastery (+3.8% Aero/Naval Dmg, +0.63 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r8",
+          "lock_command": "tag @s remove fe_nv_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.6325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_18": {
+    "title": "VETERAN: Sonar Tracking (Marks Glowing + +26% Siege Dmg!) [+0.85 Armor, +0.2 Block Reach, +0.28 Luck]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:prismarine_shard"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_vet",
+          "lock_command": "tag @s remove fe_nv_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.8525,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.203,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.275,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fe_nv_19": {
+    "title": "Aero & Naval Commander: Veteran (+3.8% Aero/Naval Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r9",
+          "lock_command": "tag @s remove fe_nv_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_20": {
+    "title": "Aero & Naval Commander: Veteran (+0.18 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.182,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_21": {
+    "title": "Aero & Naval Commander: Veteran (+0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_22": {
+    "title": "Aero & Naval Commander: Veteran (+3.8% Aero/Naval Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r10",
+          "lock_command": "tag @s remove fe_nv_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_23": {
+    "title": "Aero & Naval Commander: Veteran (+0.29 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.286,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_24": {
+    "title": "Aero & Naval Commander: Veteran (+3.8% Aero/Naval Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r11",
+          "lock_command": "tag @s remove fe_nv_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_25": {
+    "title": "Aero & Naval Commander: Veteran (+3.8% Aero/Naval Dmg, +0.18 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r12",
+          "lock_command": "tag @s remove fe_nv_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.182,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_26": {
+    "title": "Aero & Naval Commander: Veteran (+3.8% Aero/Naval Dmg, +0.72 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r13",
+          "lock_command": "tag @s remove fe_nv_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.715,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_27": {
+    "title": "ASCENDANT: Reinforced Hull (-30% Seated Dmg + +34% Lock-On Siege!) [+0.96 Armor, +0.22 Block Reach, +0.32 Luck]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:conduit"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_asc",
+          "lock_command": "tag @s remove fe_nv_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.9625,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.224,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.319,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fe_nv_28": {
+    "title": "Aero & Naval Commander: Grandmastery (+3.8% Aero/Naval Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r14",
+          "lock_command": "tag @s remove fe_nv_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_29": {
+    "title": "Aero & Naval Commander: Grandmastery (+0.2 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.203,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_30": {
+    "title": "Aero & Naval Commander: Grandmastery (+0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_31": {
+    "title": "Aero & Naval Commander: Grandmastery (+3.8% Aero/Naval Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r15",
+          "lock_command": "tag @s remove fe_nv_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_32": {
+    "title": "Aero & Naval Commander: Grandmastery (+0.32 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.319,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_33": {
+    "title": "Aero & Naval Commander: Grandmastery (+3.8% Aero/Naval Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r16",
+          "lock_command": "tag @s remove fe_nv_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_34": {
+    "title": "Aero & Naval Commander: Grandmastery (+0.2 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.203,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_35": {
+    "title": "Aero & Naval Commander: Grandmastery (+3.8% Aero/Naval Dmg, +0.8 Armor)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r17",
+          "lock_command": "tag @s remove fe_nv_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.7975,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_36": {
+    "title": "Aero & Naval Commander: Grandmastery (+3.8% Aero/Naval Dmg, +0.2 Block Reach)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r18",
+          "lock_command": "tag @s remove fe_nv_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.203,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_37": {
+    "title": "Aero & Naval Commander: Grandmastery (+0.32 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:copper_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.319,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_38": {
+    "title": "APEX CROWN: Admiral of Sky & Sea (-40% Seated Dmg, +44% Siege & +86.4% Mastery!) (+18% Extra Aero/Naval Dmg [86.4% Total] + +1.21 Armor, +0.28 Block Reach, +0.42 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_apex",
+          "lock_command": "tag @s remove fe_nv_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1.21,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.28,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.418,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fe_am_39": {
+    "title": "Big Cannons & Siege: Mythic Refinement (+0.65 Armor Pierce)",
+    "description": "Grants +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_40": {
+    "title": "Big Cannons & Siege: Mythic Technique (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:firework_rocket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_41": {
+    "title": "Big Cannons & Siege: Mythic Refinement (+0.65 Armor Pierce)",
+    "description": "Grants +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_42": {
+    "title": "Big Cannons & Siege: Mythic Rank 19 (+1.75% Big Cannon & Siege Dmg [Rank 19/24], +0.65 Armor Pierce)",
+    "description": "Grants +1.75% Big Cannon & Siege Dmg [Rank 19/24], +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r19",
+          "lock_command": "tag @s remove fe_am_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_43": {
+    "title": "Big Cannons & Siege: Mythic Discipline (+0.18 Block Reach)",
+    "description": "Grants +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:firework_rocket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_44": {
+    "title": "Big Cannons & Siege: Mythic Refinement (+0.65 Armor Pierce)",
+    "description": "Mythic Branch Node: Grants +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fe_am_45": {
+    "title": "Big Cannons & Siege: Mythic Specialization (+0.18 Block Reach)",
+    "description": "Mythic Branch Node: Grants +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:firework_rocket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fe_am_46": {
+    "title": "MYTHIC CONVERGENCE: Big Cannons & Siege Rank 20 (+1.75% Big Cannon & Siege Dmg [Rank 20/24], +0.65 Armor Pierce, +1.8 Max HP)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Big Cannon & Siege Dmg [Rank 20/24], +0.65 Armor Pierce, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:firework_rocket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r20",
+          "lock_command": "tag @s remove fe_am_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fe_am_47": {
+    "title": "Big Cannons & Siege: Mythic Refinement (+1.75% Big Cannon & Siege Dmg [Rank 21/24], +0.65 Armor Pierce)",
+    "description": "Grants +1.75% Big Cannon & Siege Dmg [Rank 21/24], +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r21",
+          "lock_command": "tag @s remove fe_am_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_48": {
+    "title": "Big Cannons & Siege: Mythic Technique (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:firework_rocket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_49": {
+    "title": "Big Cannons & Siege: Mythic Discipline (+1.75% Big Cannon & Siege Dmg [Rank 22/24], +0.18 Block Reach)",
+    "description": "Grants +1.75% Big Cannon & Siege Dmg [Rank 22/24], +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:firework_rocket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r22",
+          "lock_command": "tag @s remove fe_am_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_50": {
+    "title": "Big Cannons & Siege: Mythic Refinement (+1.75% Big Cannon & Siege Dmg [Rank 23/24], +0.65 Armor Pierce)",
+    "description": "Grants +1.75% Big Cannon & Siege Dmg [Rank 23/24], +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r23",
+          "lock_command": "tag @s remove fe_am_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_51": {
+    "title": "Big Cannons & Siege: Mythic Specialization (+1.75% Big Cannon & Siege Dmg [Rank 24/24], +0.18 Block Reach)",
+    "description": "Grants +1.75% Big Cannon & Siege Dmg [Rank 24/24], +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:firework_rocket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_r24",
+          "lock_command": "tag @s remove fe_am_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_am_52": {
+    "title": "Big Cannons & Siege: Fury Aspect (+0.65 Armor Pierce, +1.8 Max HP)",
+    "description": "Mythic Specialization Wing: Grants +0.65 Armor Pierce, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fe_am_53": {
+    "title": "Big Cannons & Siege: Mastery Aspect (+1.8 Max HP, +0.18 Block Reach)",
+    "description": "Mythic Specialization Wing: Grants +1.8 Max HP, +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:firework_rocket"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fe_am_54": {
+    "title": "TRANSCENDENT CROWN: Big Cannons & Siege Paragon (+7% Big Cannon & Siege Dmg [Transcendent Crown], +0.65 Armor Pierce, +1.8 Max HP, +0.18 Block Reach)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Big Cannon & Siege Dmg [Transcendent Crown], +0.65 Armor Pierce, +1.8 Max HP, +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_am_trans",
+          "lock_command": "tag @s remove fe_am_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "fe_bo_39": {
+    "title": "Overclocked Gadgets: Mythic Refinement (+0.35 Melee Damage)",
+    "description": "Grants +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:potato_cannon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_40": {
+    "title": "Overclocked Gadgets: Mythic Technique (+0.35 Ranged Damage)",
+    "description": "Grants +0.35 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_41": {
+    "title": "Overclocked Gadgets: Mythic Refinement (+0.35 Melee Damage)",
+    "description": "Grants +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:potato_cannon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_42": {
+    "title": "Overclocked Gadgets: Mythic Rank 19 (+1.4% Gadget & On-Foot Dmg [Rank 19/24], +0.35 Melee Damage)",
+    "description": "Grants +1.4% Gadget & On-Foot Dmg [Rank 19/24], +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:potato_cannon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r19",
+          "lock_command": "tag @s remove fe_bo_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_43": {
+    "title": "Overclocked Gadgets: Mythic Discipline (+1.4% Move Speed)",
+    "description": "Grants +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_bo_44": {
+    "title": "Overclocked Gadgets: Mythic Refinement (+0.35 Melee Damage)",
+    "description": "Mythic Branch Node: Grants +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:potato_cannon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fe_bo_45": {
+    "title": "Overclocked Gadgets: Mythic Specialization (+1.4% Move Speed)",
+    "description": "Mythic Branch Node: Grants +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fe_bo_46": {
+    "title": "MYTHIC CONVERGENCE: Overclocked Gadgets Rank 20 (+1.4% Gadget & On-Foot Dmg [Rank 20/24], +0.35 Melee Damage, +0.35 Ranged Damage)",
+    "description": "Mythic Convergence Milestone: Grants +1.4% Gadget & On-Foot Dmg [Rank 20/24], +0.35 Melee Damage, +0.35 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r20",
+          "lock_command": "tag @s remove fe_bo_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fe_bo_47": {
+    "title": "Overclocked Gadgets: Mythic Refinement (+1.4% Gadget & On-Foot Dmg [Rank 21/24], +0.35 Melee Damage)",
+    "description": "Grants +1.4% Gadget & On-Foot Dmg [Rank 21/24], +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:potato_cannon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r21",
+          "lock_command": "tag @s remove fe_bo_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_48": {
+    "title": "Overclocked Gadgets: Mythic Technique (+0.35 Ranged Damage)",
+    "description": "Grants +0.35 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_49": {
+    "title": "Overclocked Gadgets: Mythic Discipline (+1.4% Gadget & On-Foot Dmg [Rank 22/24], +1.4% Move Speed)",
+    "description": "Grants +1.4% Gadget & On-Foot Dmg [Rank 22/24], +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r22",
+          "lock_command": "tag @s remove fe_bo_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_bo_50": {
+    "title": "Overclocked Gadgets: Mythic Refinement (+1.4% Gadget & On-Foot Dmg [Rank 23/24], +0.35 Melee Damage)",
+    "description": "Grants +1.4% Gadget & On-Foot Dmg [Rank 23/24], +0.35 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:potato_cannon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r23",
+          "lock_command": "tag @s remove fe_bo_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_bo_51": {
+    "title": "Overclocked Gadgets: Mythic Specialization (+1.4% Gadget & On-Foot Dmg [Rank 24/24], +1.4% Move Speed)",
+    "description": "Grants +1.4% Gadget & On-Foot Dmg [Rank 24/24], +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_r24",
+          "lock_command": "tag @s remove fe_bo_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_bo_52": {
+    "title": "Overclocked Gadgets: Fury Aspect (+0.35 Melee Damage, +0.35 Ranged Damage)",
+    "description": "Mythic Specialization Wing: Grants +0.35 Melee Damage, +0.35 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:potato_cannon"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fe_bo_53": {
+    "title": "Overclocked Gadgets: Mastery Aspect (+0.35 Ranged Damage, +1.4% Move Speed)",
+    "description": "Mythic Specialization Wing: Grants +0.35 Ranged Damage, +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:precision_mechanism"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fe_bo_54": {
+    "title": "TRANSCENDENT CROWN: Overclocked Gadgets Paragon (+5.6% Gadget & On-Foot Dmg [Transcendent Crown], +0.35 Melee Damage, +0.35 Ranged Damage, +1.4% Move Speed)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +5.6% Gadget & On-Foot Dmg [Transcendent Crown], +0.35 Melee Damage, +0.35 Ranged Damage, +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_bo_trans",
+          "lock_command": "tag @s remove fe_bo_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "fe_nv_39": {
+    "title": "Aero & Naval Fleet: Mythic Refinement (+0.5 Armor)",
+    "description": "Grants +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_40": {
+    "title": "Aero & Naval Fleet: Mythic Technique (+0.25 Luck)",
+    "description": "Grants +0.25 Luck.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_41": {
+    "title": "Aero & Naval Fleet: Mythic Refinement (+0.5 Armor)",
+    "description": "Grants +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_42": {
+    "title": "Aero & Naval Fleet: Mythic Rank 19 (+1.5% Aero & Naval Defense/Dmg [Rank 19/24], +0.5 Armor)",
+    "description": "Grants +1.5% Aero & Naval Defense/Dmg [Rank 19/24], +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r19",
+          "lock_command": "tag @s remove fe_nv_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_43": {
+    "title": "Aero & Naval Fleet: Mythic Discipline (+0.18 Block Reach)",
+    "description": "Grants +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_44": {
+    "title": "Aero & Naval Fleet: Mythic Refinement (+0.5 Armor)",
+    "description": "Mythic Branch Node: Grants +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fe_nv_45": {
+    "title": "Aero & Naval Fleet: Mythic Specialization (+0.18 Block Reach)",
+    "description": "Mythic Branch Node: Grants +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fe_nv_46": {
+    "title": "MYTHIC CONVERGENCE: Aero & Naval Fleet Rank 20 (+1.5% Aero & Naval Defense/Dmg [Rank 20/24], +0.5 Armor, +0.25 Luck)",
+    "description": "Mythic Convergence Milestone: Grants +1.5% Aero & Naval Defense/Dmg [Rank 20/24], +0.5 Armor, +0.25 Luck.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r20",
+          "lock_command": "tag @s remove fe_nv_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fe_nv_47": {
+    "title": "Aero & Naval Fleet: Mythic Refinement (+1.5% Aero & Naval Defense/Dmg [Rank 21/24], +0.5 Armor)",
+    "description": "Grants +1.5% Aero & Naval Defense/Dmg [Rank 21/24], +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r21",
+          "lock_command": "tag @s remove fe_nv_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_48": {
+    "title": "Aero & Naval Fleet: Mythic Technique (+0.25 Luck)",
+    "description": "Grants +0.25 Luck.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_49": {
+    "title": "Aero & Naval Fleet: Mythic Discipline (+1.5% Aero & Naval Defense/Dmg [Rank 22/24], +0.18 Block Reach)",
+    "description": "Grants +1.5% Aero & Naval Defense/Dmg [Rank 22/24], +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r22",
+          "lock_command": "tag @s remove fe_nv_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_50": {
+    "title": "Aero & Naval Fleet: Mythic Refinement (+1.5% Aero & Naval Defense/Dmg [Rank 23/24], +0.5 Armor)",
+    "description": "Grants +1.5% Aero & Naval Defense/Dmg [Rank 23/24], +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r23",
+          "lock_command": "tag @s remove fe_nv_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_51": {
+    "title": "Aero & Naval Fleet: Mythic Specialization (+1.5% Aero & Naval Defense/Dmg [Rank 24/24], +0.18 Block Reach)",
+    "description": "Grants +1.5% Aero & Naval Defense/Dmg [Rank 24/24], +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_r24",
+          "lock_command": "tag @s remove fe_nv_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_nv_52": {
+    "title": "Aero & Naval Fleet: Fury Aspect (+0.5 Armor, +0.25 Luck)",
+    "description": "Mythic Specialization Wing: Grants +0.5 Armor, +0.25 Luck.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fe_nv_53": {
+    "title": "Aero & Naval Fleet: Mastery Aspect (+0.25 Luck, +0.18 Block Reach)",
+    "description": "Mythic Specialization Wing: Grants +0.25 Luck, +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:brass_ingot"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fe_nv_54": {
+    "title": "TRANSCENDENT CROWN: Aero & Naval Fleet Paragon (+6% Aero & Naval Defense/Dmg [Transcendent Crown], +0.5 Armor, +0.25 Luck, +0.18 Block Reach)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +6% Aero & Naval Defense/Dmg [Transcendent Crown], +0.5 Armor, +0.25 Luck, +0.18 Block Reach.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_nv_trans",
+          "lock_command": "tag @s remove fe_nv_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:player.block_interaction_range",
+          "value": 0.18,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "fe_tp_39": {
+    "title": "Mech Saws & Drills: Mythic Refinement (+0.5 Armor)",
+    "description": "Grants +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_saw"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_40": {
+    "title": "Mech Saws & Drills: Mythic Technique (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_41": {
+    "title": "Mech Saws & Drills: Mythic Refinement (+0.5 Armor)",
+    "description": "Grants +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_saw"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_42": {
+    "title": "Mech Saws & Drills: Mythic Rank 19 (+1.6% Mech Saw & Drill Dmg [Rank 19/24], +0.5 Armor)",
+    "description": "Grants +1.6% Mech Saw & Drill Dmg [Rank 19/24], +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_saw"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r19",
+          "lock_command": "tag @s remove fe_tp_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_43": {
+    "title": "Mech Saws & Drills: Mythic Discipline (+3% Mining Speed)",
+    "description": "Grants +3% Mining Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_tp_44": {
+    "title": "Mech Saws & Drills: Mythic Refinement (+0.5 Armor)",
+    "description": "Mythic Branch Node: Grants +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_saw"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fe_tp_45": {
+    "title": "Mech Saws & Drills: Mythic Specialization (+3% Mining Speed)",
+    "description": "Mythic Branch Node: Grants +3% Mining Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fe_tp_46": {
+    "title": "MYTHIC CONVERGENCE: Mech Saws & Drills Rank 20 (+1.6% Mech Saw & Drill Dmg [Rank 20/24], +0.5 Armor, +1.8 Max HP)",
+    "description": "Mythic Convergence Milestone: Grants +1.6% Mech Saw & Drill Dmg [Rank 20/24], +0.5 Armor, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r20",
+          "lock_command": "tag @s remove fe_tp_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fe_tp_47": {
+    "title": "Mech Saws & Drills: Mythic Refinement (+1.6% Mech Saw & Drill Dmg [Rank 21/24], +0.5 Armor)",
+    "description": "Grants +1.6% Mech Saw & Drill Dmg [Rank 21/24], +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_saw"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r21",
+          "lock_command": "tag @s remove fe_tp_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_48": {
+    "title": "Mech Saws & Drills: Mythic Technique (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_49": {
+    "title": "Mech Saws & Drills: Mythic Discipline (+1.6% Mech Saw & Drill Dmg [Rank 22/24], +3% Mining Speed)",
+    "description": "Grants +1.6% Mech Saw & Drill Dmg [Rank 22/24], +3% Mining Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r22",
+          "lock_command": "tag @s remove fe_tp_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_tp_50": {
+    "title": "Mech Saws & Drills: Mythic Refinement (+1.6% Mech Saw & Drill Dmg [Rank 23/24], +0.5 Armor)",
+    "description": "Grants +1.6% Mech Saw & Drill Dmg [Rank 23/24], +0.5 Armor.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_saw"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r23",
+          "lock_command": "tag @s remove fe_tp_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fe_tp_51": {
+    "title": "Mech Saws & Drills: Mythic Specialization (+1.6% Mech Saw & Drill Dmg [Rank 24/24], +3% Mining Speed)",
+    "description": "Grants +1.6% Mech Saw & Drill Dmg [Rank 24/24], +3% Mining Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_r24",
+          "lock_command": "tag @s remove fe_tp_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fe_tp_52": {
+    "title": "Mech Saws & Drills: Fury Aspect (+0.5 Armor, +1.8 Max HP)",
+    "description": "Mythic Specialization Wing: Grants +0.5 Armor, +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_saw"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fe_tp_53": {
+    "title": "Mech Saws & Drills: Mastery Aspect (+1.8 Max HP, +3% Mining Speed)",
+    "description": "Mythic Specialization Wing: Grants +1.8 Max HP, +3% Mining Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "create:mechanical_drill"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fe_tp_54": {
+    "title": "TRANSCENDENT CROWN: Mech Saws & Drills Paragon (+6.4% Mech Saw & Drill Dmg [Transcendent Crown], +0.5 Armor, +1.8 Max HP, +3% Mining Speed)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +6.4% Mech Saw & Drill Dmg [Transcendent Crown], +0.5 Armor, +1.8 Max HP, +3% Mining Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fe_tp_trans",
+          "lock_command": "tag @s remove fe_tp_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.56
+  }
+}

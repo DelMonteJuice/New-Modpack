@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "LBR",
+    "CMC"
+  ],
+  "key": {
+    "C": {
+      "item": "kubejs:crimson_shard"
+    },
+    "T": {
+      "item": "kubejs:dread_sigil"
+    },
+    "M": {
+      "item": "kubejs:dread_sigil"
+    },
+    "L": {
+      "item": "minecraft:golden_apple"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "R": {
+      "item": "minecraft:golden_carrot"
+    }
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "rpg_pack:iron_stomach": 1
+        }
+      }
+    }
+  }
+}

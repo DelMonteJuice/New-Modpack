@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"somakespells:last_mourning"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"too_many_bows:arcane_bow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"too_many_bows:celestial_limb"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

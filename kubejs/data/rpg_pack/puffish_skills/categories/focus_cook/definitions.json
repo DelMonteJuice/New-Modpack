@@ -1,0 +1,6806 @@
+{
+  "fc_gb_0": {
+    "title": "PATH: Plated Feasts \u2014 Grand Host (+4.5% Feast Dur, +1.32 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r1",
+          "lock_command": "tag @s remove fc_gb_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.32,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fc_gb_1": {
+    "title": "Plated Feasts: Basics (+4.5% Feast Dur, +1.6% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r2",
+          "lock_command": "tag @s remove fc_gb_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.016,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_2": {
+    "title": "Plated Feasts: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_3": {
+    "title": "Plated Feasts: Basics (+4.5% Feast Dur, +1.6% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r3",
+          "lock_command": "tag @s remove fc_gb_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.016,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_4": {
+    "title": "Plated Feasts: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_5": {
+    "title": "Plated Feasts: Basics (+4.5% Feast Dur, +1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r4",
+          "lock_command": "tag @s remove fc_gb_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_6": {
+    "title": "Plated Feasts: Basics (+1.6% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.016,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_7": {
+    "title": "Plated Feasts: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_8": {
+    "title": "Plated Feasts: Basics (+1.6% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.016,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_9": {
+    "title": "MID-MASTERY: Party Banquet (Shares Raid Feast buffs w/ teammates in 28m!) [+1.54 Max HP, +2.1% Healing]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:cooking_pot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_mid",
+          "lock_command": "tag @s remove fc_gb_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.54,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0208,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fc_gb_10": {
+    "title": "Plated Feasts: Mastery (+4.5% Feast Dur, +1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r5",
+          "lock_command": "tag @s remove fc_gb_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_11": {
+    "title": "Plated Feasts: Mastery (+1.8% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0184,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_12": {
+    "title": "Plated Feasts: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_13": {
+    "title": "Plated Feasts: Mastery (+4.5% Feast Dur, +1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r6",
+          "lock_command": "tag @s remove fc_gb_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_14": {
+    "title": "Plated Feasts: Mastery (+1.8% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0184,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_15": {
+    "title": "Plated Feasts: Mastery (+4.5% Feast Dur, +1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r7",
+          "lock_command": "tag @s remove fc_gb_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_16": {
+    "title": "Plated Feasts: Mastery (+1.8% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0184,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_17": {
+    "title": "Plated Feasts: Mastery (+4.5% Feast Dur, +1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r8",
+          "lock_command": "tag @s remove fc_gb_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_18": {
+    "title": "VETERAN: Generous Table (Party Banquet also heals 3 HP!) [+1.71 Max HP, +2.3% Healing, +2.0% Heal Rec]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:stuffed_pumpkin_block"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_vet",
+          "lock_command": "tag @s remove fc_gb_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.705,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fc_gb_19": {
+    "title": "Plated Feasts: Veteran (+4.5% Feast Dur, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r9",
+          "lock_command": "tag @s remove fc_gb_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_20": {
+    "title": "Plated Feasts: Veteran (+2.1% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0208,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_21": {
+    "title": "Plated Feasts: Veteran (+1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_22": {
+    "title": "Plated Feasts: Veteran (+4.5% Feast Dur, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r10",
+          "lock_command": "tag @s remove fc_gb_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_23": {
+    "title": "Plated Feasts: Veteran (+2.1% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0208,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_24": {
+    "title": "Plated Feasts: Veteran (+4.5% Feast Dur, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r11",
+          "lock_command": "tag @s remove fc_gb_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_25": {
+    "title": "Plated Feasts: Veteran (+4.5% Feast Dur, +2.1% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r12",
+          "lock_command": "tag @s remove fc_gb_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0208,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_26": {
+    "title": "Plated Feasts: Veteran (+4.5% Feast Dur, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r13",
+          "lock_command": "tag @s remove fc_gb_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_27": {
+    "title": "ASCENDANT: Royal Feast (Party Banquet grants Resistance II + 5 HP Heal!) [+1.93 Max HP, +2.6% Healing, +2.3% Heal Rec]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_asc",
+          "lock_command": "tag @s remove fc_gb_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.925,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0256,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0232,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fc_gb_28": {
+    "title": "Plated Feasts: Grandmastery (+4.5% Feast Dur, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r14",
+          "lock_command": "tag @s remove fc_gb_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_29": {
+    "title": "Plated Feasts: Grandmastery (+2.3% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_30": {
+    "title": "Plated Feasts: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_31": {
+    "title": "Plated Feasts: Grandmastery (+4.5% Feast Dur, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r15",
+          "lock_command": "tag @s remove fc_gb_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_32": {
+    "title": "Plated Feasts: Grandmastery (+2.3% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0232,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_33": {
+    "title": "Plated Feasts: Grandmastery (+4.5% Feast Dur, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r16",
+          "lock_command": "tag @s remove fc_gb_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_34": {
+    "title": "Plated Feasts: Grandmastery (+2.3% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_35": {
+    "title": "Plated Feasts: Grandmastery (+4.5% Feast Dur, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r17",
+          "lock_command": "tag @s remove fc_gb_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_36": {
+    "title": "Plated Feasts: Grandmastery (+4.5% Feast Dur, +2.3% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r18",
+          "lock_command": "tag @s remove fc_gb_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_37": {
+    "title": "Plated Feasts: Grandmastery (+2.3% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0232,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_38": {
+    "title": "APEX CROWN: Banquet Sovereign (+1 Feast Tier, 8 HP Party Heal & +81% Duration!) (+2.42 Max HP, +3.2% Healing, +3.0% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_apex",
+          "lock_command": "tag @s remove fc_gb_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.42,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.032,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0304,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fc_bc_0": {
+    "title": "PATH: Knives & Skillets \u2014 Crimson Butcher (+4.5% Knife/Skillet Dmg, +0.54 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:netherite_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r1",
+          "lock_command": "tag @s remove fc_bc_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.54,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fc_bc_1": {
+    "title": "Knives & Skillets: Basics (+4.5% Knife/Skillet Dmg, +1.5% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r2",
+          "lock_command": "tag @s remove fc_bc_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_2": {
+    "title": "Knives & Skillets: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_3": {
+    "title": "Knives & Skillets: Basics (+4.5% Knife/Skillet Dmg, +1.5% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r3",
+          "lock_command": "tag @s remove fc_bc_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_4": {
+    "title": "Knives & Skillets: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_5": {
+    "title": "Knives & Skillets: Basics (+4.5% Knife/Skillet Dmg, +0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r4",
+          "lock_command": "tag @s remove fc_bc_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_6": {
+    "title": "Knives & Skillets: Basics (+1.5% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_7": {
+    "title": "Knives & Skillets: Basics (+0.45 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_8": {
+    "title": "Knives & Skillets: Basics (+0.5% Lifesteal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.005,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_9": {
+    "title": "MID-MASTERY: Tenderize (2.8m AoE Cleave + Weakness II + +12% Dmg!) [+0.63 Melee, +1.9% Atk Spd]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_mid",
+          "lock_command": "tag @s remove fc_bc_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.63,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.0195,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fc_bc_10": {
+    "title": "Knives & Skillets: Mastery (+4.5% Knife/Skillet Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r5",
+          "lock_command": "tag @s remove fc_bc_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_11": {
+    "title": "Knives & Skillets: Mastery (+1.7% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.0172,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_12": {
+    "title": "Knives & Skillets: Mastery (+0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_13": {
+    "title": "Knives & Skillets: Mastery (+4.5% Knife/Skillet Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r6",
+          "lock_command": "tag @s remove fc_bc_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_14": {
+    "title": "Knives & Skillets: Mastery (+0.6% Lifesteal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.0057,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_15": {
+    "title": "Knives & Skillets: Mastery (+4.5% Knife/Skillet Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r7",
+          "lock_command": "tag @s remove fc_bc_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_16": {
+    "title": "Knives & Skillets: Mastery (+1.7% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.0172,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_17": {
+    "title": "Knives & Skillets: Mastery (+4.5% Knife/Skillet Dmg, +0.52 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r8",
+          "lock_command": "tag @s remove fc_bc_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_18": {
+    "title": "VETERAN: Searing Skillet (3.1m Cleave + +18% Dmg + 1.5 HP Siphon!) [+0.7 Melee, +2.2% Atk Spd, +0.6% Lifesteal]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:diamond_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_vet",
+          "lock_command": "tag @s remove fc_bc_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6975,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.0217,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.0063,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fc_bc_19": {
+    "title": "Knives & Skillets: Veteran (+4.5% Knife/Skillet Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r9",
+          "lock_command": "tag @s remove fc_bc_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_20": {
+    "title": "Knives & Skillets: Veteran (+1.9% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.0195,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_21": {
+    "title": "Knives & Skillets: Veteran (+0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_22": {
+    "title": "Knives & Skillets: Veteran (+4.5% Knife/Skillet Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r10",
+          "lock_command": "tag @s remove fc_bc_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_23": {
+    "title": "Knives & Skillets: Veteran (+0.7% Lifesteal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.0065,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_24": {
+    "title": "Knives & Skillets: Veteran (+4.5% Knife/Skillet Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r11",
+          "lock_command": "tag @s remove fc_bc_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_25": {
+    "title": "Knives & Skillets: Veteran (+4.5% Knife/Skillet Dmg, +1.9% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r12",
+          "lock_command": "tag @s remove fc_bc_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.0195,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_26": {
+    "title": "Knives & Skillets: Veteran (+4.5% Knife/Skillet Dmg, +0.59 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r13",
+          "lock_command": "tag @s remove fc_bc_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_27": {
+    "title": "ASCENDANT: Cleaver Mastery (3.4m Cleave + +24% Dmg + 2 HP Siphon!) [+0.79 Melee, +2.4% Atk Spd, +0.7% Lifesteal]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:redstone_block"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_asc",
+          "lock_command": "tag @s remove fc_bc_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.7875,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.024,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.0072,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fc_bc_28": {
+    "title": "Knives & Skillets: Grandmastery (+4.5% Knife/Skillet Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r14",
+          "lock_command": "tag @s remove fc_bc_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_29": {
+    "title": "Knives & Skillets: Grandmastery (+2.2% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.0217,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_30": {
+    "title": "Knives & Skillets: Grandmastery (+0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_31": {
+    "title": "Knives & Skillets: Grandmastery (+4.5% Knife/Skillet Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r15",
+          "lock_command": "tag @s remove fc_bc_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_32": {
+    "title": "Knives & Skillets: Grandmastery (+0.7% Lifesteal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.0072,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_33": {
+    "title": "Knives & Skillets: Grandmastery (+4.5% Knife/Skillet Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r16",
+          "lock_command": "tag @s remove fc_bc_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_34": {
+    "title": "Knives & Skillets: Grandmastery (+2.2% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.0217,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_35": {
+    "title": "Knives & Skillets: Grandmastery (+4.5% Knife/Skillet Dmg, +0.65 Melee)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r17",
+          "lock_command": "tag @s remove fc_bc_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_36": {
+    "title": "Knives & Skillets: Grandmastery (+4.5% Knife/Skillet Dmg, +2.2% Atk Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r18",
+          "lock_command": "tag @s remove fc_bc_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.0217,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_37": {
+    "title": "Knives & Skillets: Grandmastery (+0.7% Lifesteal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:iron_knife"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.0072,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_38": {
+    "title": "APEX CROWN: Crimson Butcher (3.4m 40% Cleave, 3.5 HP Siphon & +105% Mastery!) (+24% Extra Knife/Skillet Dmg [105.0% Total] + +0.99 Melee, +3.0% Atk Spd, +0.9% Lifesteal)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_apex",
+          "lock_command": "tag @s remove fc_bc_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.99,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.0095,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fc_gg_0": {
+    "title": "PATH: Hearty Meals \u2014 Gourmet Master (+4.5% Meal Dur, +1.32 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:beef_stew"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r1",
+          "lock_command": "tag @s remove fc_gg_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.32,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fc_gg_1": {
+    "title": "Hearty Meals: Basics (+4.5% Meal Dur, +0.22 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r2",
+          "lock_command": "tag @s remove fc_gg_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.22,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_2": {
+    "title": "Hearty Meals: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_3": {
+    "title": "Hearty Meals: Basics (+4.5% Meal Dur, +0.22 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r3",
+          "lock_command": "tag @s remove fc_gg_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.22,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_4": {
+    "title": "Hearty Meals: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_5": {
+    "title": "Hearty Meals: Basics (+4.5% Meal Dur, +1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r4",
+          "lock_command": "tag @s remove fc_gg_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_6": {
+    "title": "Hearty Meals: Basics (+0.22 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.22,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_7": {
+    "title": "Hearty Meals: Basics (+1.1 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.1,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_8": {
+    "title": "Hearty Meals: Basics (+1.2% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.012,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gg_9": {
+    "title": "MID-MASTERY: Hearty Appetite (Speed II + Saturation + +35% Meal XP!) [+1.54 Max HP, +0.29 Luck]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_mid",
+          "lock_command": "tag @s remove fc_gg_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.54,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.286,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fc_gg_10": {
+    "title": "Hearty Meals: Mastery (+4.5% Meal Dur, +1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r5",
+          "lock_command": "tag @s remove fc_gg_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_11": {
+    "title": "Hearty Meals: Mastery (+0.25 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.253,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_12": {
+    "title": "Hearty Meals: Mastery (+1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_13": {
+    "title": "Hearty Meals: Mastery (+4.5% Meal Dur, +1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r6",
+          "lock_command": "tag @s remove fc_gg_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_14": {
+    "title": "Hearty Meals: Mastery (+1.4% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0138,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gg_15": {
+    "title": "Hearty Meals: Mastery (+4.5% Meal Dur, +1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r7",
+          "lock_command": "tag @s remove fc_gg_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_16": {
+    "title": "Hearty Meals: Mastery (+0.25 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.253,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_17": {
+    "title": "Hearty Meals: Mastery (+4.5% Meal Dur, +1.26 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r8",
+          "lock_command": "tag @s remove fc_gg_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.265,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_18": {
+    "title": "VETERAN: Chef's Reserve (Haste I + Speed II + +50% Meal XP!) [+1.71 Max HP, +0.32 Luck, +1.5% Move Spd]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_vet",
+          "lock_command": "tag @s remove fc_gg_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.705,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.319,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fc_gg_19": {
+    "title": "Hearty Meals: Veteran (+4.5% Meal Dur, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r9",
+          "lock_command": "tag @s remove fc_gg_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_20": {
+    "title": "Hearty Meals: Veteran (+0.29 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.286,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_21": {
+    "title": "Hearty Meals: Veteran (+1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_22": {
+    "title": "Hearty Meals: Veteran (+4.5% Meal Dur, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r10",
+          "lock_command": "tag @s remove fc_gg_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_23": {
+    "title": "Hearty Meals: Veteran (+1.6% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0156,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gg_24": {
+    "title": "Hearty Meals: Veteran (+4.5% Meal Dur, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r11",
+          "lock_command": "tag @s remove fc_gg_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_25": {
+    "title": "Hearty Meals: Veteran (+4.5% Meal Dur, +0.29 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r12",
+          "lock_command": "tag @s remove fc_gg_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.286,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_26": {
+    "title": "Hearty Meals: Veteran (+4.5% Meal Dur, +1.43 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r13",
+          "lock_command": "tag @s remove fc_gg_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.43,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_27": {
+    "title": "ASCENDANT: Gourmet Vitality (Haste II + Strength I + +65% Meal XP!) [+1.93 Max HP, +0.35 Luck, +1.7% Move Spd]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_asc",
+          "lock_command": "tag @s remove fc_gg_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.925,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.352,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fc_gg_28": {
+    "title": "Hearty Meals: Grandmastery (+4.5% Meal Dur, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r14",
+          "lock_command": "tag @s remove fc_gg_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_29": {
+    "title": "Hearty Meals: Grandmastery (+0.32 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.319,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_30": {
+    "title": "Hearty Meals: Grandmastery (+1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_31": {
+    "title": "Hearty Meals: Grandmastery (+4.5% Meal Dur, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r15",
+          "lock_command": "tag @s remove fc_gg_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_32": {
+    "title": "Hearty Meals: Grandmastery (+1.7% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gg_33": {
+    "title": "Hearty Meals: Grandmastery (+4.5% Meal Dur, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r16",
+          "lock_command": "tag @s remove fc_gg_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_34": {
+    "title": "Hearty Meals: Grandmastery (+0.32 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.319,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_35": {
+    "title": "Hearty Meals: Grandmastery (+4.5% Meal Dur, +1.59 Max HP)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r17",
+          "lock_command": "tag @s remove fc_gg_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.595,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_36": {
+    "title": "Hearty Meals: Grandmastery (+4.5% Meal Dur, +0.32 Luck)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r18",
+          "lock_command": "tag @s remove fc_gg_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.319,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_37": {
+    "title": "Hearty Meals: Grandmastery (+1.7% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gg_38": {
+    "title": "APEX CROWN: Michelin Sovereign (Absorption III, Strength II & +85% Meal XP!) (+2.42 Max HP, +0.44 Luck, +2.3% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_apex",
+          "lock_command": "tag @s remove fc_gg_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.42,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.44,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0228,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fc_al_0": {
+    "title": "PATH: Alchemical Brewmaster \u2014 Elixir Savant (+4.5% Elixir Dur, +1.9% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:brewing_stand"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r1",
+          "lock_command": "tag @s remove fc_al_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0192,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fc_al_1": {
+    "title": "Alchemical Brewmaster: Basics (+4.5% Elixir Dur, +1.6% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r2",
+          "lock_command": "tag @s remove fc_al_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.016,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_2": {
+    "title": "Alchemical Brewmaster: Basics (+1.6% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.016,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_3": {
+    "title": "Alchemical Brewmaster: Basics (+4.5% Elixir Dur, +1.6% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r3",
+          "lock_command": "tag @s remove fc_al_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.016,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_4": {
+    "title": "Alchemical Brewmaster: Basics (+1.6% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.016,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_5": {
+    "title": "Alchemical Brewmaster: Basics (+4.5% Elixir Dur, +1.6% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r4",
+          "lock_command": "tag @s remove fc_al_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.016,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_6": {
+    "title": "Alchemical Brewmaster: Basics (+1.6% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.016,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_7": {
+    "title": "Alchemical Brewmaster: Basics (+1.6% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.016,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_8": {
+    "title": "Alchemical Brewmaster: Basics (+1.2% Spell Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.012,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_9": {
+    "title": "MID-MASTERY: Elixir Craft (Drinks grant Absorption II, Haste II & Cleanse!) [+2.2% Heal Rec, +2.1% Healing]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_mid",
+          "lock_command": "tag @s remove fc_al_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0224,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0208,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fc_al_10": {
+    "title": "Alchemical Brewmaster: Mastery (+4.5% Elixir Dur, +1.8% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r5",
+          "lock_command": "tag @s remove fc_al_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0184,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_11": {
+    "title": "Alchemical Brewmaster: Mastery (+1.8% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0184,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_12": {
+    "title": "Alchemical Brewmaster: Mastery (+1.8% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0184,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_13": {
+    "title": "Alchemical Brewmaster: Mastery (+4.5% Elixir Dur, +1.8% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r6",
+          "lock_command": "tag @s remove fc_al_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0184,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_14": {
+    "title": "Alchemical Brewmaster: Mastery (+1.4% Spell Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.0138,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_15": {
+    "title": "Alchemical Brewmaster: Mastery (+4.5% Elixir Dur, +1.8% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r7",
+          "lock_command": "tag @s remove fc_al_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0184,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_16": {
+    "title": "Alchemical Brewmaster: Mastery (+1.8% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0184,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_17": {
+    "title": "Alchemical Brewmaster: Mastery (+4.5% Elixir Dur, +1.8% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r8",
+          "lock_command": "tag @s remove fc_al_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0184,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_18": {
+    "title": "VETERAN: Distilled Tonic (Shares Speed I to teammates in 20m!) [+2.5% Heal Rec, +2.3% Healing, +1.5% Spell Res]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_vet",
+          "lock_command": "tag @s remove fc_al_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0248,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fc_al_19": {
+    "title": "Alchemical Brewmaster: Veteran (+4.5% Elixir Dur, +2.1% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r9",
+          "lock_command": "tag @s remove fc_al_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0208,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_20": {
+    "title": "Alchemical Brewmaster: Veteran (+2.1% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0208,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_21": {
+    "title": "Alchemical Brewmaster: Veteran (+2.1% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0208,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_22": {
+    "title": "Alchemical Brewmaster: Veteran (+4.5% Elixir Dur, +2.1% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r10",
+          "lock_command": "tag @s remove fc_al_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0208,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_23": {
+    "title": "Alchemical Brewmaster: Veteran (+1.6% Spell Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.0156,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_24": {
+    "title": "Alchemical Brewmaster: Veteran (+4.5% Elixir Dur, +2.1% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r11",
+          "lock_command": "tag @s remove fc_al_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0208,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_25": {
+    "title": "Alchemical Brewmaster: Veteran (+4.5% Elixir Dur, +2.1% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r12",
+          "lock_command": "tag @s remove fc_al_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0208,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_26": {
+    "title": "Alchemical Brewmaster: Veteran (+4.5% Elixir Dur, +2.1% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r13",
+          "lock_command": "tag @s remove fc_al_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0208,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_27": {
+    "title": "ASCENDANT: Alchemical Splash (Shares Speed II & Resistance I in 20m!) [+2.8% Heal Rec, +2.6% Healing, +1.7% Spell Res]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:dragon_breath"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_asc",
+          "lock_command": "tag @s remove fc_al_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.028,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0256,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fc_al_28": {
+    "title": "Alchemical Brewmaster: Grandmastery (+4.5% Elixir Dur, +2.3% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r14",
+          "lock_command": "tag @s remove fc_al_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0232,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_29": {
+    "title": "Alchemical Brewmaster: Grandmastery (+2.3% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_30": {
+    "title": "Alchemical Brewmaster: Grandmastery (+2.3% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0232,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_31": {
+    "title": "Alchemical Brewmaster: Grandmastery (+4.5% Elixir Dur, +2.3% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r15",
+          "lock_command": "tag @s remove fc_al_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0232,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_32": {
+    "title": "Alchemical Brewmaster: Grandmastery (+1.7% Spell Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_33": {
+    "title": "Alchemical Brewmaster: Grandmastery (+4.5% Elixir Dur, +2.3% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r16",
+          "lock_command": "tag @s remove fc_al_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0232,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_34": {
+    "title": "Alchemical Brewmaster: Grandmastery (+2.3% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_35": {
+    "title": "Alchemical Brewmaster: Grandmastery (+4.5% Elixir Dur, +2.3% Heal Rec)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r17",
+          "lock_command": "tag @s remove fc_al_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0232,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_36": {
+    "title": "Alchemical Brewmaster: Grandmastery (+4.5% Elixir Dur, +2.3% Healing)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r18",
+          "lock_command": "tag @s remove fc_al_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.0232,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_37": {
+    "title": "Alchemical Brewmaster: Grandmastery (+1.7% Spell Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_38": {
+    "title": "APEX CROWN: Grand Alchemist (Absorption III, Strength II, Res II & 6 HP Ally Heal!) (+3.5% Heal Rec, +3.2% Healing, +2.3% Spell Res)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_apex",
+          "lock_command": "tag @s remove fc_al_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.0352,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.032,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.0228,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fc_al_39": {
+    "title": "Alchemical Brewmaster: Mythic Refinement (+2.2% Healing Power)",
+    "description": "Grants +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:brewing_stand"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_40": {
+    "title": "Alchemical Brewmaster: Mythic Technique (+2% Healing Received)",
+    "description": "Grants +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_41": {
+    "title": "Alchemical Brewmaster: Mythic Refinement (+2.2% Healing Power)",
+    "description": "Grants +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:brewing_stand"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_42": {
+    "title": "Alchemical Brewmaster: Mythic Rank 19 (+1.75% Brew & Elixir Power [Rank 19/24], +2.2% Healing Power)",
+    "description": "Grants +1.75% Brew & Elixir Power [Rank 19/24], +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:brewing_stand"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r19",
+          "lock_command": "tag @s remove fc_al_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_43": {
+    "title": "Alchemical Brewmaster: Mythic Discipline (+2.2% Spell Resist)",
+    "description": "Grants +2.2% Spell Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_44": {
+    "title": "Alchemical Brewmaster: Mythic Refinement (+2.2% Healing Power)",
+    "description": "Mythic Branch Node: Grants +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:brewing_stand"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fc_al_45": {
+    "title": "Alchemical Brewmaster: Mythic Specialization (+2.2% Spell Resist)",
+    "description": "Mythic Branch Node: Grants +2.2% Spell Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fc_al_46": {
+    "title": "MYTHIC CONVERGENCE: Alchemical Brewmaster Rank 20 (+1.75% Brew & Elixir Power [Rank 20/24], +2.2% Healing Power, +2% Healing Received)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Brew & Elixir Power [Rank 20/24], +2.2% Healing Power, +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r20",
+          "lock_command": "tag @s remove fc_al_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fc_al_47": {
+    "title": "Alchemical Brewmaster: Mythic Refinement (+1.75% Brew & Elixir Power [Rank 21/24], +2.2% Healing Power)",
+    "description": "Grants +1.75% Brew & Elixir Power [Rank 21/24], +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:brewing_stand"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r21",
+          "lock_command": "tag @s remove fc_al_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_48": {
+    "title": "Alchemical Brewmaster: Mythic Technique (+2% Healing Received)",
+    "description": "Grants +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_al_49": {
+    "title": "Alchemical Brewmaster: Mythic Discipline (+1.75% Brew & Elixir Power [Rank 22/24], +2.2% Spell Resist)",
+    "description": "Grants +1.75% Brew & Elixir Power [Rank 22/24], +2.2% Spell Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r22",
+          "lock_command": "tag @s remove fc_al_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_50": {
+    "title": "Alchemical Brewmaster: Mythic Refinement (+1.75% Brew & Elixir Power [Rank 23/24], +2.2% Healing Power)",
+    "description": "Grants +1.75% Brew & Elixir Power [Rank 23/24], +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:brewing_stand"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r23",
+          "lock_command": "tag @s remove fc_al_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_51": {
+    "title": "Alchemical Brewmaster: Mythic Specialization (+1.75% Brew & Elixir Power [Rank 24/24], +2.2% Spell Resist)",
+    "description": "Grants +1.75% Brew & Elixir Power [Rank 24/24], +2.2% Spell Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_r24",
+          "lock_command": "tag @s remove fc_al_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_al_52": {
+    "title": "Alchemical Brewmaster: Fury Aspect (+2.2% Healing Power, +2% Healing Received)",
+    "description": "Mythic Specialization Wing: Grants +2.2% Healing Power, +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:brewing_stand"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fc_al_53": {
+    "title": "Alchemical Brewmaster: Mastery Aspect (+2% Healing Received, +2.2% Spell Resist)",
+    "description": "Mythic Specialization Wing: Grants +2% Healing Received, +2.2% Spell Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fc_al_54": {
+    "title": "TRANSCENDENT CROWN: Alchemical Brewmaster Paragon (+7% Brew & Elixir Power [Transcendent Crown], +2.2% Healing Power, +2% Healing Received, +2.2% Spell Resist)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Brew & Elixir Power [Transcendent Crown], +2.2% Healing Power, +2% Healing Received, +2.2% Spell Resist.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_al_trans",
+          "lock_command": "tag @s remove fc_al_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "irons_spellbooks:spell_resist",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "fc_bc_39": {
+    "title": "Knives & Skillets: Mythic Refinement (+0.38 Melee Damage)",
+    "description": "Grants +0.38 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:netherite_knife"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_40": {
+    "title": "Knives & Skillets: Mythic Technique (+1.4% Attack Speed)",
+    "description": "Grants +1.4% Attack Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_41": {
+    "title": "Knives & Skillets: Mythic Refinement (+0.38 Melee Damage)",
+    "description": "Grants +0.38 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:netherite_knife"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_42": {
+    "title": "Knives & Skillets: Mythic Rank 19 (+1.75% Knife & Skillet Dmg [Rank 19/24], +0.38 Melee Damage)",
+    "description": "Grants +1.75% Knife & Skillet Dmg [Rank 19/24], +0.38 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:netherite_knife"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r19",
+          "lock_command": "tag @s remove fc_bc_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_43": {
+    "title": "Knives & Skillets: Mythic Discipline (+0.5% Lifesteal)",
+    "description": "Grants +0.5% Lifesteal.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.005,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_44": {
+    "title": "Knives & Skillets: Mythic Refinement (+0.38 Melee Damage)",
+    "description": "Mythic Branch Node: Grants +0.38 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:netherite_knife"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fc_bc_45": {
+    "title": "Knives & Skillets: Mythic Specialization (+0.5% Lifesteal)",
+    "description": "Mythic Branch Node: Grants +0.5% Lifesteal.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.005,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fc_bc_46": {
+    "title": "MYTHIC CONVERGENCE: Knives & Skillets Rank 20 (+1.75% Knife & Skillet Dmg [Rank 20/24], +0.38 Melee Damage, +1.4% Attack Speed)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Knife & Skillet Dmg [Rank 20/24], +0.38 Melee Damage, +1.4% Attack Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r20",
+          "lock_command": "tag @s remove fc_bc_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fc_bc_47": {
+    "title": "Knives & Skillets: Mythic Refinement (+1.75% Knife & Skillet Dmg [Rank 21/24], +0.38 Melee Damage)",
+    "description": "Grants +1.75% Knife & Skillet Dmg [Rank 21/24], +0.38 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:netherite_knife"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r21",
+          "lock_command": "tag @s remove fc_bc_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_48": {
+    "title": "Knives & Skillets: Mythic Technique (+1.4% Attack Speed)",
+    "description": "Grants +1.4% Attack Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bc_49": {
+    "title": "Knives & Skillets: Mythic Discipline (+1.75% Knife & Skillet Dmg [Rank 22/24], +0.5% Lifesteal)",
+    "description": "Grants +1.75% Knife & Skillet Dmg [Rank 22/24], +0.5% Lifesteal.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r22",
+          "lock_command": "tag @s remove fc_bc_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.005,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_50": {
+    "title": "Knives & Skillets: Mythic Refinement (+1.75% Knife & Skillet Dmg [Rank 23/24], +0.38 Melee Damage)",
+    "description": "Grants +1.75% Knife & Skillet Dmg [Rank 23/24], +0.38 Melee Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:netherite_knife"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r23",
+          "lock_command": "tag @s remove fc_bc_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_51": {
+    "title": "Knives & Skillets: Mythic Specialization (+1.75% Knife & Skillet Dmg [Rank 24/24], +0.5% Lifesteal)",
+    "description": "Grants +1.75% Knife & Skillet Dmg [Rank 24/24], +0.5% Lifesteal.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_r24",
+          "lock_command": "tag @s remove fc_bc_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.005,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_bc_52": {
+    "title": "Knives & Skillets: Fury Aspect (+0.38 Melee Damage, +1.4% Attack Speed)",
+    "description": "Mythic Specialization Wing: Grants +0.38 Melee Damage, +1.4% Attack Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:netherite_knife"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fc_bc_53": {
+    "title": "Knives & Skillets: Mastery Aspect (+1.4% Attack Speed, +0.5% Lifesteal)",
+    "description": "Mythic Specialization Wing: Grants +1.4% Attack Speed, +0.5% Lifesteal.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.005,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fc_bc_54": {
+    "title": "TRANSCENDENT CROWN: Knives & Skillets Paragon (+7% Knife & Skillet Dmg [Transcendent Crown], +0.38 Melee Damage, +1.4% Attack Speed, +0.5% Lifesteal)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Knife & Skillet Dmg [Transcendent Crown], +0.38 Melee Damage, +1.4% Attack Speed, +0.5% Lifesteal.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_bc_trans",
+          "lock_command": "tag @s remove fc_bc_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:life_steal",
+          "value": 0.005,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "fc_gb_39": {
+    "title": "Plated Feasts: Mythic Refinement (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_40": {
+    "title": "Plated Feasts: Mythic Technique (+2.2% Healing Power)",
+    "description": "Grants +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_41": {
+    "title": "Plated Feasts: Mythic Refinement (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_42": {
+    "title": "Plated Feasts: Mythic Rank 19 (+1.75% Feast Buff Duration & Heal [Rank 19/24], +1.8 Max HP)",
+    "description": "Grants +1.75% Feast Buff Duration & Heal [Rank 19/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r19",
+          "lock_command": "tag @s remove fc_gb_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_43": {
+    "title": "Plated Feasts: Mythic Discipline (+2% Healing Received)",
+    "description": "Grants +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_44": {
+    "title": "Plated Feasts: Mythic Refinement (+1.8 Max HP)",
+    "description": "Mythic Branch Node: Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fc_gb_45": {
+    "title": "Plated Feasts: Mythic Specialization (+2% Healing Received)",
+    "description": "Mythic Branch Node: Grants +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fc_gb_46": {
+    "title": "MYTHIC CONVERGENCE: Plated Feasts Rank 20 (+1.75% Feast Buff Duration & Heal [Rank 20/24], +1.8 Max HP, +2.2% Healing Power)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Feast Buff Duration & Heal [Rank 20/24], +1.8 Max HP, +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r20",
+          "lock_command": "tag @s remove fc_gb_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fc_gb_47": {
+    "title": "Plated Feasts: Mythic Refinement (+1.75% Feast Buff Duration & Heal [Rank 21/24], +1.8 Max HP)",
+    "description": "Grants +1.75% Feast Buff Duration & Heal [Rank 21/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r21",
+          "lock_command": "tag @s remove fc_gb_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_48": {
+    "title": "Plated Feasts: Mythic Technique (+2.2% Healing Power)",
+    "description": "Grants +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gb_49": {
+    "title": "Plated Feasts: Mythic Discipline (+1.75% Feast Buff Duration & Heal [Rank 22/24], +2% Healing Received)",
+    "description": "Grants +1.75% Feast Buff Duration & Heal [Rank 22/24], +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r22",
+          "lock_command": "tag @s remove fc_gb_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_50": {
+    "title": "Plated Feasts: Mythic Refinement (+1.75% Feast Buff Duration & Heal [Rank 23/24], +1.8 Max HP)",
+    "description": "Grants +1.75% Feast Buff Duration & Heal [Rank 23/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r23",
+          "lock_command": "tag @s remove fc_gb_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_51": {
+    "title": "Plated Feasts: Mythic Specialization (+1.75% Feast Buff Duration & Heal [Rank 24/24], +2% Healing Received)",
+    "description": "Grants +1.75% Feast Buff Duration & Heal [Rank 24/24], +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_r24",
+          "lock_command": "tag @s remove fc_gb_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gb_52": {
+    "title": "Plated Feasts: Fury Aspect (+1.8 Max HP, +2.2% Healing Power)",
+    "description": "Mythic Specialization Wing: Grants +1.8 Max HP, +2.2% Healing Power.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fc_gb_53": {
+    "title": "Plated Feasts: Mastery Aspect (+2.2% Healing Power, +2% Healing Received)",
+    "description": "Mythic Specialization Wing: Grants +2.2% Healing Power, +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fc_gb_54": {
+    "title": "TRANSCENDENT CROWN: Plated Feasts Paragon (+7% Feast Buff Duration & Heal [Transcendent Crown], +1.8 Max HP, +2.2% Healing Power, +2% Healing Received)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Feast Buff Duration & Heal [Transcendent Crown], +1.8 Max HP, +2.2% Healing Power, +2% Healing Received.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gb_trans",
+          "lock_command": "tag @s remove fc_gb_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.022,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:healing_received",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "fc_gg_39": {
+    "title": "Hearty Meals: Mythic Refinement (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:beef_stew"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_40": {
+    "title": "Hearty Meals: Mythic Technique (+0.25 Luck)",
+    "description": "Grants +0.25 Luck.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_41": {
+    "title": "Hearty Meals: Mythic Refinement (+1.8 Max HP)",
+    "description": "Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:beef_stew"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_42": {
+    "title": "Hearty Meals: Mythic Rank 19 (+2% Hearty Meal XP & Buffs [Rank 19/24], +1.8 Max HP)",
+    "description": "Grants +2% Hearty Meal XP & Buffs [Rank 19/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:beef_stew"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r19",
+          "lock_command": "tag @s remove fc_gg_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_43": {
+    "title": "Hearty Meals: Mythic Discipline (+1.4% Move Speed)",
+    "description": "Grants +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gg_44": {
+    "title": "Hearty Meals: Mythic Refinement (+1.8 Max HP)",
+    "description": "Mythic Branch Node: Grants +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:beef_stew"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fc_gg_45": {
+    "title": "Hearty Meals: Mythic Specialization (+1.4% Move Speed)",
+    "description": "Mythic Branch Node: Grants +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fc_gg_46": {
+    "title": "MYTHIC CONVERGENCE: Hearty Meals Rank 20 (+2% Hearty Meal XP & Buffs [Rank 20/24], +1.8 Max HP, +0.25 Luck)",
+    "description": "Mythic Convergence Milestone: Grants +2% Hearty Meal XP & Buffs [Rank 20/24], +1.8 Max HP, +0.25 Luck.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r20",
+          "lock_command": "tag @s remove fc_gg_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fc_gg_47": {
+    "title": "Hearty Meals: Mythic Refinement (+2% Hearty Meal XP & Buffs [Rank 21/24], +1.8 Max HP)",
+    "description": "Grants +2% Hearty Meal XP & Buffs [Rank 21/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:beef_stew"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r21",
+          "lock_command": "tag @s remove fc_gg_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_48": {
+    "title": "Hearty Meals: Mythic Technique (+0.25 Luck)",
+    "description": "Grants +0.25 Luck.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_49": {
+    "title": "Hearty Meals: Mythic Discipline (+2% Hearty Meal XP & Buffs [Rank 22/24], +1.4% Move Speed)",
+    "description": "Grants +2% Hearty Meal XP & Buffs [Rank 22/24], +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r22",
+          "lock_command": "tag @s remove fc_gg_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gg_50": {
+    "title": "Hearty Meals: Mythic Refinement (+2% Hearty Meal XP & Buffs [Rank 23/24], +1.8 Max HP)",
+    "description": "Grants +2% Hearty Meal XP & Buffs [Rank 23/24], +1.8 Max HP.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:beef_stew"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r23",
+          "lock_command": "tag @s remove fc_gg_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_gg_51": {
+    "title": "Hearty Meals: Mythic Specialization (+2% Hearty Meal XP & Buffs [Rank 24/24], +1.4% Move Speed)",
+    "description": "Grants +2% Hearty Meal XP & Buffs [Rank 24/24], +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_r24",
+          "lock_command": "tag @s remove fc_gg_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_gg_52": {
+    "title": "Hearty Meals: Fury Aspect (+1.8 Max HP, +0.25 Luck)",
+    "description": "Mythic Specialization Wing: Grants +1.8 Max HP, +0.25 Luck.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:beef_stew"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fc_gg_53": {
+    "title": "Hearty Meals: Mastery Aspect (+0.25 Luck, +1.4% Move Speed)",
+    "description": "Mythic Specialization Wing: Grants +0.25 Luck, +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fc_gg_54": {
+    "title": "TRANSCENDENT CROWN: Hearty Meals Paragon (+8% Hearty Meal XP & Buffs [Transcendent Crown], +1.8 Max HP, +0.25 Luck, +1.4% Move Speed)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +8% Hearty Meal XP & Buffs [Transcendent Crown], +1.8 Max HP, +0.25 Luck, +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fc_gg_trans",
+          "lock_command": "tag @s remove fc_gg_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.8,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.56
+  }
+}

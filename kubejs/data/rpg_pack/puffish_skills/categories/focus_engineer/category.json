@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": true,
+  "title": "Artificer Workshop: 4 Siege & Aero Paths",
+  "description": "Unlocked by Oath of the Artificer! Pick 1 of 4 Exclusive 55-node Paths: Mech Saws & Drills, Big Cannons, Overclocked Gadgets, or Aero & Naval.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "create:cogwheel"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+  "starting_points": 1
+}

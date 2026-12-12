@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "kubejs:phantom_mask",
+      "required": false
+    },
+    {
+      "id": "kubejs:bloodmoon_mask",
+      "required": false
+    },
+    {
+      "id": "kubejs:iron_visage",
+      "required": false
+    }
+  ]
+}

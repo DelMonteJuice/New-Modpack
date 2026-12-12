@@ -1,0 +1,22 @@
+{
+  "description": {
+    "translate": "enchantment.rpg_pack.aegis_parry"
+  },
+  "supported_items": "#rpg_pack:v18_shields",
+  "weight": 4,
+  "max_level": 3,
+  "min_cost": {
+    "base": 12,
+    "per_level_above_first": 9
+  },
+  "max_cost": {
+    "base": 42,
+    "per_level_above_first": 9
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "offhand",
+    "mainhand"
+  ],
+  "effects": {}
+}

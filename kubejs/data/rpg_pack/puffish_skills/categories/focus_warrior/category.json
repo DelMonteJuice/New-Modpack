@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": true,
+  "title": "Warrior Arsenal: 5 Weapon Paths",
+  "description": "Unlocked by Oath of the Warrior! Pick 1 of 5 Exclusive 55-node Paths: Swords, Greatswords, Axes/Hammers, Polearms/Scythes, or Daggers/Twinblades.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:netherite_sword"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/nether.png",
+  "starting_points": 1
+}

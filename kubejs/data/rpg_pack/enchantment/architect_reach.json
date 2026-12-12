@@ -1,0 +1,34 @@
+{
+  "description": {
+    "translate": "enchantment.rpg_pack.architect_reach"
+  },
+  "supported_items": "#minecraft:enchantable/head_armor",
+  "weight": 4,
+  "max_level": 3,
+  "min_cost": {
+    "base": 12,
+    "per_level_above_first": 9
+  },
+  "max_cost": {
+    "base": 42,
+    "per_level_above_first": 9
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "head"
+  ],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "rpg_pack:enchantment.architect_reach",
+        "attribute": "minecraft:player.block_interaction_range",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.6,
+          "per_level_above_first": 0.6
+        },
+        "operation": "add_value"
+      }
+    ]
+  }
+}

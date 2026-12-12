@@ -1,0 +1,4 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"minecraft:enchanted_book","components":"{\"minecraft:stored_enchantments\":{levels:{\"rpg_pack:seeker_rounds\":2}}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

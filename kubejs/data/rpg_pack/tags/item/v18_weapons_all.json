@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#rpg_pack:v18_melee",
+      "required": false
+    },
+    {
+      "id": "#rpg_pack:v18_bows",
+      "required": false
+    },
+    {
+      "id": "#rpg_pack:v18_guns",
+      "required": false
+    },
+    {
+      "id": "create:potato_cannon",
+      "required": false
+    },
+    {
+      "id": "create:wrench",
+      "required": false
+    }
+  ]
+}

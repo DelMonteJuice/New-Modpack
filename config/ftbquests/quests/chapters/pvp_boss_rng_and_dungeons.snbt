@@ -1,0 +1,189 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pvp_boss_rng_and_dungeons"
+	group: ""
+	icon: {
+		id: "minecraft:netherite_sword"
+	}
+	id: "7B24310000000001"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7B24310000000010"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "7B24310000000110"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B24310000000010"]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "7B24310000000011"
+			shape: "rsquare"
+			tasks: [{
+				id: "7B24310000000111"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7B24310000000010"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "7B24310000000012"
+			shape: "rsquare"
+			tasks: [{
+				id: "7B24310000000112"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7B24310000000010"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "7B24310000000013"
+			shape: "rsquare"
+			tasks: [{
+				id: "7B24310000000113"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7B24310000000010"]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "7B24310000000014"
+			shape: "rsquare"
+			tasks: [{
+				id: "7B24310000000114"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7B24310000000010"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "7B24310000000021"
+			shape: "diamond"
+			tasks: [{
+				id: "7B24310000000121"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7B24310000000021"]
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "7B24310000000022"
+			shape: "diamond"
+			tasks: [{
+				id: "7B24310000000122"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7B24310000000021"]
+			icon: {
+				id: "minecraft:netherite_ingot"
+			}
+			id: "7B24310000000023"
+			shape: "diamond"
+			tasks: [{
+				id: "7B24310000000123"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7B24310000000021"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "7B24310000000024"
+			rewards: [{
+				id: "7B24310000000224"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "7B24310000000124"
+				item: { count: 1, id: "kubejs:crimson_shard" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7B24310000000010"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "7B24310000000031"
+			shape: "circle"
+			tasks: [{
+				id: "7B24310000000131"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7B24310000000031"]
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "7B24310000000032"
+			shape: "circle"
+			tasks: [{
+				id: "7B24310000000132"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7B24310000000032"]
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "7B24310000000033"
+			shape: "circle"
+			tasks: [{
+				id: "7B24310000000133"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+	]
+}

@@ -1,0 +1,487 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "boss_checklist_tier1_tier2"
+	group: ""
+	icon: {
+		id: "minecraft:iron_axe"
+	}
+	id: "4560D66A0546A2DB"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:prismarine_shard"
+			}
+			id: "33A90169A9B65504"
+			rewards: [
+				{
+					id: "1E0E3135ED41AF3C"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "6D50E0799A990013"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "36F2140224F5F827"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: -2.4d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_axe"
+			}
+			id: "307A3F228CAACA93"
+			rewards: [
+				{
+					id: "0C230C8EA6A0624B"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "7C155493E3F3EAEF"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				id: "534E7AB896EB8229"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: -2.4d
+		}
+		{
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "44245D07C0BE790E"
+			rewards: [
+				{
+					id: "131484DAA29B762B"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "3A7DEF3B8112839C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				id: "7237CB29D906FD14"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: -2.4d
+		}
+		{
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "539347B1B260C111"
+			rewards: [
+				{
+					id: "3CA57FBD0BE44483"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "60EABDBE582F7D66"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				id: "0FA01A6414D1D21A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -2.4d
+		}
+		{
+			icon: {
+				id: "minecraft:spore_blossom"
+			}
+			id: "473019F1F3F74971"
+			rewards: [
+				{
+					id: "102028DC7EBD5033"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "3996FEFB4FB21505"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				id: "0B39792F3408954E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -2.4d
+		}
+		{
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "0B8F24DAFD260C7A"
+			rewards: [
+				{
+					id: "7CA959E4C1F10663"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "25DEC8FE4C249443"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "born_in_chaos_v1:sir_pumpkinhead"
+				id: "43588362A0A2B922"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -2.4d
+		}
+		{
+			icon: {
+				id: "minecraft:jack_o_lantern"
+			}
+			id: "50FC0B042E413FC1"
+			rewards: [
+				{
+					id: "565B128CBBB512E0"
+					type: "xp"
+					xp: 180
+				}
+				{
+					count: 2
+					id: "3110AF505AF3714C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "born_in_chaos_v1:lord_pumpkinhead"
+				id: "186CC06FBD5EE218"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -2.4d
+		}
+		{
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "03993A203867FBDD"
+			rewards: [
+				{
+					id: "487A1F1FD972C37F"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "171ACC2323B3E6FD"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				id: "697E799212B70FB1"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.0d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "42C4E58CC00CBE53"
+			rewards: [
+				{
+					id: "11716FBFE2989428"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "07D331B571C1576D"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				id: "59B89D8CD4645EB5"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "7D95F7F9500656B7"
+			rewards: [
+				{
+					id: "4525E09AC33B1F3A"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "6CB7734C5CD95C44"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				id: "341E8924B5375D5F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "irons_spellbooks:epic_ink"
+			}
+			id: "688F75346A30EEB7"
+			rewards: [
+				{
+					id: "39DF45A4BD9E8E6A"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3C5E9BE766CFA993"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				id: "7F789FDC8EFC45B8"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.0d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "6E3957A8E5F33E1C"
+			rewards: [
+				{
+					id: "75093BEB41123DE0"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0D75E5850366F01D"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:frostbitten_golem"
+				id: "5DC2DD7510882DF6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:moss_block"
+			}
+			id: "3A569B9F0B3E237A"
+			rewards: [
+				{
+					id: "706E5465DC7FA58B"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "395EAFD0C1DA43CE"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:overgrown_colossus"
+				id: "71769212B9EA5DF3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "33404C694CB3774E"
+			rewards: [
+				{
+					id: "4178E8A978939F37"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "7BEF152550F3E904"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:cloud_golem"
+				id: "03CB72E5AAB31CC3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "2CCE56ADA8BDAC02"
+			rewards: [
+				{
+					id: "4A8365939B2B7C90"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1A791486A77ED278"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:shulker_mimic"
+				id: "0C616BDB2B4571CB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 2.2d
+		}
+	]
+}

@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "scguns:greaser_smg",
+      "required": false
+    },
+    {
+      "id": "scguns:cogloader",
+      "required": false
+    },
+    {
+      "id": "scguns:gale",
+      "required": false
+    },
+    {
+      "id": "scguns:homemaker",
+      "required": false
+    },
+    {
+      "id": "scguns:soul_drummer",
+      "required": false
+    },
+    {
+      "id": "scguns:freyr",
+      "required": false
+    },
+    {
+      "id": "scguns:plasgun",
+      "required": false
+    },
+    {
+      "id": "scguns:sculk_resonator",
+      "required": false
+    },
+    {
+      "id": "scguns:echoes_2",
+      "required": false
+    },
+    {
+      "id": "scguns:prima_materia",
+      "required": false
+    },
+    {
+      "id": "scguns:pyroclastic_flow",
+      "required": false
+    },
+    {
+      "id": "scguns:nervepinch",
+      "required": false
+    },
+    {
+      "id": "scguns:vulcanic_repeater",
+      "required": false
+    },
+    {
+      "id": "cataclysm:laser_gatling",
+      "required": false
+    },
+    {
+      "id": "cataclysm:wither_assault_shoulder_weapon",
+      "required": false
+    },
+    {
+      "id": "cataclysm:void_assault_shoulder_weapon",
+      "required": false
+    },
+    {
+      "id": "#scguns:heavy",
+      "required": false
+    },
+    {
+      "id": "#scguns:smgs",
+      "required": false
+    }
+  ]
+}

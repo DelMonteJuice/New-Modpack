@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "LBR",
+    "CMC"
+  ],
+  "key": {
+    "C": {
+      "item": "kubejs:eclipse_heart"
+    },
+    "T": {
+      "item": "kubejs:sovereign_ember"
+    },
+    "M": {
+      "item": "minecraft:nether_star"
+    },
+    "L": {
+      "item": "minecraft:golden_apple"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "R": {
+      "item": "minecraft:totem_of_undying"
+    }
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "rpg_pack:ambrosia_aura": 1
+        }
+      }
+    }
+  }
+}

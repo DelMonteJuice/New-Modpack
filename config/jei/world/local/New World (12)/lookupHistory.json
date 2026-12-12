@@ -1,0 +1,16 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"born_in_chaos_v1:fel_lamp"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"born_in_chaos_v1:empty_fel_lamp"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"born_in_chaos_v1:lord_pumpkinheads_lamp"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"born_in_chaos_v1:lord_pumpkinheads_empty_lamp"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"born_in_chaos_v1:great_reaper_axe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"born_in_chaos_v1:bone_heart"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"born_in_chaos_v1:scorched_planks_trapdoor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"born_in_chaos_v1:krampus_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"artifacts:fire_gauntlet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"artifacts:antidote_vessel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"artifacts:cross_necklace"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"archers_expansion:deadeye_feet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"archers_expansion:netherite_deadeye_head"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

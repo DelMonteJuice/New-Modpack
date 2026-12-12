@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"irons_spellbooks:scroll","components":"{\"irons_spellbooks:spell_container\":{data:[{id:\"aero_additions:wind_shield\",index:0,level:5,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mowziesmobs:earthrend_gauntlet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:gauntlet_of_guard"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

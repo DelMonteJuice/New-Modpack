@@ -1,0 +1,10 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"scguns:speed_mag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scguns:extended_barrel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scguns:extended_mag"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scguns:turret_platform"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scguns:gun_grip"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"reliquary:bullets/neutral_bullet","components":"{\"minecraft:potion_contents\":{custom_effects:[{duration:100,id:\"minecraft:weakness\",\"neoforge:cures\":[\"milk\",\"protected_by_totem\"],show_icon:1b}]}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"reliquary:magazines/blaze_magazine"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

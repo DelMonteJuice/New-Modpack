@@ -1,0 +1,862 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "tier_enchants"
+	group: "8000000000000102"
+	icon: { id: "minecraft:enchanted_book" }
+	id: "8000000000000909"
+	images: [
+		{
+			height: 18.57d
+			image: "rpg_pack:textures/quests/bg_bloodmoon.png"
+			order: -100
+			rotation: 0.0d
+			width: 23.68d
+			x: -2.59d
+			y: 0.00d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&cCustom Melee Enchantments for Warriors, Brawlers \& Butchers.&r"
+				"Available in the Enchanting Table, Librarian trades, dungeon chests \& via Anvil on any modded melee weapon."
+			]
+			icon: { id: "minecraft:netherite_sword" }
+			id: "8000000000002000"
+			rewards: [
+				{
+					id: "8000000000002002"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 2.84d
+			subtitle: "Table, Loot \& Anvil"
+			tasks: [
+				{
+					id: "8000000000002001"
+					title: "&cMELEE ENCHANTS"
+					type: "checkmark"
+				}
+			]
+			title: "&cMELEE ENCHANTS"
+			x: -10.66d
+			y: -5.92d
+		}
+		{
+			description: [
+				"&e• Effect:&r Grants &c+2% / +4% / +6% Lifesteal&r on main-hand weapon."
+				"&e• Exclusive with:&r Sundering."
+			]
+			icon: { id: "minecraft:redstone" }
+			id: "8000000000002003"
+			rewards: [
+				{
+					id: "8000000000002005"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "+2/4/6% Lifesteal"
+			tasks: [
+				{
+					id: "8000000000002004"
+					title: "&cBloodthirst I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&cBloodthirst I-III"
+			x: -7.10d
+			y: -5.92d
+		}
+		{
+			description: [
+				"&e• Effect:&r Adds &4+1.5 / +3.0 / +4.5 / +6.0 flat Armor Pierce&r."
+				"&e• Exclusive with:&r Executioner \& Bloodthirst."
+			]
+			icon: { id: "minecraft:netherite_axe" }
+			id: "8000000000002006"
+			rewards: [
+				{
+					id: "8000000000002008"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "+1.5 to +6 Armor Pierce"
+			tasks: [
+				{
+					id: "8000000000002007"
+					title: "&4Sundering I-IV"
+					type: "checkmark"
+				}
+			]
+			title: "&4Sundering I-IV"
+			x: -4.59d
+			y: -5.92d
+		}
+		{
+			description: [
+				"&e• Effect:&r Deals &6+10% / +20% / +30% bonus damage&r against targets below 40% HP!"
+				"&e• Exclusive with:&r Sundering."
+			]
+			icon: { id: "celestisynth:breezebreaker" }
+			id: "8000000000002009"
+			rewards: [
+				{
+					id: "800000000000200B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "+10/20/30% <40% HP"
+			tasks: [
+				{
+					id: "800000000000200A"
+					title: "&6Executioner I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&6Executioner I-III"
+			x: -2.07d
+			y: -5.92d
+		}
+		{
+			description: [
+				"&e• Effect:&r Adds &b+0.35 / +0.70 / +1.05 Entity Reach&r—insane with Polearm Sweet-Spot!"
+			]
+			icon: { id: "minecraft:trident" }
+			id: "800000000000200C"
+			rewards: [
+				{
+					id: "800000000000200E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "+0.35 to +1.05 Attack Reach"
+			tasks: [
+				{
+					id: "800000000000200D"
+					title: "&bLong Reach I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&bLong Reach I-III"
+			x: 0.44d
+			y: -5.92d
+		}
+		{
+			description: [
+				"&e• Effect:&r Boosts attack speed by &e+6% / +12% / +18%&r for faster Iaijutsu \& Blade Streak procs."
+			]
+			icon: { id: "minecraft:golden_sword" }
+			id: "800000000000200F"
+			rewards: [
+				{
+					id: "8000000000002011"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "+6/12/18% Attack Speed"
+			tasks: [
+				{
+					id: "8000000000002010"
+					title: "&eDuelist's Tempo I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&eDuelist's Tempo I-III"
+			x: 2.96d
+			y: -5.92d
+		}
+		{
+			description: [
+				"&aCustom Enchantments for Rangers \& Gunslingers.&r"
+				"&eTip:&r Enchant Books or Bows at the table, then apply Books to &6ANY Scorched Gun or Rainfall Serenity&r in an Anvil!"
+			]
+			icon: { id: "scguns:gauss_rifle" }
+			id: "8000000000002012"
+			rewards: [
+				{
+					id: "8000000000002014"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 2.84d
+			subtitle: "Bows, Crossbows \& Guns"
+			tasks: [
+				{
+					id: "8000000000002013"
+					title: "&aRANGED \& GUNS"
+					type: "checkmark"
+				}
+			]
+			title: "&aRANGED \& GUNS"
+			x: -10.66d
+			y: -2.96d
+		}
+		{
+			description: [
+				"&e• Effect:&r Grants &6+4/8/12% Crit Chance&r and &6+8/16/24% Crit Damage&r on Bows, Crossbows \& Guns!"
+			]
+			icon: { id: "minecraft:spyglass" }
+			id: "8000000000002015"
+			rewards: [
+				{
+					id: "8000000000002017"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "+4-12% Crit | +8-24% Crit Dmg"
+			tasks: [
+				{
+					id: "8000000000002016"
+					title: "&6Deadeye I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&6Deadeye I-III"
+			x: -7.10d
+			y: -2.96d
+		}
+		{
+			description: [
+				"&e• Effect:&r Adds &a+12/24/36% Arrow Velocity&r and &a+6/12/18% Draw Speed&r."
+			]
+			icon: { id: "minecraft:spectral_arrow" }
+			id: "8000000000002018"
+			rewards: [
+				{
+					id: "800000000000201A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "+12-36% Vel | +6-18% Draw"
+			tasks: [
+				{
+					id: "8000000000002019"
+					title: "&aHigh Velocity I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&aHigh Velocity I-III"
+			x: -4.59d
+			y: -2.96d
+		}
+		{
+			description: [
+				"&e• Effect:&r Flat &c+1.5 / +3.0 / +4.5 Ranged Damage&r (scales both Bows AND Scorched Guns!)."
+				"&e• Exclusive with:&r Tungsten Tip."
+			]
+			icon: { id: "minecraft:fire_charge" }
+			id: "800000000000201B"
+			rewards: [
+				{
+					id: "800000000000201D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "+1.5 / +3.0 / +4.5 Ranged"
+			tasks: [
+				{
+					id: "800000000000201C"
+					title: "&cHollow Point I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&cHollow Point I-III"
+			x: -2.07d
+			y: -2.96d
+		}
+		{
+			description: [
+				"&e• Effect:&r Adds &4+5% / +10% / +15% Armor Shred&r against armored bosses \& PvP foes."
+				"&e• Exclusive with:&r Hollow Point."
+			]
+			icon: { id: "minecraft:netherite_scrap" }
+			id: "800000000000201E"
+			rewards: [
+				{
+					id: "8000000000002020"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "+5/10/15% Armor Shred"
+			tasks: [
+				{
+					id: "800000000000201F"
+					title: "&4Tungsten Tip I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&4Tungsten Tip I-III"
+			x: 0.44d
+			y: -2.96d
+		}
+		{
+			description: [
+				"&5Custom Spellcaster Enchantments for Armor.&r"
+				"Stack across your robes or Netherite Battlemage armor to reach insane cast loops!"
+			]
+			icon: { id: "irons_spellbooks:legendary_ink" }
+			id: "8000000000002021"
+			rewards: [
+				{
+					id: "8000000000002023"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 2.84d
+			subtitle: "Mana, Power \& Cast Spd"
+			tasks: [
+				{
+					id: "8000000000002022"
+					title: "&5WIZARD ENCHANTS"
+					type: "checkmark"
+				}
+			]
+			title: "&5WIZARD ENCHANTS"
+			x: -10.66d
+			y: 0.00d
+		}
+		{
+			description: [
+				"&e• Effect:&r Adds &b+35 / +70 / +105 / +140 Max Mana&r per armor piece."
+			]
+			icon: { id: "minecraft:lapis_lazuli" }
+			id: "8000000000002024"
+			rewards: [
+				{
+					id: "8000000000002026"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Armor | +35-140 Max Mana"
+			tasks: [
+				{
+					id: "8000000000002025"
+					title: "&bArcane Reservoir I-IV"
+					type: "checkmark"
+				}
+			]
+			title: "&bArcane Reservoir I-IV"
+			x: -7.10d
+			y: 0.00d
+		}
+		{
+			description: [
+				"&e• Effect:&r Boosts Mana Regeneration by &3+8% / +16% / +24%&r."
+			]
+			icon: { id: "minecraft:amethyst_shard" }
+			id: "8000000000002027"
+			rewards: [
+				{
+					id: "8000000000002029"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Armor | +8-24% Mana Regen"
+			tasks: [
+				{
+					id: "8000000000002028"
+					title: "&3Mana Flow I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&3Mana Flow I-III"
+			x: -4.59d
+			y: 0.00d
+		}
+		{
+			description: [
+				"&e• Effect:&r Reduces spell cast time by &d5% / 10% / 15%&r."
+			]
+			icon: { id: "minecraft:clock" }
+			id: "800000000000202A"
+			rewards: [
+				{
+					id: "800000000000202C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Helmet | +5-15% Cast Spd"
+			tasks: [
+				{
+					id: "800000000000202B"
+					title: "&dQuickcast I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&dQuickcast I-III"
+			x: -2.07d
+			y: 0.00d
+		}
+		{
+			description: [
+				"&e• Effect:&r Increases all Spell Power by &5+5% / +10% / +15%&r."
+			]
+			icon: { id: "irons_spellbooks:arcane_essence" }
+			id: "800000000000202D"
+			rewards: [
+				{
+					id: "800000000000202F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Chest | +5-15% Spell Power"
+			tasks: [
+				{
+					id: "800000000000202E"
+					title: "&5Spellforce I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&5Spellforce I-III"
+			x: 0.44d
+			y: 0.00d
+		}
+		{
+			description: [
+				"&eGlobal Durability Fix (Always Active!):&r Armor durability loss is capped at &a4/hit in PvE&r \& &a2/hit in PvP&r; Shields capped at &a6/block (PvE)&r \& &a3/block (PvP)&r!"
+				"&ePvP Duel Scaling:&r Player-vs-Player hits are smoothly balanced so fights are real duels, not 1-taps."
+			]
+			icon: { id: "minecraft:netherite_chestplate" }
+			id: "8000000000002030"
+			rewards: [
+				{
+					id: "8000000000002032"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 2.84d
+			subtitle: "Durability Fix + Utility"
+			tasks: [
+				{
+					id: "8000000000002031"
+					title: "&eTANK \& PVP DURA"
+					type: "checkmark"
+				}
+			]
+			title: "&eTANK \& PVP DURA"
+			x: -10.66d
+			y: 2.96d
+		}
+		{
+			description: [
+				"&e• Effect:&r Adds &6+1/2/3 Armor Toughness&r AND a &a40% / 70% / 90% chance to take ZERO armor durability damage&r!"
+			]
+			icon: { id: "minecraft:obsidian" }
+			id: "8000000000002033"
+			rewards: [
+				{
+					id: "8000000000002035"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Armor | Toughness + Dura Guard"
+			tasks: [
+				{
+					id: "8000000000002034"
+					title: "&6Adamant Plating I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&6Adamant Plating I-III"
+			x: -7.10d
+			y: 2.96d
+		}
+		{
+			description: [
+				"&e• Effect:&r Adds &c+3 / +6 / +9 Max Health&r."
+			]
+			icon: { id: "minecraft:golden_apple" }
+			id: "8000000000002036"
+			rewards: [
+				{
+					id: "8000000000002038"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Chest | +3 / +6 / +9 Max HP"
+			tasks: [
+				{
+					id: "8000000000002037"
+					title: "&cVitality I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&cVitality I-III"
+			x: -4.59d
+			y: 2.96d
+		}
+		{
+			description: [
+				"&e• Effect:&r Grants &7+8% / +16% / +24% Knockback Resistance&r."
+			]
+			icon: { id: "minecraft:anvil" }
+			id: "8000000000002039"
+			rewards: [
+				{
+					id: "800000000000203B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Legs | +8-24% KB Resist"
+			tasks: [
+				{
+					id: "800000000000203A"
+					title: "&7Steadfast I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&7Steadfast I-III"
+			x: -2.07d
+			y: 2.96d
+		}
+		{
+			description: [
+				"&e• Effect:&r Blocking an attack heals &a1 / 2 / 3 HP&r and grants Resistance I for 2.5s (3s CD)."
+			]
+			icon: { id: "minecraft:shield" }
+			id: "800000000000203C"
+			rewards: [
+				{
+					id: "800000000000203E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Shield | Heal + Res on Block"
+			tasks: [
+				{
+					id: "800000000000203D"
+					title: "&eAegis Parry I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&eAegis Parry I-III"
+			x: 0.44d
+			y: 2.96d
+		}
+		{
+			description: [
+				"&e• Windstride (Boots):&r +5/10/15% Move Speed \& +3/6/9% Dodge."
+				"&e• Architect's Grip (Chest):&r +0.75/1.5/2.25 Block Reach for Artificers!"
+				"&e• Living Steel (Any Gear):&r Slowly self-repairs 1/2/3 dura every 5s out of combat!"
+			]
+			icon: { id: "minecraft:feather" }
+			id: "800000000000203F"
+			rewards: [
+				{
+					id: "8000000000002041"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Boots Speed/Dodge | Chest Reach"
+			tasks: [
+				{
+					id: "8000000000002040"
+					title: "&aWindstride \& Grip"
+					type: "checkmark"
+				}
+			]
+			title: "&aWindstride \& Grip"
+			x: 2.96d
+			y: 2.96d
+		}
+		{
+			description: [
+				"&6Exclusive Treasure Enchantments — CANNOT be rolled in the Enchanting Table!&r"
+				"&e• Tier 2 Bosses:&r 50% chance for Lv I Relic."
+				"&e• Tier 3 Bosses:&r 1 Guaranteed Lv I Relic."
+				"&e• Tier 4 Bosses:&r 1 Guaranteed Lv II Relic."
+				"&e• Tier 5 Bosses:&r 2 Guaranteed Max-Level Relics!"
+			]
+			icon: { id: "minecraft:enchanted_book" }
+			id: "8000000000002042"
+			rewards: [
+				{
+					id: "8000000000002044"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 2.84d
+			subtitle: "Tier 2-5 Boss Drops ONLY!"
+			tasks: [
+				{
+					id: "8000000000002043"
+					title: "&6BOSS RELICS"
+					type: "checkmark"
+				}
+			]
+			title: "&6BOSS RELICS"
+			x: -10.66d
+			y: 5.92d
+		}
+		{
+			description: [
+				"&6Boss Relic (Tier 3-5).&r"
+				"&e• Effect:&r Deals &6+10% / +18% / +26% bonus damage&r against Bosses (150+ HP)—works on Melee, Bows, Guns \& Staves!"
+			]
+			icon: { id: "minecraft:nether_star" }
+			id: "8000000000002045"
+			rewards: [
+				{
+					id: "8000000000002047"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Any Weapon | +10/18/26% Boss"
+			tasks: [
+				{
+					id: "8000000000002046"
+					title: "&6Titan Slayer I-III"
+					type: "checkmark"
+				}
+			]
+			title: "&6Titan Slayer I-III"
+			x: -7.10d
+			y: 5.92d
+		}
+		{
+			description: [
+				"&6Boss Relic (Tier 3-5).&r"
+				"&e• Effect:&r Kills grant &cStrength I&r (I) or &cStrength II + Speed I&r (II) for 6s; Boss hits grant Haste I."
+			]
+			icon: { id: "minecraft:redstone_block" }
+			id: "8000000000002048"
+			rewards: [
+				{
+					id: "800000000000204A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Melee | Kill Rampage + Haste"
+			tasks: [
+				{
+					id: "8000000000002049"
+					title: "&cBlood Frenzy I-II"
+					type: "checkmark"
+				}
+			]
+			title: "&cBlood Frenzy I-II"
+			x: -4.59d
+			y: 5.92d
+		}
+		{
+			description: [
+				"&6Boss Relic (Tier 3-5).&r"
+				"&e• Effect:&r Every 5th (I) or 4th (II) ranged/gun shot deals &b+28% bonus dmg&r + marks Glowing \& Weakness I!"
+			]
+			icon: { id: "minecraft:ender_eye" }
+			id: "800000000000204B"
+			rewards: [
+				{
+					id: "800000000000204D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Ranged/Gun | 5th/4th Shot +28%"
+			tasks: [
+				{
+					id: "800000000000204C"
+					title: "&bPhantom Salvo I-II"
+					type: "checkmark"
+				}
+			]
+			title: "&bPhantom Salvo I-II"
+			x: -2.07d
+			y: 5.92d
+		}
+		{
+			description: [
+				"&6Boss Relic (Tier 3-5).&r"
+				"&e• Effect:&r Grants &5+8% / +16% Spell Cooldown Reduction&r."
+			]
+			icon: { id: "minecraft:beacon" }
+			id: "800000000000204E"
+			rewards: [
+				{
+					id: "8000000000002050"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Helmet | +8/16% Spell CDR"
+			tasks: [
+				{
+					id: "800000000000204F"
+					title: "&5Chronomancy I-II"
+					type: "checkmark"
+				}
+			]
+			title: "&5Chronomancy I-II"
+			x: 0.44d
+			y: 5.92d
+		}
+		{
+			description: [
+				"&6Boss Relic (Tier 3-5).&r"
+				"&e• Effect:&r Dropping below 30% HP triggers &eResistance II + Absorption II/III&r (5s) + cleanses Wither/Poison (45s CD)!"
+			]
+			icon: { id: "minecraft:totem_of_undying" }
+			id: "8000000000002051"
+			rewards: [
+				{
+					id: "8000000000002053"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Chest | Anti-Death Clutch"
+			tasks: [
+				{
+					id: "8000000000002052"
+					title: "&eLast Stand I-II"
+					type: "checkmark"
+				}
+			]
+			title: "&eLast Stand I-II"
+			x: 2.96d
+			y: 5.92d
+		}
+		{
+			description: [
+				"&6Boss Relic (Tier 2-5).&r"
+				"&e• Effect:&r Grants &a+10% / +20% Healing Received&r and &6+1 / +2 Luck&r!"
+			]
+			icon: { id: "farmersdelight:roast_chicken_block" }
+			id: "8000000000002054"
+			rewards: [
+				{
+					id: "8000000000002056"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 2.20d
+			subtitle: "Helmet | +10-20% Heal + Luck"
+			tasks: [
+				{
+					id: "8000000000002055"
+					title: "&aFeast's Blessing I-II"
+					type: "checkmark"
+				}
+			]
+			title: "&aFeast's Blessing I-II"
+			x: 5.48d
+			y: 5.92d
+		}
+	]
+	subtitle: [
+		"44 Custom Enchantments (34 Table/Loot + 10 Boss Relics) + PvP/Boss Durability Protection"
+		{
+			description: [
+				"&618 NEW v16.1 CUSTOM ENCHANTMENTS (44 TOTAL!):&r"
+				"&bBallistics \& Ranged:&r Ballistic Accelerator (+18/36/54% Bullet/Arrow Vel + Long-Range Dmg), Rifled Barrel (+12/24/36% Vel + Armor Pierce), Tracer Rounds (Glowing + Bonus vs Glowing), Steady Aim (+8/16/24% Crouch Dmg), &5[Relic] Apex Railcharge&r (+35% Speed \& +32% Burst every 6th/5th shot)."
+				"&cMelee \& Assassin:&r Shadowstrike (+10/20/30% Backstab/Stealth), Venom Edge (Poison + Bonus), Frostbite Edge (Chill + Shatter), Colossus Breaker (+7/14/21% vs Higher Max HP), &5[Relic] Soul Reaver&r (Weakness + Siphon + Execute)."
+				"&dMagic \& Anti-Magic:&r Arcane Echo (Spell Resonance Burst), Mana Siphon (+Mana Regen \& Max Mana), Spellward (Magic DR up to 45%), &5[Relic] Astral Overdrive&r (Spell Pwr + Cast Spd + CDR)."
+				"&eTank \& Mobility:&r Bastion Guard (+Armor \& Toughness), Phantom Step (+Dodge \& Speed), Second Wind (Regen II + Speed <40% HP), &5[Relic] Celestial Ward&r (-8/15% Boss/PvP Burst + Absorption)."
+			]
+			icon: { id: "minecraft:nether_star" }
+			id: "8000000000009600"
+			rewards: [
+				{
+					id: "8000000000009602"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 2.84d
+			subtitle: "18 New Enchants (44 Total!)"
+			tasks: [
+				{
+					id: "8000000000009601"
+					title: "&6v16.1 NEW ENCHANTS"
+					type: "checkmark"
+				}
+			]
+			title: "&6v16.1 NEW ENCHANTS"
+			x: -10.66d
+			y: 8.50d
+		}
+	]
+	title: "Tier List: Custom Enchants"
+}

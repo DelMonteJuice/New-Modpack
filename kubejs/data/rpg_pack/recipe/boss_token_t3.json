@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "LML",
+    "CTC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:echo_shard"
+    },
+    "T": {
+      "item": "kubejs:dread_sigil"
+    },
+    "L": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "M": {
+      "item": "kubejs:abyssal_core"
+    }
+  },
+  "result": {
+    "id": "kubejs:boss_token_t3",
+    "count": 1
+  }
+}

@@ -1,0 +1,387 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "boss_checklist_tier3"
+	group: ""
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "17842015DE433252"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "7EB42C6A06F2FF08"
+			rewards: [
+				{
+					id: "7827F25FEF495EBC"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "17EE43B8EF7848A1"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "06A6E41F12D655EE"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.5d
+			y: -2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "6BD241DEA783F18F"
+			rewards: [
+				{
+					id: "0A6E6CC4AA92738D"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "15CFA5E87E7AB471"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "47B86A0E285D33C4"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.3d
+			y: -2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:sculk_catalyst"
+			}
+			id: "6867E996CB4A3FF3"
+			rewards: [
+				{
+					id: "60DA0CDC356D9C43"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "05917DAE37FC900A"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "5765ABC9EE7E7DAC"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.1d
+			y: -2.2d
+		}
+		{
+			icon: {
+				id: "celestisynth:keres"
+			}
+			id: "4CD5AED7DA41FF65"
+			rewards: [
+				{
+					id: "7C4FB2FF94E684D1"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "3FB6BF7D349CF62D"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "celestisynth:traverser"
+				id: "2D628F8133CF95BB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.1d
+			y: -2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:netherite_block"
+			}
+			id: "2019A697D4D24A21"
+			rewards: [
+				{
+					id: "7FEB1C0873CC21F3"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "7C2C7B784EAE8057"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "799CE7513593F30C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.3d
+			y: -2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "57A23AF17EDC588B"
+			rewards: [
+				{
+					id: "13488B38A133814E"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "54DB3234034C27D2"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "2BB8A285D83AA473"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.5d
+			y: -2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "089F3AA3D1E63260"
+			rewards: [
+				{
+					id: "3669227403D3461B"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "77B77368AD7AF363"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:ancient_guardian"
+				id: "3F57B7E2F3FB7033"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.5d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:magma_cream"
+			}
+			id: "43D291DD2909776D"
+			rewards: [
+				{
+					id: "1446DDA0A47333AC"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "10CEDDB09CFB26ED"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:lava_eater"
+				id: "36D766907605C720"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.3d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "6B7C6FAB59E7E9B3"
+			rewards: [
+				{
+					id: "482FC6CED619EAF6"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "10EDDE4852B612AD"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:withered_abomination"
+				id: "28DCA1649A33FCDA"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.1d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:golden_chestplate"
+			}
+			id: "76F31A1AB4D5A8D7"
+			rewards: [
+				{
+					id: "6F6D08D5EB1F0AFA"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "13B1342D858CB1B4"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:posessed_paladin"
+				id: "216A868E27F80A40"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.1d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:sandstone"
+			}
+			id: "53DF31C440C5A1B8"
+			rewards: [
+				{
+					id: "123C74F73C09A8BF"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "0FE99474C4B974E5"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:dune_sentinel"
+				id: "4A1BFD95D0AD397F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.3d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "274AB9A348981200"
+			rewards: [
+				{
+					id: "70C2716C78B8B096"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "1C9DBF462191BA04"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				entity: "legendary_monsters:the_obliterator"
+				id: "38608F3C6B6A218F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.5d
+			y: 2.2d
+		}
+	]
+}

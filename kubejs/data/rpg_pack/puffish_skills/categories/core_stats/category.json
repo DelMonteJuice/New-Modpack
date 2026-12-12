@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": true,
+  "exclusive_root": false,
+  "title": "Blood Moon Roots (Core)",
+  "description": "280-node Expanded RPG Constellation! Climb 7 28-tier Eternal Roots, 28 Specialization Spurs, and 56 Cross-Branch Synergies (120 Point Cap — Buildcraft Matters!).",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/nether.png",
+  "starting_points": 2
+}

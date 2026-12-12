@@ -1,0 +1,304 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "newbie_survival_guide"
+	group: ""
+	icon: {
+		id: "ftbquests:book"
+	}
+	id: "692BA11FD9FF6EA5"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ftbquests:book"
+			}
+			id: "505BF26F0CCE299B"
+			rewards: [
+				{
+					id: "31C16B3D9D0E6AB2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 6
+					id: "0A624E0C1835BA5A"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "1F7C4ED5DCA8EA84"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "5614EECFD62AD07C"
+			rewards: [
+				{
+					id: "1370CBF5AC97AB0C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 8
+					id: "09CBE31B811406C4"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.45d
+			tasks: [{
+				id: "4C003C5718CEED90"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:amethyst_cluster"
+			}
+			id: "1B72AC9195F389B3"
+			rewards: [
+				{
+					id: "4779949E5B3B7CE2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 4
+					id: "4E3F3535ABB519FA"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				id: "3A2F58566380C1BE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.2d
+		}
+		{
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "1488958A627C04DA"
+			rewards: [
+				{
+					id: "7C2D94E5342AE04F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 2
+					id: "3F08355563A8B4BA"
+					item: {
+						count: 1
+						id: "waystones:warp_scroll"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.4d
+			tasks: [{
+				id: "49616570BEAD81F5"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "2893048FDFB689C1"
+			rewards: [
+				{
+					id: "272F23DADACE00C4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 6
+					id: "66E0C6DA72FB4593"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				id: "13DD874245A2FC64"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "5F6A54817777BA3A"
+			rewards: [
+				{
+					id: "665BC07E44EA7556"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 4
+					id: "465C431F00733712"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.4d
+			tasks: [{
+				id: "026EE5E2483C5009"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "40E629A41B31FD45"
+			rewards: [
+				{
+					id: "0755C670745B4375"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 6
+					id: "780467C30584BCB9"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.4d
+			tasks: [{
+				id: "3A65BE9CFCC945D2"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "47718179FC4B8A3F"
+			rewards: [
+				{
+					id: "6ED2905291D7C91E"
+					type: "xp"
+					xp: 75
+				}
+				{
+					count: 4
+					id: "4EBFE4D6D4E18285"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.4d
+			tasks: [{
+				id: "0DA27554424293E8"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "30575519F330E41C"
+			rewards: [{
+				id: "2D4D3DDE14346E00"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "rsquare"
+			size: 1.35d
+			tasks: [{
+				id: "6DB613C10AD98067"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "celestisynth:starlit_factory"
+			}
+			id: "1A9E40F782710E42"
+			rewards: [
+				{
+					id: "6AFF032C560AC66E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					count: 3
+					id: "193FC45D3EA90488"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.55d
+			tasks: [{
+				id: "1D1442495A981ECC"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+	]
+}

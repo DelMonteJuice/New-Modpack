@@ -1,0 +1,8 @@
+[modpack]
+	#List Bits 'n' Tracks as a section of the Create Aeronautics creative tab instead of a tab of its own.
+	#The team heads only appear in the mod's own tab, so this leaves them out of the creative menu.
+	aeronauticsCreativeTab = false
+	#Include the heads of the people behind the mod, their joke recipes and the Meet the Team advancements.
+	#Turn it off for a tidier modpack; heads already placed in a world stay where they are.
+	#The heads will not take it personally, they have no bodies to sulk with.
+	teamHeads = true

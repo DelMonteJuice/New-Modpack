@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": true,
+  "title": "Gunslinger Armory: 5 Firearm Paths",
+  "description": "Unlocked by Oath of the Gunslinger! Pick 1 of 5 Exclusive 55-node Paths: Pistols, Shotguns, Rifles & Snipers, Heavy/Energy, or Ordnance.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:spyglass"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+  "starting_points": 1
+}

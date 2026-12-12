@@ -1,0 +1,97 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "scguns:flintlock_pistol",
+      "required": false
+    },
+    {
+      "id": "scguns:defender_pistol",
+      "required": false
+    },
+    {
+      "id": "scguns:pax",
+      "required": false
+    },
+    {
+      "id": "scguns:uppercut",
+      "required": false
+    },
+    {
+      "id": "scguns:osgood_50",
+      "required": false
+    },
+    {
+      "id": "scguns:gyrojet_pistol",
+      "required": false
+    },
+    {
+      "id": "scguns:umax_pistol",
+      "required": false
+    },
+    {
+      "id": "scguns:auvtomag",
+      "required": false
+    },
+    {
+      "id": "scguns:m22_waltz",
+      "required": false
+    },
+    {
+      "id": "scguns:waltz_conversion",
+      "required": false
+    },
+    {
+      "id": "scguns:krauser",
+      "required": false
+    },
+    {
+      "id": "scguns:brawler",
+      "required": false
+    },
+    {
+      "id": "scguns:scrapper",
+      "required": false
+    },
+    {
+      "id": "scguns:rusty_gnat",
+      "required": false
+    },
+    {
+      "id": "scguns:rat_king_and_queen",
+      "required": false
+    },
+    {
+      "id": "scguns:stiletto",
+      "required": false
+    },
+    {
+      "id": "scguns:trotters",
+      "required": false
+    },
+    {
+      "id": "scguns:basker",
+      "required": false
+    },
+    {
+      "id": "scguns:locust",
+      "required": false
+    },
+    {
+      "id": "scguns:scratches",
+      "required": false
+    },
+    {
+      "id": "scguns:howler",
+      "required": false
+    },
+    {
+      "id": "reliquary:handgun",
+      "required": false
+    },
+    {
+      "id": "#scguns:pistols",
+      "required": false
+    }
+  ]
+}

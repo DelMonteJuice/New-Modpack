@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "LBR",
+    "CMC"
+  ],
+  "key": {
+    "C": {
+      "item": "kubejs:abyssal_core"
+    },
+    "T": {
+      "item": "kubejs:eclipse_heart"
+    },
+    "M": {
+      "item": "kubejs:eclipse_heart"
+    },
+    "L": {
+      "item": "minecraft:iron_sword"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "R": {
+      "item": "minecraft:wind_charge"
+    }
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+      "minecraft:stored_enchantments": {
+        "levels": {
+          "rpg_pack:warlords_leap": 1
+        }
+      }
+    }
+  }
+}

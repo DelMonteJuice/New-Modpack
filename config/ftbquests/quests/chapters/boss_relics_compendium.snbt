@@ -1,0 +1,202 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "boss_relics_compendium"
+	group: ""
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "7A00000000000001"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "7A00000000000100"
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				id: "7A00000000000101"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			dependencies: ["7A00000000000100"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "7A00000000000110"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000111"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: -0.6d
+		}
+		{
+			dependencies: ["7A00000000000100"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "7A00000000000120"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000121"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -0.6d
+		}
+		{
+			dependencies: ["7A00000000000100"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "7A00000000000130"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000131"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -0.6d
+		}
+		{
+			dependencies: ["7A00000000000100"]
+			icon: {
+				id: "kubejs:sovereign_ember"
+			}
+			id: "7A00000000000140"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000141"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -0.6d
+		}
+		{
+			dependencies: [
+				"7A00000000000130"
+				"7A00000000000140"
+			]
+			icon: {
+				id: "minecraft:lever"
+			}
+			id: "7A00000000000150"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000151"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A00000000000110"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "7A00000000000160"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000161"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A00000000000110"]
+			icon: {
+				id: "kubejs:bloodmoon_mask"
+			}
+			id: "7A00000000000170"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000171"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A00000000000140"]
+			icon: {
+				id: "minecraft:iron_block"
+			}
+			id: "7A00000000000180"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000181"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A00000000000150"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "7A00000000000190"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000191"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 4.6d
+		}
+		{
+			dependencies: [
+				"7A00000000000150"
+				"7A00000000000160"
+				"7A00000000000170"
+				"7A00000000000180"
+			]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "7A00000000000195"
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				id: "7A00000000000196"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			dependencies: ["7A00000000000180"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "7A00000000000192"
+			shape: "diamond"
+			size: 1.3d
+			tasks: [{
+				id: "7A00000000000193"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 4.6d
+		}
+	]
+}

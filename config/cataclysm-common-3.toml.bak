@@ -1,0 +1,46 @@
+# L_Ender's Cataclysm (NeoForge 1.21.1) — Raised Boss Damage & DPS Caps
+# NeoForge automatically fills in all other Cataclysm defaults on startup while
+# preserving these overrides so heavy Mechs, Big Cannons, Guns, and Celestisynth
+# hit for their real numbers against endgame raid bosses.
+
+[mobs]
+
+	[mobs.netherite_monstrosity]
+		[mobs.netherite_monstrosity.cap_config]
+			damage_cap = 220.0
+			dps_cap = 180.0
+
+	[mobs.ender_guardian]
+		[mobs.ender_guardian.cap_config]
+			damage_cap = 220.0
+			dps_cap = 180.0
+
+	[mobs.ignis]
+		[mobs.ignis.cap_config]
+			damage_cap = 250.0
+			dps_cap = 200.0
+
+	[mobs.harbinger]
+		[mobs.harbinger.cap_config]
+			damage_cap = 250.0
+			dps_cap = 200.0
+
+	[mobs.leviathan]
+		[mobs.leviathan.cap_config]
+			damage_cap = 250.0
+			dps_cap = 200.0
+
+	[mobs.ancient_remnant]
+		[mobs.ancient_remnant.cap_config]
+			damage_cap = 250.0
+			dps_cap = 200.0
+
+	[mobs.maledictus]
+		[mobs.maledictus.cap_config]
+			damage_cap = 250.0
+			dps_cap = 200.0
+
+	[mobs.scylla]
+		[mobs.scylla.cap_config]
+			damage_cap = 250.0
+			dps_cap = 200.0

@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": true,
+  "exclusive_root": true,
+  "title": "Class Mastery: 7 Exclusive Oaths",
+  "description": "357-node Expanded Class Mastery Tree (51 nodes per class across 14 Tiers)! Pick 1 Exclusive Oath to unlock its dedicated 55-node Focus Tree.",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:netherite_sword"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/end.png",
+  "starting_points": 1
+}

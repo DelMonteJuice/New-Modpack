@@ -1,0 +1,34 @@
+{
+  "description": {
+    "translate": "enchantment.rpg_pack.armor_shredder"
+  },
+  "supported_items": "#rpg_pack:v18_ranged",
+  "weight": 4,
+  "max_level": 3,
+  "min_cost": {
+    "base": 12,
+    "per_level_above_first": 9
+  },
+  "max_cost": {
+    "base": 42,
+    "per_level_above_first": 9
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "rpg_pack:enchantment.armor_shredder",
+        "attribute": "apothic_attributes:armor_shred",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.04,
+          "per_level_above_first": 0.04
+        },
+        "operation": "add_value"
+      }
+    ]
+  }
+}

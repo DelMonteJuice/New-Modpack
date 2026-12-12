@@ -1,0 +1,395 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "world_and_mods_guide"
+	group: ""
+	icon: {
+		id: "minecraft:compass"
+	}
+	id: "6C3080D9D09A8D62"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "3A3A5F86175A5A01"
+			rewards: [{
+				id: "4DD0D038DB1E903F"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "055055B306201AE8"
+				type: "checkmark"
+			}]
+			x: -6.8d
+			y: -3.07d
+		}
+		{
+			icon: {
+				id: "minecraft:ender_chest"
+			}
+			id: "239E722706E035CF"
+			rewards: [{
+				id: "1E9477035D548D9C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "12D163FA568A7669"
+				type: "checkmark"
+			}]
+			x: -4.3d
+			y: -3.07d
+		}
+		{
+			icon: {
+				id: "minecraft:mossy_cobblestone"
+			}
+			id: "4AE5E3E7AFCE09DB"
+			rewards: [{
+				id: "393156E3E09F0421"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "10CD786137BFB661"
+				type: "checkmark"
+			}]
+			x: -2.45d
+			y: -3.07d
+		}
+		{
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "0467D04BF20AA77F"
+			rewards: [{
+				id: "37FD6C976EA7E46F"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "78C99D725C63E38C"
+				type: "checkmark"
+			}]
+			x: -0.6d
+			y: -3.07d
+		}
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "632AF6743020AB72"
+			rewards: [{
+				id: "1A0B9589690CA976"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "5AD8C626C60C9E4F"
+				type: "checkmark"
+			}]
+			x: 1.25d
+			y: -3.07d
+		}
+		{
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "3F0D3657A34F79D2"
+			rewards: [{
+				id: "6104B1E85D4BC403"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "27651B74DD62A7DE"
+				type: "checkmark"
+			}]
+			x: -6.8d
+			y: -1.02d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "0F7FD3A97A8C18F8"
+			rewards: [{
+				id: "44BD1012CFAEB4F4"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "3BA9724D3EB2C54B"
+				type: "checkmark"
+			}]
+			x: -4.3d
+			y: -1.02d
+		}
+		{
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "2B2B9B39B0D32A73"
+			rewards: [{
+				id: "6633CD1A57396BAA"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "10D8EC2D0D14211C"
+				type: "checkmark"
+			}]
+			x: -2.45d
+			y: -1.02d
+		}
+		{
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "50D07C7C0890A071"
+			rewards: [{
+				id: "1F28BF5C2A0FABC9"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "057230AD7F030FAD"
+				type: "checkmark"
+			}]
+			x: -0.6d
+			y: -1.02d
+		}
+		{
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "0C75753492C24DFD"
+			rewards: [{
+				id: "35C3F56825D97DAC"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "1AA042BC8382F5D7"
+				type: "checkmark"
+			}]
+			x: 1.25d
+			y: -1.02d
+		}
+		{
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "56E5DBCA310DD40D"
+			rewards: [{
+				id: "6C1B6B0963806345"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7CEE102408BF8092"
+				type: "checkmark"
+			}]
+			x: -6.8d
+			y: 1.02d
+		}
+		{
+			icon: {
+				id: "create:brass_casing"
+			}
+			id: "293B6D61A1D5C29A"
+			rewards: [{
+				id: "1E48491D17E82BFD"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "307C673AE29EAE82"
+				type: "checkmark"
+			}]
+			x: -4.3d
+			y: 1.02d
+		}
+		{
+			icon: {
+				id: "create:mechanical_piston"
+			}
+			id: "40B73EEA8E483F84"
+			rewards: [{
+				id: "4EA4B014DB860A1A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "0A9A312B689DDFBF"
+				type: "checkmark"
+			}]
+			x: -2.45d
+			y: 1.02d
+		}
+		{
+			icon: {
+				id: "minecraft:lever"
+			}
+			id: "2828D796ADD35394"
+			rewards: [{
+				id: "00D9FD4F3FEF0D8E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "32E7B67E320451ED"
+				type: "checkmark"
+			}]
+			x: -0.6d
+			y: 1.02d
+		}
+		{
+			icon: {
+				id: "minecraft:tnt"
+			}
+			id: "118DDBB2EB6EDA65"
+			rewards: [{
+				id: "776F43C3B6D69879"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "41CC99BC5B4C98BE"
+				type: "checkmark"
+			}]
+			x: 1.25d
+			y: 1.02d
+		}
+		{
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "553073E7E47029DF"
+			rewards: [{
+				id: "73F4E1AF9EC436F9"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "48C3807B43233CEC"
+				type: "checkmark"
+			}]
+			x: -6.8d
+			y: 3.07d
+		}
+		{
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "5E918BD352A7DA34"
+			rewards: [{
+				id: "4DA126F2D6F2BF76"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "5812B2B4DFD28DEB"
+				type: "checkmark"
+			}]
+			x: -4.3d
+			y: 3.07d
+		}
+		{
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "46D6869F705236F4"
+			rewards: [{
+				id: "7DC79C77CF279760"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "2633636CAE6A3F53"
+				type: "checkmark"
+			}]
+			x: -2.45d
+			y: 3.07d
+		}
+		{
+			icon: {
+				id: "minecraft:target"
+			}
+			id: "486CEBA7AFDBA8F9"
+			rewards: [{
+				id: "5BB20E0B472DCB02"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "0F70934F6252E537"
+				type: "checkmark"
+			}]
+			x: -0.6d
+			y: 3.07d
+		}
+		{
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "5235ADEC510EEA7A"
+			rewards: [{
+				id: "54427AFAE317B715"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			size: 1.55d
+			tasks: [{
+				id: "065D3CEC1ABCF477"
+				type: "checkmark"
+			}]
+			x: 1.25d
+			y: 3.07d
+		}
+	]
+}

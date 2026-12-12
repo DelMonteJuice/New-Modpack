@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"legendary_monsters:metal_debris"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"legendary_monsters:knights_sword_blade_half"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"legendary_monsters:somber_key"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"legendary_monsters:long_stick_half"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

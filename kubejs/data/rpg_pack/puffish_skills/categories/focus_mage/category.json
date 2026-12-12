@@ -1,0 +1,14 @@
+{
+  "unlocked_by_default": false,
+  "exclusive_root": true,
+  "title": "Wizard School: 10 Magic Paths",
+  "description": "Unlocked by Oath of the Mage! Pick 1 of 10 Exclusive 55-node Magic Schools covering ALL 14+ mod spell schools (including Aeromancy Wind & Technomancy!).",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:lightning_rod"
+    }
+  },
+  "background": "minecraft:textures/gui/advancements/backgrounds/end.png",
+  "starting_points": 1
+}

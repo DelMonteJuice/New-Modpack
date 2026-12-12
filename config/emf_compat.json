@@ -1,0 +1,8 @@
+{
+  "configVersion": 1,
+  "booleans": {
+    "plantreach.all": true,
+    "lookat.monsters": true
+  },
+  "numbers": {}
+}

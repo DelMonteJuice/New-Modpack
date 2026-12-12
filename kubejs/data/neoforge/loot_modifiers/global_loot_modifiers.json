@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "entries": [
+    "rpg_pack:inject_chest_early",
+    "rpg_pack:inject_chest_mid",
+    "rpg_pack:inject_chest_endgame"
+  ]
+}

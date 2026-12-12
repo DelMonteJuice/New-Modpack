@@ -1,0 +1,14 @@
+{
+  "players": {
+    "bd110bfc-428e-3296-9377-847e589d8c3d": {
+      "lastSkinId": "sha256-71ddafe956c7814a315694417bf9ef1b1d2f28ac8854daab3a6c8b98bac37915",
+      "lastModelType": "slim",
+      "favorites": {}
+    },
+    "9440fb65-90d7-32b9-a109-852f57842157": {
+      "lastSkinId": "sha256-d781eaf2064d524455efd9a0541d7b46af71ddb85990333d62b6369993cf2c9d",
+      "lastModelType": "classic",
+      "favorites": {}
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "categories": [
+    "core_stats",
+    "class_mastery",
+    "focus_warrior",
+    "focus_tank",
+    "focus_mage",
+    "focus_archer",
+    "focus_gunslinger",
+    "focus_engineer",
+    "focus_cook"
+  ]
+}

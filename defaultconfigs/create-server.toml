@@ -1,0 +1,6 @@
+# Create 6.0 (NeoForge 1.21.1) — World Default Server Config
+# Applied automatically by NeoForge to every new world.
+# Existing worlds also get the same crushingDamage floor via KubeJS!
+
+[kinetics]
+	crushingDamage = 12

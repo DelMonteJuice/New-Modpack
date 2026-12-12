@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "LML",
+    "CTC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "T": {
+      "item": "kubejs:eclipse_heart"
+    },
+    "L": {
+      "item": "minecraft:beacon"
+    },
+    "M": {
+      "item": "kubejs:sovereign_ember"
+    }
+  },
+  "result": {
+    "id": "kubejs:boss_token_t5",
+    "count": 1
+  }
+}

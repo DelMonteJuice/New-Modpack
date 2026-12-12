@@ -1,0 +1,6806 @@
+{
+  "fa_lb_0": {
+    "title": "PATH: Longbows & Mythic Bows \u2014 Horizon Sniper (+3.5% Longbow Dmg, +0.54 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "celestisynth:rainfall_serenity"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r1",
+          "lock_command": "tag @s remove fa_lb_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.54,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fa_lb_1": {
+    "title": "Longbows & Mythic Bows: Basics (+3.5% Longbow Dmg, +2.0% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r2",
+          "lock_command": "tag @s remove fa_lb_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_2": {
+    "title": "Longbows & Mythic Bows: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_3": {
+    "title": "Longbows & Mythic Bows: Basics (+3.5% Longbow Dmg, +2.0% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r3",
+          "lock_command": "tag @s remove fa_lb_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_4": {
+    "title": "Longbows & Mythic Bows: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_5": {
+    "title": "Longbows & Mythic Bows: Basics (+3.5% Longbow Dmg, +0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r4",
+          "lock_command": "tag @s remove fa_lb_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_6": {
+    "title": "Longbows & Mythic Bows: Basics (+2.0% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_7": {
+    "title": "Longbows & Mythic Bows: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_8": {
+    "title": "Longbows & Mythic Bows: Basics (+2.5% Crit Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_9": {
+    "title": "MID-MASTERY: Longshot (Up to +32% Distance Dmg beyond 6m!) [+0.63 Ranged, +2.6% Arrow Vel]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_mid",
+          "lock_command": "tag @s remove fa_lb_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.63,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.026,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fa_lb_10": {
+    "title": "Longbows & Mythic Bows: Mastery (+3.5% Longbow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r5",
+          "lock_command": "tag @s remove fa_lb_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_11": {
+    "title": "Longbows & Mythic Bows: Mastery (+2.3% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.023,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_12": {
+    "title": "Longbows & Mythic Bows: Mastery (+0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_13": {
+    "title": "Longbows & Mythic Bows: Mastery (+3.5% Longbow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r6",
+          "lock_command": "tag @s remove fa_lb_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_14": {
+    "title": "Longbows & Mythic Bows: Mastery (+2.9% Crit Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.0287,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_15": {
+    "title": "Longbows & Mythic Bows: Mastery (+3.5% Longbow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r7",
+          "lock_command": "tag @s remove fa_lb_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_16": {
+    "title": "Longbows & Mythic Bows: Mastery (+2.3% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.023,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_17": {
+    "title": "Longbows & Mythic Bows: Mastery (+3.5% Longbow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r8",
+          "lock_command": "tag @s remove fa_lb_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_18": {
+    "title": "VETERAN: Horizon Sight (Up to +44% Distance Dmg + Glowing Mark!) [+0.7 Ranged, +2.9% Arrow Vel, +3.1% Crit Dmg]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spectral_arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_vet",
+          "lock_command": "tag @s remove fa_lb_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6975,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.029,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.0312,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fa_lb_19": {
+    "title": "Longbows & Mythic Bows: Veteran (+3.5% Longbow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r9",
+          "lock_command": "tag @s remove fa_lb_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_20": {
+    "title": "Longbows & Mythic Bows: Veteran (+2.6% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.026,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_21": {
+    "title": "Longbows & Mythic Bows: Veteran (+0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_22": {
+    "title": "Longbows & Mythic Bows: Veteran (+3.5% Longbow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r10",
+          "lock_command": "tag @s remove fa_lb_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_23": {
+    "title": "Longbows & Mythic Bows: Veteran (+3.2% Crit Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.0325,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_24": {
+    "title": "Longbows & Mythic Bows: Veteran (+3.5% Longbow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r11",
+          "lock_command": "tag @s remove fa_lb_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_25": {
+    "title": "Longbows & Mythic Bows: Veteran (+3.5% Longbow Dmg, +2.6% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r12",
+          "lock_command": "tag @s remove fa_lb_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.026,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_26": {
+    "title": "Longbows & Mythic Bows: Veteran (+3.5% Longbow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r13",
+          "lock_command": "tag @s remove fa_lb_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_27": {
+    "title": "ASCENDANT: Starfall Draw (Up to +56% Distance Dmg!) [+0.79 Ranged, +3.2% Arrow Vel, +3.6% Crit Dmg]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ender_eye"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_asc",
+          "lock_command": "tag @s remove fa_lb_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.7875,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.032,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.0362,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fa_lb_28": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+3.5% Longbow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r14",
+          "lock_command": "tag @s remove fa_lb_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_29": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+2.9% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.029,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_30": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_31": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+3.5% Longbow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r15",
+          "lock_command": "tag @s remove fa_lb_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_32": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+3.6% Crit Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.0362,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_33": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+3.5% Longbow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r16",
+          "lock_command": "tag @s remove fa_lb_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_34": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+2.9% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.029,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_35": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+3.5% Longbow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r17",
+          "lock_command": "tag @s remove fa_lb_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_36": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+3.5% Longbow Dmg, +2.9% Arrow Vel)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r18",
+          "lock_command": "tag @s remove fa_lb_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.029,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_37": {
+    "title": "Longbows & Mythic Bows: Grandmastery (+3.6% Crit Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.0362,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_38": {
+    "title": "APEX CROWN: Eclipse Archer (Up to +68% Distance Dmg & +81% Longbow Mastery!) (+18% Extra Longbow Dmg [81.0% Total] + +0.99 Ranged, +4.0% Arrow Vel, +4.8% Crit Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_apex",
+          "lock_command": "tag @s remove fa_lb_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.99,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.04,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.0475,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fa_cb_0": {
+    "title": "PATH: Crossbows & Arbalests \u2014 Siege Hunter (+3.5% Crossbow Dmg, +0.54 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r1",
+          "lock_command": "tag @s remove fa_cb_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.54,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fa_cb_1": {
+    "title": "Crossbows & Arbalests: Basics (+3.5% Crossbow Dmg, +0.7 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r2",
+          "lock_command": "tag @s remove fa_cb_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_2": {
+    "title": "Crossbows & Arbalests: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_3": {
+    "title": "Crossbows & Arbalests: Basics (+3.5% Crossbow Dmg, +0.7 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r3",
+          "lock_command": "tag @s remove fa_cb_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_4": {
+    "title": "Crossbows & Arbalests: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_5": {
+    "title": "Crossbows & Arbalests: Basics (+3.5% Crossbow Dmg, +0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r4",
+          "lock_command": "tag @s remove fa_cb_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_6": {
+    "title": "Crossbows & Arbalests: Basics (+0.7 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.7,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_7": {
+    "title": "Crossbows & Arbalests: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_8": {
+    "title": "Crossbows & Arbalests: Basics (+2.0% Draw Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.02,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_9": {
+    "title": "MID-MASTERY: Hunter's Mark (Stacks +6%/hit up to 5 stacks!) [+0.63 Ranged, +0.91 Armor Pierce]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:flint"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_mid",
+          "lock_command": "tag @s remove fa_cb_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.63,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.91,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fa_cb_10": {
+    "title": "Crossbows & Arbalests: Mastery (+3.5% Crossbow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r5",
+          "lock_command": "tag @s remove fa_cb_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_11": {
+    "title": "Crossbows & Arbalests: Mastery (+0.8 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.805,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_12": {
+    "title": "Crossbows & Arbalests: Mastery (+0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_13": {
+    "title": "Crossbows & Arbalests: Mastery (+3.5% Crossbow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r6",
+          "lock_command": "tag @s remove fa_cb_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_14": {
+    "title": "Crossbows & Arbalests: Mastery (+2.3% Draw Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.023,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_15": {
+    "title": "Crossbows & Arbalests: Mastery (+3.5% Crossbow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r7",
+          "lock_command": "tag @s remove fa_cb_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_16": {
+    "title": "Crossbows & Arbalests: Mastery (+0.8 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.805,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_17": {
+    "title": "Crossbows & Arbalests: Mastery (+3.5% Crossbow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r8",
+          "lock_command": "tag @s remove fa_cb_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_18": {
+    "title": "VETERAN: Piercing Bolt (Stacks +8%/hit + +15% vs Armored!) [+0.7 Ranged, +1.01 Armor Pierce, +2.5% Draw Spd]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_vet",
+          "lock_command": "tag @s remove fa_cb_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6975,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.015,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fa_cb_19": {
+    "title": "Crossbows & Arbalests: Veteran (+3.5% Crossbow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r9",
+          "lock_command": "tag @s remove fa_cb_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_20": {
+    "title": "Crossbows & Arbalests: Veteran (+0.91 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.91,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_21": {
+    "title": "Crossbows & Arbalests: Veteran (+0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_22": {
+    "title": "Crossbows & Arbalests: Veteran (+3.5% Crossbow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r10",
+          "lock_command": "tag @s remove fa_cb_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_23": {
+    "title": "Crossbows & Arbalests: Veteran (+2.6% Draw Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.026,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_24": {
+    "title": "Crossbows & Arbalests: Veteran (+3.5% Crossbow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r11",
+          "lock_command": "tag @s remove fa_cb_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_25": {
+    "title": "Crossbows & Arbalests: Veteran (+3.5% Crossbow Dmg, +0.91 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r12",
+          "lock_command": "tag @s remove fa_cb_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.91,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_26": {
+    "title": "Crossbows & Arbalests: Veteran (+3.5% Crossbow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r13",
+          "lock_command": "tag @s remove fa_cb_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_27": {
+    "title": "ASCENDANT: Siege Arbalest (Stacks +10%/hit + +20% vs Armored!) [+0.79 Ranged, +1.12 Armor Pierce, +2.9% Draw Spd]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:netherite_scrap"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_asc",
+          "lock_command": "tag @s remove fa_cb_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.7875,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.12,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.029,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fa_cb_28": {
+    "title": "Crossbows & Arbalests: Grandmastery (+3.5% Crossbow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r14",
+          "lock_command": "tag @s remove fa_cb_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_29": {
+    "title": "Crossbows & Arbalests: Grandmastery (+1.01 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_30": {
+    "title": "Crossbows & Arbalests: Grandmastery (+0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_31": {
+    "title": "Crossbows & Arbalests: Grandmastery (+3.5% Crossbow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r15",
+          "lock_command": "tag @s remove fa_cb_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_32": {
+    "title": "Crossbows & Arbalests: Grandmastery (+2.9% Draw Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.029,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_33": {
+    "title": "Crossbows & Arbalests: Grandmastery (+3.5% Crossbow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r16",
+          "lock_command": "tag @s remove fa_cb_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_34": {
+    "title": "Crossbows & Arbalests: Grandmastery (+1.01 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_35": {
+    "title": "Crossbows & Arbalests: Grandmastery (+3.5% Crossbow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r17",
+          "lock_command": "tag @s remove fa_cb_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_36": {
+    "title": "Crossbows & Arbalests: Grandmastery (+3.5% Crossbow Dmg, +1.01 Armor Pierce)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r18",
+          "lock_command": "tag @s remove fa_cb_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.015,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_37": {
+    "title": "Crossbows & Arbalests: Grandmastery (+2.9% Draw Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.029,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_38": {
+    "title": "APEX CROWN: Grand Marksman (Stacks +12%/hit & +81% Crossbow Mastery!) (+18% Extra Crossbow Dmg [81.0% Total] + +0.99 Ranged, +1.4 Armor Pierce, +3.8% Draw Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_apex",
+          "lock_command": "tag @s remove fa_cb_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.99,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 1.4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.038,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fa_eb_0": {
+    "title": "PATH: Elemental & Hex Bows \u2014 Arcane Fletcher (+3.5% Elem Bow Dmg, +0.54 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tipped_arrow"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r1",
+          "lock_command": "tag @s remove fa_eb_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.54,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fa_eb_1": {
+    "title": "Elemental & Hex Bows: Basics (+3.5% Elem Bow Dmg, +1.8% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r2",
+          "lock_command": "tag @s remove fa_eb_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.018,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_2": {
+    "title": "Elemental & Hex Bows: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_3": {
+    "title": "Elemental & Hex Bows: Basics (+3.5% Elem Bow Dmg, +1.8% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r3",
+          "lock_command": "tag @s remove fa_eb_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.018,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_4": {
+    "title": "Elemental & Hex Bows: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_5": {
+    "title": "Elemental & Hex Bows: Basics (+3.5% Elem Bow Dmg, +0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r4",
+          "lock_command": "tag @s remove fa_eb_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_6": {
+    "title": "Elemental & Hex Bows: Basics (+1.8% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.018,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_7": {
+    "title": "Elemental & Hex Bows: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_8": {
+    "title": "Elemental & Hex Bows: Basics (+0.8% Crit)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.008,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_9": {
+    "title": "MID-MASTERY: Hex Arrows (Weakness + Slowness + +18% Boss Dmg!) [+0.63 Ranged, +2.3% Arrow Dmg]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:fermented_spider_eye"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_mid",
+          "lock_command": "tag @s remove fa_eb_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.63,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0234,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fa_eb_10": {
+    "title": "Elemental & Hex Bows: Mastery (+3.5% Elem Bow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r5",
+          "lock_command": "tag @s remove fa_eb_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_11": {
+    "title": "Elemental & Hex Bows: Mastery (+2.1% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0207,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_12": {
+    "title": "Elemental & Hex Bows: Mastery (+0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_13": {
+    "title": "Elemental & Hex Bows: Mastery (+3.5% Elem Bow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r6",
+          "lock_command": "tag @s remove fa_eb_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_14": {
+    "title": "Elemental & Hex Bows: Mastery (+0.9% Crit)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.0092,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_15": {
+    "title": "Elemental & Hex Bows: Mastery (+3.5% Elem Bow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r7",
+          "lock_command": "tag @s remove fa_eb_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_16": {
+    "title": "Elemental & Hex Bows: Mastery (+2.1% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0207,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_17": {
+    "title": "Elemental & Hex Bows: Mastery (+3.5% Elem Bow Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r8",
+          "lock_command": "tag @s remove fa_eb_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_18": {
+    "title": "VETERAN: Cursed Quiver (Stronger Hex + +26% Boss Dmg!) [+0.7 Ranged, +2.6% Arrow Dmg, +1.0% Crit]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_vet",
+          "lock_command": "tag @s remove fa_eb_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6975,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0261,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.01,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fa_eb_19": {
+    "title": "Elemental & Hex Bows: Veteran (+3.5% Elem Bow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r9",
+          "lock_command": "tag @s remove fa_eb_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_20": {
+    "title": "Elemental & Hex Bows: Veteran (+2.3% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0234,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_21": {
+    "title": "Elemental & Hex Bows: Veteran (+0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_22": {
+    "title": "Elemental & Hex Bows: Veteran (+3.5% Elem Bow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r10",
+          "lock_command": "tag @s remove fa_eb_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_23": {
+    "title": "Elemental & Hex Bows: Veteran (+1.0% Crit)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.0104,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_24": {
+    "title": "Elemental & Hex Bows: Veteran (+3.5% Elem Bow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r11",
+          "lock_command": "tag @s remove fa_eb_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_25": {
+    "title": "Elemental & Hex Bows: Veteran (+3.5% Elem Bow Dmg, +2.3% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r12",
+          "lock_command": "tag @s remove fa_eb_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0234,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_26": {
+    "title": "Elemental & Hex Bows: Veteran (+3.5% Elem Bow Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r13",
+          "lock_command": "tag @s remove fa_eb_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_27": {
+    "title": "ASCENDANT: Wither Volley (Wither I + +34% Boss Dmg!) [+0.79 Ranged, +2.9% Arrow Dmg, +1.2% Crit]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wither_rose"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_asc",
+          "lock_command": "tag @s remove fa_eb_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.7875,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0288,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.0116,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fa_eb_28": {
+    "title": "Elemental & Hex Bows: Grandmastery (+3.5% Elem Bow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r14",
+          "lock_command": "tag @s remove fa_eb_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_29": {
+    "title": "Elemental & Hex Bows: Grandmastery (+2.6% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0261,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_30": {
+    "title": "Elemental & Hex Bows: Grandmastery (+0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_31": {
+    "title": "Elemental & Hex Bows: Grandmastery (+3.5% Elem Bow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r15",
+          "lock_command": "tag @s remove fa_eb_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_32": {
+    "title": "Elemental & Hex Bows: Grandmastery (+1.2% Crit)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.0116,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_33": {
+    "title": "Elemental & Hex Bows: Grandmastery (+3.5% Elem Bow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r16",
+          "lock_command": "tag @s remove fa_eb_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_34": {
+    "title": "Elemental & Hex Bows: Grandmastery (+2.6% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0261,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_35": {
+    "title": "Elemental & Hex Bows: Grandmastery (+3.5% Elem Bow Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r17",
+          "lock_command": "tag @s remove fa_eb_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_36": {
+    "title": "Elemental & Hex Bows: Grandmastery (+3.5% Elem Bow Dmg, +2.6% Arrow Dmg)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r18",
+          "lock_command": "tag @s remove fa_eb_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.0261,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_37": {
+    "title": "Elemental & Hex Bows: Grandmastery (+1.2% Crit)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:glowstone_dust"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.0116,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_38": {
+    "title": "APEX CROWN: Eclipse Fletcher (Wither II + +44% Boss Dmg & +81% Mastery!) (+18% Extra Elem Bow Dmg [81.0% Total] + +0.99 Ranged, +3.6% Arrow Dmg, +1.5% Crit)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_apex",
+          "lock_command": "tag @s remove fa_eb_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.99,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.036,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.0152,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fa_sk_0": {
+    "title": "PATH: Skirmisher & Shortbows \u2014 Windrunner (+3.5% Skirmish Dmg, +0.54 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r1",
+          "lock_command": "tag @s remove fa_sk_r1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.54,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.38
+  },
+  "fa_sk_1": {
+    "title": "Skirmisher & Shortbows: Basics (+3.5% Skirmish Dmg, +1.2% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r2",
+          "lock_command": "tag @s remove fa_sk_r2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.012,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_2": {
+    "title": "Skirmisher & Shortbows: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_3": {
+    "title": "Skirmisher & Shortbows: Basics (+3.5% Skirmish Dmg, +1.2% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r3",
+          "lock_command": "tag @s remove fa_sk_r3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.012,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_4": {
+    "title": "Skirmisher & Shortbows: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_5": {
+    "title": "Skirmisher & Shortbows: Basics (+3.5% Skirmish Dmg, +0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r4",
+          "lock_command": "tag @s remove fa_sk_r4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_6": {
+    "title": "Skirmisher & Shortbows: Basics (+1.2% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.012,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_7": {
+    "title": "Skirmisher & Shortbows: Basics (+0.45 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.45,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_8": {
+    "title": "Skirmisher & Shortbows: Basics (+0.4% Dodge)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.004,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_9": {
+    "title": "MID-MASTERY: Windstep Kite (+18% Close/Mid Dmg <=16m + Speed II!) [+0.63 Ranged, +1.6% Move Spd]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rabbit_foot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_mid",
+          "lock_command": "tag @s remove fa_sk_mid"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.63,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0156,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.22
+  },
+  "fa_sk_10": {
+    "title": "Skirmisher & Shortbows: Mastery (+3.5% Skirmish Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r5",
+          "lock_command": "tag @s remove fa_sk_r5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_11": {
+    "title": "Skirmisher & Shortbows: Mastery (+1.4% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0138,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_12": {
+    "title": "Skirmisher & Shortbows: Mastery (+0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_13": {
+    "title": "Skirmisher & Shortbows: Mastery (+3.5% Skirmish Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r6",
+          "lock_command": "tag @s remove fa_sk_r6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_14": {
+    "title": "Skirmisher & Shortbows: Mastery (+0.5% Dodge)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.0046,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_15": {
+    "title": "Skirmisher & Shortbows: Mastery (+3.5% Skirmish Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r7",
+          "lock_command": "tag @s remove fa_sk_r7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_16": {
+    "title": "Skirmisher & Shortbows: Mastery (+1.4% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0138,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_17": {
+    "title": "Skirmisher & Shortbows: Mastery (+3.5% Skirmish Dmg, +0.52 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r8",
+          "lock_command": "tag @s remove fa_sk_r8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.5175,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_18": {
+    "title": "VETERAN: Gale Strider (+26% Skirmish Dmg <=16m + Speed II!) [+0.7 Ranged, +1.7% Move Spd, +0.5% Dodge]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:phantom_membrane"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_vet",
+          "lock_command": "tag @s remove fa_sk_vet"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6975,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.005,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fa_sk_19": {
+    "title": "Skirmisher & Shortbows: Veteran (+3.5% Skirmish Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r9",
+          "lock_command": "tag @s remove fa_sk_r9"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_20": {
+    "title": "Skirmisher & Shortbows: Veteran (+1.6% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0156,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_21": {
+    "title": "Skirmisher & Shortbows: Veteran (+0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_22": {
+    "title": "Skirmisher & Shortbows: Veteran (+3.5% Skirmish Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r10",
+          "lock_command": "tag @s remove fa_sk_r10"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_23": {
+    "title": "Skirmisher & Shortbows: Veteran (+0.5% Dodge)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.0052,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_24": {
+    "title": "Skirmisher & Shortbows: Veteran (+3.5% Skirmish Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r11",
+          "lock_command": "tag @s remove fa_sk_r11"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_25": {
+    "title": "Skirmisher & Shortbows: Veteran (+3.5% Skirmish Dmg, +1.6% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r12",
+          "lock_command": "tag @s remove fa_sk_r12"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0156,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_26": {
+    "title": "Skirmisher & Shortbows: Veteran (+3.5% Skirmish Dmg, +0.59 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r13",
+          "lock_command": "tag @s remove fa_sk_r13"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.585,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_27": {
+    "title": "ASCENDANT: Cyclone Volley (+34% Skirmish Dmg <=16m + Speed II!) [+0.79 Ranged, +1.9% Move Spd, +0.6% Dodge]",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:elytra"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_asc",
+          "lock_command": "tag @s remove fa_sk_asc"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.7875,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0192,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.0058,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.35
+  },
+  "fa_sk_28": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+3.5% Skirmish Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r14",
+          "lock_command": "tag @s remove fa_sk_r14"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_29": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+1.7% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_30": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_31": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+3.5% Skirmish Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r15",
+          "lock_command": "tag @s remove fa_sk_r15"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_32": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+0.6% Dodge)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.0058,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_33": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+3.5% Skirmish Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r16",
+          "lock_command": "tag @s remove fa_sk_r16"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_34": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+1.7% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_35": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+3.5% Skirmish Dmg, +0.65 Ranged)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r17",
+          "lock_command": "tag @s remove fa_sk_r17"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.6525,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_36": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+3.5% Skirmish Dmg, +1.7% Move Spd)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r18",
+          "lock_command": "tag @s remove fa_sk_r18"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.0174,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_37": {
+    "title": "Skirmisher & Shortbows: Grandmastery (+0.6% Dodge)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.0058,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_38": {
+    "title": "APEX CROWN: Tempest Windrunner (+42% Skirmish Dmg & +81% Mastery!) (+18% Extra Skirmish Dmg [81.0% Total] + +0.99 Ranged, +2.4% Move Spd, +0.8% Dodge)",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_apex",
+          "lock_command": "tag @s remove fa_sk_apex"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.99,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.024,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.0076,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.52
+  },
+  "fa_cb_39": {
+    "title": "Crossbows & Ballistae: Mythic Refinement (+0.38 Ranged Damage)",
+    "description": "Grants +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_40": {
+    "title": "Crossbows & Ballistae: Mythic Technique (+0.65 Armor Pierce)",
+    "description": "Grants +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_41": {
+    "title": "Crossbows & Ballistae: Mythic Refinement (+0.38 Ranged Damage)",
+    "description": "Grants +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_42": {
+    "title": "Crossbows & Ballistae: Mythic Rank 19 (+1.75% Crossbow Dmg [Rank 19/24], +0.38 Ranged Damage)",
+    "description": "Grants +1.75% Crossbow Dmg [Rank 19/24], +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r19",
+          "lock_command": "tag @s remove fa_cb_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_43": {
+    "title": "Crossbows & Ballistae: Mythic Discipline (+2.5% Draw Speed)",
+    "description": "Grants +2.5% Draw Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_44": {
+    "title": "Crossbows & Ballistae: Mythic Refinement (+0.38 Ranged Damage)",
+    "description": "Mythic Branch Node: Grants +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fa_cb_45": {
+    "title": "Crossbows & Ballistae: Mythic Specialization (+2.5% Draw Speed)",
+    "description": "Mythic Branch Node: Grants +2.5% Draw Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fa_cb_46": {
+    "title": "MYTHIC CONVERGENCE: Crossbows & Ballistae Rank 20 (+1.75% Crossbow Dmg [Rank 20/24], +0.38 Ranged Damage, +0.65 Armor Pierce)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Crossbow Dmg [Rank 20/24], +0.38 Ranged Damage, +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r20",
+          "lock_command": "tag @s remove fa_cb_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fa_cb_47": {
+    "title": "Crossbows & Ballistae: Mythic Refinement (+1.75% Crossbow Dmg [Rank 21/24], +0.38 Ranged Damage)",
+    "description": "Grants +1.75% Crossbow Dmg [Rank 21/24], +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r21",
+          "lock_command": "tag @s remove fa_cb_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_48": {
+    "title": "Crossbows & Ballistae: Mythic Technique (+0.65 Armor Pierce)",
+    "description": "Grants +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_49": {
+    "title": "Crossbows & Ballistae: Mythic Discipline (+1.75% Crossbow Dmg [Rank 22/24], +2.5% Draw Speed)",
+    "description": "Grants +1.75% Crossbow Dmg [Rank 22/24], +2.5% Draw Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r22",
+          "lock_command": "tag @s remove fa_cb_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_50": {
+    "title": "Crossbows & Ballistae: Mythic Refinement (+1.75% Crossbow Dmg [Rank 23/24], +0.38 Ranged Damage)",
+    "description": "Grants +1.75% Crossbow Dmg [Rank 23/24], +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r23",
+          "lock_command": "tag @s remove fa_cb_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_51": {
+    "title": "Crossbows & Ballistae: Mythic Specialization (+1.75% Crossbow Dmg [Rank 24/24], +2.5% Draw Speed)",
+    "description": "Grants +1.75% Crossbow Dmg [Rank 24/24], +2.5% Draw Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_r24",
+          "lock_command": "tag @s remove fa_cb_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_cb_52": {
+    "title": "Crossbows & Ballistae: Fury Aspect (+0.38 Ranged Damage, +0.65 Armor Pierce)",
+    "description": "Mythic Specialization Wing: Grants +0.38 Ranged Damage, +0.65 Armor Pierce.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crossbow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fa_cb_53": {
+    "title": "Crossbows & Ballistae: Mastery Aspect (+0.65 Armor Pierce, +2.5% Draw Speed)",
+    "description": "Mythic Specialization Wing: Grants +0.65 Armor Pierce, +2.5% Draw Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:anvil"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fa_cb_54": {
+    "title": "TRANSCENDENT CROWN: Crossbows & Ballistae Paragon (+7% Crossbow Dmg [Transcendent Crown], +0.38 Ranged Damage, +0.65 Armor Pierce, +2.5% Draw Speed)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Crossbow Dmg [Transcendent Crown], +0.38 Ranged Damage, +0.65 Armor Pierce, +2.5% Draw Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_cb_trans",
+          "lock_command": "tag @s remove fa_cb_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:armor_pierce",
+          "value": 0.65,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:draw_speed",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "fa_eb_39": {
+    "title": "Elemental Bows: Mythic Refinement (+0.38 Ranged Damage)",
+    "description": "Grants +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tipped_arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_40": {
+    "title": "Elemental Bows: Mythic Technique (+3% Arrow Damage)",
+    "description": "Grants +3% Arrow Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_41": {
+    "title": "Elemental Bows: Mythic Refinement (+0.38 Ranged Damage)",
+    "description": "Grants +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tipped_arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_42": {
+    "title": "Elemental Bows: Mythic Rank 19 (+1.75% Elemental Bow Dmg [Rank 19/24], +0.38 Ranged Damage)",
+    "description": "Grants +1.75% Elemental Bow Dmg [Rank 19/24], +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tipped_arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r19",
+          "lock_command": "tag @s remove fa_eb_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_43": {
+    "title": "Elemental Bows: Mythic Discipline (+0.8% Crit Chance)",
+    "description": "Grants +0.8% Crit Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.008,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_44": {
+    "title": "Elemental Bows: Mythic Refinement (+0.38 Ranged Damage)",
+    "description": "Mythic Branch Node: Grants +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tipped_arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fa_eb_45": {
+    "title": "Elemental Bows: Mythic Specialization (+0.8% Crit Chance)",
+    "description": "Mythic Branch Node: Grants +0.8% Crit Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.008,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fa_eb_46": {
+    "title": "MYTHIC CONVERGENCE: Elemental Bows Rank 20 (+1.75% Elemental Bow Dmg [Rank 20/24], +0.38 Ranged Damage, +3% Arrow Damage)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Elemental Bow Dmg [Rank 20/24], +0.38 Ranged Damage, +3% Arrow Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r20",
+          "lock_command": "tag @s remove fa_eb_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fa_eb_47": {
+    "title": "Elemental Bows: Mythic Refinement (+1.75% Elemental Bow Dmg [Rank 21/24], +0.38 Ranged Damage)",
+    "description": "Grants +1.75% Elemental Bow Dmg [Rank 21/24], +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tipped_arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r21",
+          "lock_command": "tag @s remove fa_eb_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_48": {
+    "title": "Elemental Bows: Mythic Technique (+3% Arrow Damage)",
+    "description": "Grants +3% Arrow Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_49": {
+    "title": "Elemental Bows: Mythic Discipline (+1.75% Elemental Bow Dmg [Rank 22/24], +0.8% Crit Chance)",
+    "description": "Grants +1.75% Elemental Bow Dmg [Rank 22/24], +0.8% Crit Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r22",
+          "lock_command": "tag @s remove fa_eb_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.008,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_50": {
+    "title": "Elemental Bows: Mythic Refinement (+1.75% Elemental Bow Dmg [Rank 23/24], +0.38 Ranged Damage)",
+    "description": "Grants +1.75% Elemental Bow Dmg [Rank 23/24], +0.38 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tipped_arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r23",
+          "lock_command": "tag @s remove fa_eb_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_51": {
+    "title": "Elemental Bows: Mythic Specialization (+1.75% Elemental Bow Dmg [Rank 24/24], +0.8% Crit Chance)",
+    "description": "Grants +1.75% Elemental Bow Dmg [Rank 24/24], +0.8% Crit Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_r24",
+          "lock_command": "tag @s remove fa_eb_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.008,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_eb_52": {
+    "title": "Elemental Bows: Fury Aspect (+0.38 Ranged Damage, +3% Arrow Damage)",
+    "description": "Mythic Specialization Wing: Grants +0.38 Ranged Damage, +3% Arrow Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tipped_arrow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fa_eb_53": {
+    "title": "Elemental Bows: Mastery Aspect (+3% Arrow Damage, +0.8% Crit Chance)",
+    "description": "Mythic Specialization Wing: Grants +3% Arrow Damage, +0.8% Crit Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:blaze_powder"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.008,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fa_eb_54": {
+    "title": "TRANSCENDENT CROWN: Elemental Bows Paragon (+7% Elemental Bow Dmg [Transcendent Crown], +0.38 Ranged Damage, +3% Arrow Damage, +0.8% Crit Chance)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Elemental Bow Dmg [Transcendent Crown], +0.38 Ranged Damage, +3% Arrow Damage, +0.8% Crit Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_eb_trans",
+          "lock_command": "tag @s remove fa_eb_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.38,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_damage",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_chance",
+          "value": 0.008,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "fa_lb_39": {
+    "title": "Longbows & Greatbows: Mythic Refinement (+0.4 Ranged Damage)",
+    "description": "Grants +0.4 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "celestisynth:rainfall_serenity"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_40": {
+    "title": "Longbows & Greatbows: Mythic Technique (+3.5% Crit Damage)",
+    "description": "Grants +3.5% Crit Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.035,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_41": {
+    "title": "Longbows & Greatbows: Mythic Refinement (+0.4 Ranged Damage)",
+    "description": "Grants +0.4 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "celestisynth:rainfall_serenity"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_42": {
+    "title": "Longbows & Greatbows: Mythic Rank 19 (+1.75% Longbow Dmg [Rank 19/24], +0.4 Ranged Damage)",
+    "description": "Grants +1.75% Longbow Dmg [Rank 19/24], +0.4 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "celestisynth:rainfall_serenity"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r19",
+          "lock_command": "tag @s remove fa_lb_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_43": {
+    "title": "Longbows & Greatbows: Mythic Discipline (+2.5% Arrow Velocity)",
+    "description": "Grants +2.5% Arrow Velocity.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_44": {
+    "title": "Longbows & Greatbows: Mythic Refinement (+0.4 Ranged Damage)",
+    "description": "Mythic Branch Node: Grants +0.4 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "celestisynth:rainfall_serenity"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fa_lb_45": {
+    "title": "Longbows & Greatbows: Mythic Specialization (+2.5% Arrow Velocity)",
+    "description": "Mythic Branch Node: Grants +2.5% Arrow Velocity.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fa_lb_46": {
+    "title": "MYTHIC CONVERGENCE: Longbows & Greatbows Rank 20 (+1.75% Longbow Dmg [Rank 20/24], +0.4 Ranged Damage, +3.5% Crit Damage)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Longbow Dmg [Rank 20/24], +0.4 Ranged Damage, +3.5% Crit Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r20",
+          "lock_command": "tag @s remove fa_lb_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.035,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fa_lb_47": {
+    "title": "Longbows & Greatbows: Mythic Refinement (+1.75% Longbow Dmg [Rank 21/24], +0.4 Ranged Damage)",
+    "description": "Grants +1.75% Longbow Dmg [Rank 21/24], +0.4 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "celestisynth:rainfall_serenity"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r21",
+          "lock_command": "tag @s remove fa_lb_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_48": {
+    "title": "Longbows & Greatbows: Mythic Technique (+3.5% Crit Damage)",
+    "description": "Grants +3.5% Crit Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.035,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_49": {
+    "title": "Longbows & Greatbows: Mythic Discipline (+1.75% Longbow Dmg [Rank 22/24], +2.5% Arrow Velocity)",
+    "description": "Grants +1.75% Longbow Dmg [Rank 22/24], +2.5% Arrow Velocity.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r22",
+          "lock_command": "tag @s remove fa_lb_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_50": {
+    "title": "Longbows & Greatbows: Mythic Refinement (+1.75% Longbow Dmg [Rank 23/24], +0.4 Ranged Damage)",
+    "description": "Grants +1.75% Longbow Dmg [Rank 23/24], +0.4 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "celestisynth:rainfall_serenity"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r23",
+          "lock_command": "tag @s remove fa_lb_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_51": {
+    "title": "Longbows & Greatbows: Mythic Specialization (+1.75% Longbow Dmg [Rank 24/24], +2.5% Arrow Velocity)",
+    "description": "Grants +1.75% Longbow Dmg [Rank 24/24], +2.5% Arrow Velocity.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_r24",
+          "lock_command": "tag @s remove fa_lb_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_lb_52": {
+    "title": "Longbows & Greatbows: Fury Aspect (+0.4 Ranged Damage, +3.5% Crit Damage)",
+    "description": "Mythic Specialization Wing: Grants +0.4 Ranged Damage, +3.5% Crit Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "celestisynth:rainfall_serenity"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.035,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fa_lb_53": {
+    "title": "Longbows & Greatbows: Mastery Aspect (+3.5% Crit Damage, +2.5% Arrow Velocity)",
+    "description": "Mythic Specialization Wing: Grants +3.5% Crit Damage, +2.5% Arrow Velocity.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:bow"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.035,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fa_lb_54": {
+    "title": "TRANSCENDENT CROWN: Longbows & Greatbows Paragon (+7% Longbow Dmg [Transcendent Crown], +0.4 Ranged Damage, +3.5% Crit Damage, +2.5% Arrow Velocity)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Longbow Dmg [Transcendent Crown], +0.4 Ranged Damage, +3.5% Crit Damage, +2.5% Arrow Velocity.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_lb_trans",
+          "lock_command": "tag @s remove fa_lb_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:crit_damage",
+          "value": 0.035,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:arrow_velocity",
+          "value": 0.025,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  },
+  "fa_sk_39": {
+    "title": "Skirmisher & Shortbows: Mythic Refinement (+0.36 Ranged Damage)",
+    "description": "Grants +0.36 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.36,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_40": {
+    "title": "Skirmisher & Shortbows: Mythic Technique (+1.4% Move Speed)",
+    "description": "Grants +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_41": {
+    "title": "Skirmisher & Shortbows: Mythic Refinement (+0.36 Ranged Damage)",
+    "description": "Grants +0.36 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.36,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_42": {
+    "title": "Skirmisher & Shortbows: Mythic Rank 19 (+1.75% Skirmisher & Shortbow Dmg [Rank 19/24], +0.36 Ranged Damage)",
+    "description": "Grants +1.75% Skirmisher & Shortbow Dmg [Rank 19/24], +0.36 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r19",
+          "lock_command": "tag @s remove fa_sk_r19"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.36,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_43": {
+    "title": "Skirmisher & Shortbows: Mythic Discipline (+0.4% Dodge Chance)",
+    "description": "Grants +0.4% Dodge Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.004,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_44": {
+    "title": "Skirmisher & Shortbows: Mythic Refinement (+0.36 Ranged Damage)",
+    "description": "Mythic Branch Node: Grants +0.36 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.36,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fa_sk_45": {
+    "title": "Skirmisher & Shortbows: Mythic Specialization (+0.4% Dodge Chance)",
+    "description": "Mythic Branch Node: Grants +0.4% Dodge Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.004,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.14
+  },
+  "fa_sk_46": {
+    "title": "MYTHIC CONVERGENCE: Skirmisher & Shortbows Rank 20 (+1.75% Skirmisher & Shortbow Dmg [Rank 20/24], +0.36 Ranged Damage, +1.4% Move Speed)",
+    "description": "Mythic Convergence Milestone: Grants +1.75% Skirmisher & Shortbow Dmg [Rank 20/24], +0.36 Ranged Damage, +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r20",
+          "lock_command": "tag @s remove fa_sk_r20"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.36,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.28
+  },
+  "fa_sk_47": {
+    "title": "Skirmisher & Shortbows: Mythic Refinement (+1.75% Skirmisher & Shortbow Dmg [Rank 21/24], +0.36 Ranged Damage)",
+    "description": "Grants +1.75% Skirmisher & Shortbow Dmg [Rank 21/24], +0.36 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r21",
+          "lock_command": "tag @s remove fa_sk_r21"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.36,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_48": {
+    "title": "Skirmisher & Shortbows: Mythic Technique (+1.4% Move Speed)",
+    "description": "Grants +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_sk_49": {
+    "title": "Skirmisher & Shortbows: Mythic Discipline (+1.75% Skirmisher & Shortbow Dmg [Rank 22/24], +0.4% Dodge Chance)",
+    "description": "Grants +1.75% Skirmisher & Shortbow Dmg [Rank 22/24], +0.4% Dodge Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r22",
+          "lock_command": "tag @s remove fa_sk_r22"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.004,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_50": {
+    "title": "Skirmisher & Shortbows: Mythic Refinement (+1.75% Skirmisher & Shortbow Dmg [Rank 23/24], +0.36 Ranged Damage)",
+    "description": "Grants +1.75% Skirmisher & Shortbow Dmg [Rank 23/24], +0.36 Ranged Damage.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r23",
+          "lock_command": "tag @s remove fa_sk_r23"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.36,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_51": {
+    "title": "Skirmisher & Shortbows: Mythic Specialization (+1.75% Skirmisher & Shortbow Dmg [Rank 24/24], +0.4% Dodge Chance)",
+    "description": "Grants +1.75% Skirmisher & Shortbow Dmg [Rank 24/24], +0.4% Dodge Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_r24",
+          "lock_command": "tag @s remove fa_sk_r24"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.004,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_sk_52": {
+    "title": "Skirmisher & Shortbows: Fury Aspect (+0.36 Ranged Damage, +1.4% Move Speed)",
+    "description": "Mythic Specialization Wing: Grants +0.36 Ranged Damage, +1.4% Move Speed.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:trident"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.36,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fa_sk_53": {
+    "title": "Skirmisher & Shortbows: Mastery Aspect (+1.4% Move Speed, +0.4% Dodge Chance)",
+    "description": "Mythic Specialization Wing: Grants +1.4% Move Speed, +0.4% Dodge Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.004,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.24
+  },
+  "fa_sk_54": {
+    "title": "TRANSCENDENT CROWN: Skirmisher & Shortbows Paragon (+7% Skirmisher & Shortbow Dmg [Transcendent Crown], +0.36 Ranged Damage, +1.4% Move Speed, +0.4% Dodge Chance)",
+    "description": "Tier 55 Transcendent Crown Capstone: Grants +7% Skirmisher & Shortbow Dmg [Transcendent Crown], +0.36 Ranged Damage, +1.4% Move Speed, +0.4% Dodge Chance.",
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:nether_star"
+      }
+    },
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add fa_sk_trans",
+          "lock_command": "tag @s remove fa_sk_trans"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.36,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.014,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "apothic_attributes:dodge_chance",
+          "value": 0.004,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.56
+  }
+}

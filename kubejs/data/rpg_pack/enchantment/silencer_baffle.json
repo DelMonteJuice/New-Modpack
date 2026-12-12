@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.rpg_pack.silencer_baffle"
+  },
+  "supported_items": "#rpg_pack:v18_guns",
+  "weight": 5,
+  "max_level": 3,
+  "min_cost": {
+    "base": 12,
+    "per_level_above_first": 9
+  },
+  "max_cost": {
+    "base": 42,
+    "per_level_above_first": 9
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {}
+}
